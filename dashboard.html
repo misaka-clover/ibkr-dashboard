@@ -2038,16 +2038,16 @@
         <p class="section-note" id="ordersNote">挂单核验：—</p>
       </div>
       <article class="card table-card">
-        <dl class="orders-overview" aria-label="挂单摘要">
+        <dl class="orders-overview" aria-label="挂单摘要" aria-describedby="ordersNote">
           <div class="orders-overview-item"><dt>有效挂单数量</dt><dd id="ordersCount">—</dd></div>
           <div class="orders-overview-item"><dt>买入剩余名义金额</dt><dd class="orders-buy-value" id="ordersBuyNotional">—</dd></div>
           <div class="orders-overview-item"><dt>卖出剩余名义金额</dt><dd id="ordersSellNotional">—</dd></div>
         </dl>
         <details class="orders-details" id="ordersDetails">
-          <summary><span>查看完整挂单</span><span class="orders-disclosure-icon" aria-hidden="true"></span></summary>
+          <summary><span id="ordersDetailsLabel">查看完整挂单</span><span class="orders-disclosure-icon" aria-hidden="true"></span></summary>
           <div class="table-scroll">
           <table class="data-table">
-            <caption class="sr-only">最近核验的未成交限价单列表</caption>
+            <caption class="sr-only" id="ordersCaption">最近核验的未成交限价单列表</caption>
             <thead>
               <tr>
                 <th scope="col">标的</th>
@@ -2059,7 +2059,7 @@
                 <th scope="col">剩余</th>
                 <th scope="col">剩余名义金额</th>
                 <th scope="col">状态</th>
-                <th scope="col">UTC 下单时间</th>
+                <th scope="col" id="ordersTimeLabel">UTC 下单时间</th>
               </tr>
             </thead>
             <tbody id="ordersBody"></tbody>
@@ -2088,7 +2088,7 @@
           <span class="footer-meta-label">收益率口径</span>
           <span class="footer-meta-value" id="footerReturnMethod">—</span>
         </div>
-        <!-- PRODUCT:FOOTER:START --><div class="footer-meta-item"><span class="footer-meta-label">产品版本与更新</span><span class="footer-meta-value">Dashboard v9.4.2</span><time class="footer-meta-value" datetime="2026-11-25T05:54:30Z">2026-11-25 05:54 UTC</time></div><!-- PRODUCT:FOOTER:END -->
+        <!-- PRODUCT:FOOTER:START --><div class="footer-meta-item"><span class="footer-meta-label">产品版本与更新</span><span class="footer-meta-value">Dashboard v9.5.0</span><time class="footer-meta-value" datetime="2026-11-28T13:54:42Z">2026-11-28 13:54 UTC</time></div><!-- PRODUCT:FOOTER:END -->
       </div>
       <p class="footer-disclaimer">组合事实统一使用完成 RTH 收盘，不以盘中或夜盘补值；挂单另行标注最近验证时间。风险监控不显示保证金。本机只读，不保存账户号、订单 ID、成交 ID 或凭证；不构成交易建议。</p>
     </footer>
@@ -4538,10 +4538,17 @@
         var body = document.getElementById("ordersBody");
         body.replaceChildren();
         var snapshot = currentOrdersSnapshot();
+        var metadata = state.data.ordersSnapshot || {};
+        var singleAccount = metadata.coverage === "connector_single_account";
         var note = document.getElementById("ordersNote");
         note.replaceChildren();
+        if (singleAccount) appendText(note, "IBKR 连接器 · 仅覆盖一个账户 · ");
         appendText(note, "挂单核验：" + (snapshot.validTime ? utcDateTimeMinute(snapshot.asOf) : "—"));
         if (snapshot.stale) appendText(note, " · 可能不是最新情况");
+        document.getElementById("ordersDetailsLabel").textContent = singleAccount ? "查看单户挂单" : "查看完整挂单";
+        document.getElementById("ordersCaption").textContent = singleAccount
+          ? "IBKR 连接器所覆盖账户的未成交限价单" : "最近核验的未成交限价单列表";
+        document.getElementById("ordersTimeLabel").textContent = singleAccount ? "UTC 订单时间" : "UTC 下单时间";
         note.title = "REPLACED 且有剩余数量仍计为有效；名义金额不代表冻结现金或实际可用资金";
         var overview = ordersOverview(state.data.orders, state.data.ordersSnapshot);
         document.getElementById("ordersCount").textContent = overview ? overview.count + " 笔" : "—";
@@ -4553,14 +4560,16 @@
           if (overview) setAccountingMoney(element, item.value, { digits: 2 });
           else element.textContent = "—";
         });
-        var buyRatio = ratioOfPositiveBase(overview && overview.buyNotional, cashAndBoxxValue(state.data));
-        var ratioLabel = document.createElement("span");
-        ratioLabel.className = "orders-buy-ratio";
-        appendText(ratioLabel, "占现金＋BOXX ");
-        var ratioValue = document.createElement("strong");
-        ratioValue.textContent = buyRatio == null ? "—" : percent(buyRatio, 1);
-        ratioLabel.appendChild(ratioValue);
-        document.getElementById("ordersBuyNotional").appendChild(ratioLabel);
+        if (!singleAccount) {
+          var buyRatio = ratioOfPositiveBase(overview && overview.buyNotional, cashAndBoxxValue(state.data));
+          var ratioLabel = document.createElement("span");
+          ratioLabel.className = "orders-buy-ratio";
+          appendText(ratioLabel, "占现金＋BOXX ");
+          var ratioValue = document.createElement("strong");
+          ratioValue.textContent = buyRatio == null ? "—" : percent(buyRatio, 1);
+          ratioLabel.appendChild(ratioValue);
+          document.getElementById("ordersBuyNotional").appendChild(ratioLabel);
+        }
         var rows = state.data.orders.slice().sort(function (a, b) {
           return new Date(b.time) - new Date(a.time);
         });
@@ -4570,7 +4579,7 @@
           emptyCell.colSpan = 10;
           emptyCell.className = "empty-row";
           emptyCell.textContent = snapshot.validTime
-            ? "该次已验证挂单快照中没有有效挂单"
+            ? (singleAccount ? "该账户没有有效挂单" : "该次已验证挂单快照中没有有效挂单")
             : "暂无已验证的挂单快照";
           empty.appendChild(emptyCell);
           body.appendChild(empty);
