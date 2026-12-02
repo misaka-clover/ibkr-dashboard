@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:21:22.705137Z",
+  "generatedAt": "2026-12-02T15:22:47.260592Z",
   "instruments": {
     "BAC": {
       "accountPerformance": {
@@ -34,14 +34,14 @@
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261112",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": null,
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_summary",
           "status": "not_applicable"
         }
@@ -49,12 +49,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 0,
             "coverageStatus": "not_applicable",
             "sourceMode": "official_activity_flex_summary",
@@ -163,9 +163,9 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_summary",
         "status": "not_applicable",
         "summary": {
@@ -200,14 +200,14 @@
     },
     "BOXX": {
       "accountPerformance": {
-        "aggregateReturn": 1098.595243,
+        "aggregateReturn": 1091.595243,
         "annualizedReturnMethodology": "生命周期交易成本与官方持仓成本基础无法核对；存在未纳入的非现金取得、转入或其他成本事件。非现金取得不得按零成本伪造负现金流，因此不显示误导性的 XIRR；未实现盈亏率仍按官方 Lot 成本基础单独计算。",
         "annualizedTotalReturn": null,
         "cashFlowQuality": "incomplete",
         "closedPositionTotal": 289.3892359999999,
         "comprehensiveCost": 116.16115644857142,
         "costBasisResidual": 698.3849940000146,
-        "costBasisXirr": 0.04111198467946896,
+        "costBasisXirr": 0.04052083197440397,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -215,46 +215,46 @@
         "dividendTotal": 0.0,
         "excludedNoPositionDays": 1,
         "feeTotal": -18.827366742999995,
-        "holdingCalendarDays": 413,
+        "holdingCalendarDays": 414,
         "holdingClockQuality": "incomplete",
-        "holdingPeriodDays": 412,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 413,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20251013",
         "methodology": "生命周期交易成本与官方持仓成本基础无法核对；存在未纳入的非现金取得、转入或其他成本事件。非现金取得不得按零成本伪造负现金流，因此不显示误导性的 XIRR；未实现盈亏率仍按官方 Lot 成本基础单独计算。第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
         "realizedPnl": 289.3892359999999,
         "realizedPnlYtd": 265.298415,
         "totalReturn": null,
         "totalReturnMethodology": "第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 119.3,
+        "closePrice": 119.28,
         "currency": "USD",
-        "dailyPnl": 28.0,
-        "dailyPnlPct": 0.06710284,
-        "marketValue": 41755.0,
-        "portfolioWeightPct": 33.60147368321371,
+        "dailyPnl": -7.0,
+        "dailyPnlPct": -0.016764460000000002,
+        "marketValue": 41748.0,
+        "portfolioWeightPct": 33.70388307118809,
         "quantity": 350.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 809.206007,
-        "valuationDate": "20261130"
+        "unrealizedPnl": 802.206007,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261127",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -262,12 +262,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 7,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -3304,101 +3304,101 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20260304",
             "averagePrice": 115.866256425,
             "costBasisMoney": 4634.650257,
             "currency": "USD",
-            "marketPrice": 119.3,
-            "marketValue": 4772.0,
+            "marketPrice": 119.28,
+            "marketValue": 4771.2,
             "pnlCurrency": "USD",
             "quantity": 40.0,
-            "totalPnl": 137.349743,
-            "totalPnlPct": 0.029635406208386953
+            "totalPnl": 136.549743,
+            "totalPnlPct": 0.029462793399299213
           },
           {
             "acquisitionDate": "20260331",
             "averagePrice": 116.218356425,
             "costBasisMoney": 4648.734257,
             "currency": "USD",
-            "marketPrice": 119.3,
-            "marketValue": 4772.0,
+            "marketPrice": 119.28,
+            "marketValue": 4771.2,
             "pnlCurrency": "USD",
             "quantity": 40.0,
-            "totalPnl": 123.265743,
-            "totalPnlPct": 0.026515979659277822
+            "totalPnl": 122.465743,
+            "totalPnlPct": 0.02634388980518574
           },
           {
             "acquisitionDate": "20260407",
             "averagePrice": 116.273978212,
             "costBasisMoney": 9301.918257,
             "currency": "USD",
-            "marketPrice": 119.3,
-            "marketValue": 9544.0,
+            "marketPrice": 119.28,
+            "marketValue": 9542.4,
             "pnlCurrency": "USD",
             "quantity": 80.0,
-            "totalPnl": 242.081743,
-            "totalPnlPct": 0.026024926935670017
+            "totalPnl": 240.481743,
+            "totalPnlPct": 0.025852919403912152
           },
           {
             "acquisitionDate": "20260416",
             "averagePrice": 116.34611285,
             "costBasisMoney": 2326.922257,
             "currency": "USD",
-            "marketPrice": 119.3,
-            "marketValue": 2386.0,
+            "marketPrice": 119.28,
+            "marketValue": 2385.6,
             "pnlCurrency": "USD",
             "quantity": 20.0,
-            "totalPnl": 59.077743,
-            "totalPnlPct": 0.025388791061789217
+            "totalPnl": 58.677743,
+            "totalPnlPct": 0.025216890174771318
           },
           {
             "acquisitionDate": "20260626",
             "averagePrice": 117.14670557,
             "costBasisMoney": 11714.670557,
             "currency": "USD",
-            "marketPrice": 119.3,
-            "marketValue": 11930.0,
+            "marketPrice": 119.28,
+            "marketValue": 11928.0,
             "pnlCurrency": "USD",
             "quantity": 100.0,
-            "totalPnl": 215.329443,
-            "totalPnlPct": 0.018381177853211736
+            "totalPnl": 213.329443,
+            "totalPnlPct": 0.018210451754661326
           },
           {
             "acquisitionDate": "20260902",
             "averagePrice": 118.09444064,
             "costBasisMoney": 2952.361016,
             "currency": "USD",
-            "marketPrice": 119.3,
-            "marketValue": 2982.5,
+            "marketPrice": 119.28,
+            "marketValue": 2982.0,
             "pnlCurrency": "USD",
             "quantity": 25.0,
-            "totalPnl": 30.138984,
-            "totalPnlPct": 0.010208434482322809
+            "totalPnl": 29.638984,
+            "totalPnlPct": 0.010039078500012276
           },
           {
             "acquisitionDate": "20261127",
             "averagePrice": 119.256386489,
             "costBasisMoney": 5366.537392,
             "currency": "USD",
-            "marketPrice": 119.3,
-            "marketValue": 5368.5,
+            "marketPrice": 119.28,
+            "marketValue": 5367.6,
             "pnlCurrency": "USD",
             "quantity": 45.0,
-            "totalPnl": 1.962608,
-            "totalPnlPct": 0.0003657121634754091
+            "totalPnl": 1.062608,
+            "totalPnlPct": 0.00019800626034657842
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 40945.793993,
           "quantity": 350.0,
-          "totalPnl": 809.206007,
-          "totalPnlPct": 0.01976286031083779
+          "totalPnl": 802.206007,
+          "totalPnlPct": 0.019591902580693474
         }
       },
       "summary": {
@@ -3418,69 +3418,69 @@
           "totals": {
             "costBasis": 40945.793993,
             "quantity": 350.0,
-            "totalPnl": 809.206007,
-            "totalPnlPct": 0.01976286031083779
+            "totalPnl": 802.206007,
+            "totalPnlPct": 0.019591902580693474
           }
         }
       }
     },
     "BRK B": {
       "accountPerformance": {
-        "aggregateReturn": 318.018734,
+        "aggregateReturn": 316.818734,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 0.505877489594112,
+        "annualizedTotalReturn": 0.5004253547233046,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 0.0,
-        "comprehensiveCost": 468.1137553333333,
-        "costBasisResidual": -2.5000008463393897e-07,
-        "costBasisXirr": 0.5058774901325327,
+        "comprehensiveCost": 468.11375533333336,
+        "costBasisResidual": -2.499998572602635e-07,
+        "costBasisXirr": 0.5004253552580873,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
-        "currentCost": 1404.341266,
+        "currentCost": 1404.3412660000001,
         "dividendTotal": 0.0,
         "excludedNoPositionDays": 0,
         "feeTotal": -0.34126625,
-        "holdingCalendarDays": 182,
+        "holdingCalendarDays": 183,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 182,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 183,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20260601",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 0.0,
         "realizedPnlYtd": 0.0,
-        "totalReturn": 0.22645402609269616,
+        "totalReturn": 0.22559953293727808,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 574.12,
+        "closePrice": 573.72,
         "currency": "USD",
-        "dailyPnl": -20.01,
-        "dailyPnlPct": -1.14843575,
-        "marketValue": 1722.36,
-        "portfolioWeightPct": 1.3860336298172666,
+        "dailyPnl": -1.2,
+        "dailyPnlPct": -0.06967185,
+        "marketValue": 1721.16,
+        "portfolioWeightPct": 1.3895222618282574,
         "quantity": 3.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 318.018734,
-        "valuationDate": "20261130"
+        "unrealizedPnl": 316.818734,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20260601",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -3488,12 +3488,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 1,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -3554,29 +3554,29 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20260601",
             "averagePrice": 468.113755333,
             "costBasisMoney": 1404.341266,
             "currency": "USD",
-            "marketPrice": 574.12,
-            "marketValue": 1722.36,
+            "marketPrice": 573.72,
+            "marketValue": 1721.16,
             "pnlCurrency": "USD",
             "quantity": 3.0,
-            "totalPnl": 318.018734,
-            "totalPnlPct": 0.2264540263107244
+            "totalPnl": 316.818734,
+            "totalPnlPct": 0.22559953315507003
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 1404.341266,
           "quantity": 3.0,
-          "totalPnl": 318.018734,
-          "totalPnlPct": 0.2264540263107244
+          "totalPnl": 316.818734,
+          "totalPnlPct": 0.22559953315507003
         }
       },
       "summary": {
@@ -3596,22 +3596,22 @@
           "totals": {
             "costBasis": 1404.341266,
             "quantity": 3.0,
-            "totalPnl": 318.018734,
-            "totalPnlPct": 0.2264540263107244
+            "totalPnl": 316.818734,
+            "totalPnlPct": 0.22559953315507003
           }
         }
       }
     },
     "EWJV": {
       "accountPerformance": {
-        "aggregateReturn": 603.594552,
+        "aggregateReturn": 636.554552,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 0.22336321738093828,
+        "annualizedTotalReturn": 0.234702149200669,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 0.0,
         "comprehensiveCost": 35.82075746666667,
         "costBasisResidual": -9.99999883788405e-07,
-        "costBasisXirr": 0.17318575686946536,
+        "costBasisXirr": 0.18434242883696794,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -3619,46 +3619,46 @@
         "dividendTotal": 120.55,
         "excludedNoPositionDays": 0,
         "feeTotal": -1.445449,
-        "holdingCalendarDays": 503,
+        "holdingCalendarDays": 504,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 503,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 504,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20250715",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 0.0,
         "realizedPnlYtd": 0.0,
-        "totalReturn": 0.32025725612194245,
+        "totalReturn": 0.3379229340443074,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 45.88066666666667,
+        "closePrice": 46.43,
         "currency": "USD",
-        "dailyPnl": 10.768,
-        "dailyPnlPct": null,
-        "marketValue": 2752.84,
-        "portfolioWeightPct": 2.215291122358952,
+        "dailyPnl": 32.96,
+        "dailyPnlPct": 1.19723544,
+        "marketValue": 2785.8,
+        "portfolioWeightPct": 2.249024563086035,
         "quantity": 60.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 483.044552,
-        "valuationDate": "20261130"
+        "unrealizedPnl": 516.004552,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261130",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -3666,12 +3666,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 5,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -4738,77 +4738,77 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20250715",
             "averagePrice": 33.778922,
             "costBasisMoney": 101.336766,
             "currency": "USD",
-            "marketPrice": 45.8807,
-            "marketValue": 137.642,
+            "marketPrice": 46.43,
+            "marketValue": 139.29,
             "pnlCurrency": "USD",
             "quantity": 3.0,
-            "totalPnl": 36.305234,
-            "totalPnlPct": 0.35826319936043743
+            "totalPnl": 37.953234,
+            "totalPnlPct": 0.3745258063593622
           },
           {
             "acquisitionDate": "20250715",
             "averagePrice": 33.828958714,
             "costBasisMoney": 236.802711,
             "currency": "USD",
-            "marketPrice": 45.8807,
-            "marketValue": 321.164666667,
+            "marketPrice": 46.43,
+            "marketValue": 325.01,
             "pnlCurrency": "USD",
             "quantity": 7.0,
-            "totalPnl": 84.361956,
-            "totalPnlPct": 0.3562541815663589
+            "totalPnl": 88.207289,
+            "totalPnlPct": 0.3724927329907131
           },
           {
             "acquisitionDate": "20250910",
             "averagePrice": 39.34973985,
             "costBasisMoney": 786.994797,
             "currency": "USD",
-            "marketPrice": 45.8807,
-            "marketValue": 917.613333333,
+            "marketPrice": 46.43,
+            "marketValue": 928.6,
             "pnlCurrency": "USD",
             "quantity": 20.0,
-            "totalPnl": 130.618536,
-            "totalPnlPct": 0.16597128278092035
+            "totalPnl": 141.605203,
+            "totalPnlPct": 0.17993156186012244
           },
           {
             "acquisitionDate": "20251002",
             "averagePrice": 38.8332477,
             "costBasisMoney": 388.332477,
             "currency": "USD",
-            "marketPrice": 45.8807,
-            "marketValue": 458.806666667,
+            "marketPrice": 46.43,
+            "marketValue": 464.3,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": 70.47419,
-            "totalPnlPct": 0.18147900104682718
+            "totalPnl": 75.967523,
+            "totalPnlPct": 0.1956249541291907
           },
           {
             "acquisitionDate": "20251010",
             "averagePrice": 37.81643485,
             "costBasisMoney": 756.328697,
             "currency": "USD",
-            "marketPrice": 45.8807,
-            "marketValue": 917.613333333,
+            "marketPrice": 46.43,
+            "marketValue": 928.6,
             "pnlCurrency": "USD",
             "quantity": 20.0,
-            "totalPnl": 161.284636,
-            "totalPnlPct": 0.21324674925034612
+            "totalPnl": 172.271303,
+            "totalPnlPct": 0.2277730617432859
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 2269.795448,
           "quantity": 60.0,
-          "totalPnl": 483.044552,
-          "totalPnlPct": 0.2128141337254105
+          "totalPnl": 516.004552,
+          "totalPnlPct": 0.22733526602790158
         }
       },
       "summary": {
@@ -4828,8 +4828,8 @@
           "totals": {
             "costBasis": 2269.795448,
             "quantity": 60.0,
-            "totalPnl": 483.044552,
-            "totalPnlPct": 0.2128141337254105
+            "totalPnl": 516.004552,
+            "totalPnlPct": 0.22733526602790158
           }
         }
       }
@@ -4867,14 +4867,14 @@
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261113",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": null,
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_summary",
           "status": "not_applicable"
         }
@@ -4882,12 +4882,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 0,
             "coverageStatus": "not_applicable",
             "sourceMode": "official_activity_flex_summary",
@@ -5229,9 +5229,9 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_summary",
         "status": "not_applicable",
         "summary": {
@@ -5266,14 +5266,14 @@
     },
     "GE": {
       "accountPerformance": {
-        "aggregateReturn": 366.637713,
+        "aggregateReturn": 419.737713,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 1.8370577232044485,
+        "annualizedTotalReturn": 2.177068357151245,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 0.0,
         "comprehensiveCost": 295.0362287,
         "costBasisResidual": -2.5000008463393897e-07,
-        "costBasisXirr": 1.8370577253435791,
+        "costBasisXirr": 2.1770683594795504,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -5281,46 +5281,46 @@
         "dividendTotal": 0.0,
         "excludedNoPositionDays": 0,
         "feeTotal": -0.36228725,
-        "holdingCalendarDays": 41,
+        "holdingCalendarDays": 42,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 41,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 42,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20261020",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 0.0,
         "realizedPnlYtd": 0.0,
-        "totalReturn": 0.1242687090785779,
+        "totalReturn": 0.14226649878329672,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 331.7,
+        "closePrice": 337.01,
         "currency": "USD",
-        "dailyPnl": 77.6,
-        "dailyPnlPct": 2.3955053399999997,
-        "marketValue": 3317.0,
-        "portfolioWeightPct": 2.6692872280498117,
+        "dailyPnl": 53.1,
+        "dailyPnlPct": 1.60084414,
+        "marketValue": 3370.1,
+        "portfolioWeightPct": 2.720740067505293,
         "quantity": 10.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 366.637713,
-        "valuationDate": "20261130"
+        "unrealizedPnl": 419.737713,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261020",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -5328,12 +5328,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 1,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -5394,29 +5394,29 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20261020",
             "averagePrice": 295.0362287,
             "costBasisMoney": 2950.362287,
             "currency": "USD",
-            "marketPrice": 331.7,
-            "marketValue": 3317.0,
+            "marketPrice": 337.01,
+            "marketValue": 3370.1,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": 366.637713,
-            "totalPnlPct": 0.12426870917361343
+            "totalPnl": 419.737713,
+            "totalPnlPct": 0.14226649888031193
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 2950.362287,
           "quantity": 10.0,
-          "totalPnl": 366.637713,
-          "totalPnlPct": 0.12426870917361343
+          "totalPnl": 419.737713,
+          "totalPnlPct": 0.14226649888031193
         }
       },
       "summary": {
@@ -5436,22 +5436,22 @@
           "totals": {
             "costBasis": 2950.362287,
             "quantity": 10.0,
-            "totalPnl": 366.637713,
-            "totalPnlPct": 0.12426870917361343
+            "totalPnl": 419.737713,
+            "totalPnlPct": 0.14226649888031193
           }
         }
       }
     },
     "GLDM": {
       "accountPerformance": {
-        "aggregateReturn": -709.648806,
+        "aggregateReturn": -733.448806,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": -0.18223837802065945,
+        "annualizedTotalReturn": -0.18757787736588488,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 0.0,
         "comprehensiveCost": 81.86784008571429,
         "costBasisResidual": -1.999998858082108e-06,
-        "costBasisXirr": -0.1822383775718241,
+        "costBasisXirr": -0.18757787692068745,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -5459,46 +5459,46 @@
         "dividendTotal": 0.0,
         "excludedNoPositionDays": 0,
         "feeTotal": -2.648808,
-        "holdingCalendarDays": 424,
+        "holdingCalendarDays": 425,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 424,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 425,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20251002",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 0.0,
         "realizedPnlYtd": 0.0,
-        "totalReturn": -0.20840439608703082,
+        "totalReturn": -0.2148523372875667,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 71.73,
+        "closePrice": 71.39,
         "currency": "USD",
-        "dailyPnl": -44.8,
-        "dailyPnlPct": null,
-        "marketValue": 5021.1,
-        "portfolioWeightPct": 4.040626500078658,
+        "dailyPnl": -23.8,
+        "dailyPnlPct": -0.47399972,
+        "marketValue": 4997.3,
+        "portfolioWeightPct": 4.0344067948559985,
         "quantity": 70.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": -709.648806,
-        "valuationDate": "20261130"
+        "unrealizedPnl": -733.448806,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261130",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -5506,12 +5506,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 8,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -6008,113 +6008,113 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20251002",
             "averagePrice": 76.2336477,
             "costBasisMoney": 762.336477,
             "currency": "USD",
-            "marketPrice": 71.73,
-            "marketValue": 717.3,
+            "marketPrice": 71.39,
+            "marketValue": 713.9,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -45.036477,
-            "totalPnlPct": -0.059076901550389804
+            "totalPnl": -48.436477,
+            "totalPnlPct": -0.06353687441352751
           },
           {
             "acquisitionDate": "20251021",
             "averagePrice": 82.4936477,
             "costBasisMoney": 824.936477,
             "currency": "USD",
-            "marketPrice": 71.73,
-            "marketValue": 717.3,
+            "marketPrice": 71.39,
+            "marketValue": 713.9,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -107.636477,
-            "totalPnlPct": -0.13047850349815482
+            "totalPnl": -111.036477,
+            "totalPnlPct": -0.13460003296714446
           },
           {
             "acquisitionDate": "20251029",
             "averagePrice": 77.5336477,
             "costBasisMoney": 775.336477,
             "currency": "USD",
-            "marketPrice": 71.73,
-            "marketValue": 717.3,
+            "marketPrice": 71.39,
+            "marketValue": 713.9,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -58.036477,
-            "totalPnlPct": -0.07485327818518205
+            "totalPnl": -61.436477,
+            "totalPnlPct": -0.07923847106705906
           },
           {
             "acquisitionDate": "20260318",
             "averagePrice": 96.4320257,
             "costBasisMoney": 964.320257,
             "currency": "USD",
-            "marketPrice": 71.73,
-            "marketValue": 717.3,
+            "marketPrice": 71.39,
+            "marketValue": 713.9,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -247.020257,
-            "totalPnlPct": -0.25615997922565675
+            "totalPnl": -250.420257,
+            "totalPnlPct": -0.2596857788501274
           },
           {
             "acquisitionDate": "20260610",
             "averagePrice": 81.9686544,
             "costBasisMoney": 409.843272,
             "currency": "USD",
-            "marketPrice": 71.73,
-            "marketValue": 358.65,
+            "marketPrice": 71.39,
+            "marketValue": 356.95,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": -51.193272,
-            "totalPnlPct": -0.12490938731330449
+            "totalPnl": -52.893272,
+            "totalPnlPct": -0.12905731437748233
           },
           {
             "acquisitionDate": "20260624",
             "averagePrice": 78.6670544,
             "costBasisMoney": 393.335272,
             "currency": "USD",
-            "marketPrice": 71.73,
-            "marketValue": 358.65,
+            "marketPrice": 71.39,
+            "marketValue": 356.95,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": -34.685272,
-            "totalPnlPct": -0.08818246028034832
+            "totalPnl": -36.385272,
+            "totalPnlPct": -0.09250447287625913
           },
           {
             "acquisitionDate": "20260928",
             "averagePrice": 82.0320287,
             "costBasisMoney": 820.320287,
             "currency": "USD",
-            "marketPrice": 71.73,
-            "marketValue": 717.3,
+            "marketPrice": 71.39,
+            "marketValue": 713.9,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -103.020287,
-            "totalPnlPct": -0.12558544343302336
+            "totalPnl": -106.420287,
+            "totalPnlPct": -0.12973016599307874
           },
           {
             "acquisitionDate": "20261112",
             "averagePrice": 78.0320287,
             "costBasisMoney": 780.320287,
             "currency": "USD",
-            "marketPrice": 71.73,
-            "marketValue": 717.3,
+            "marketPrice": 71.39,
+            "marketValue": 713.9,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -63.020287,
-            "totalPnlPct": -0.08076207686754658
+            "totalPnl": -66.420287,
+            "totalPnlPct": -0.0851192620601443
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 5730.748806,
           "quantity": 70.0,
-          "totalPnl": -709.6488059999999,
-          "totalPnlPct": -0.12383177661826833
+          "totalPnl": -733.448806,
+          "totalPnlPct": -0.12798481155413602
         }
       },
       "summary": {
@@ -6134,22 +6134,22 @@
           "totals": {
             "costBasis": 5730.748806,
             "quantity": 70.0,
-            "totalPnl": -709.6488059999999,
-            "totalPnlPct": -0.12383177661826833
+            "totalPnl": -733.448806,
+            "totalPnlPct": -0.12798481155413602
           }
         }
       }
     },
     "IBKR": {
       "accountPerformance": {
-        "aggregateReturn": 50.447682,
+        "aggregateReturn": -10.552317999999998,
         "annualizedReturnMethodology": "按获审 canonical 日链中归属于 IBKR 股票奖励的 Grant Activity作为外部资本流，连同逐笔交易、税后股息与期末完成收盘市值计算资金加权年化 XIRR。正 Grant Activity 作为投入，负值作为奖励扣缴／转出；不把股票奖励按零成本误算为投资收益。",
-        "annualizedTotalReturn": 0.23848995627193587,
+        "annualizedTotalReturn": 0.1886460564044416,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 0.0,
         "comprehensiveCost": 76.5276159,
         "costBasisResidual": 536.953884449,
-        "costBasisXirr": 0.06262255865381652,
+        "costBasisXirr": -0.021618370435208305,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -6157,46 +6157,46 @@
         "dividendTotal": 5.260000000000002,
         "excludedNoPositionDays": 0,
         "feeTotal": -0.6877215510000001,
-        "holdingCalendarDays": 745,
+        "holdingCalendarDays": 746,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 745,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 746,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20241115",
         "methodology": "按获审 canonical 日链中归属于 IBKR 股票奖励的 Grant Activity作为外部资本流，连同逐笔交易、税后股息与期末完成收盘市值计算资金加权年化 XIRR。正 Grant Activity 作为投入，负值作为奖励扣缴／转出；不把股票奖励按零成本误算为投资收益。以首笔获审 Grant Activity 至完成收盘日的连续持仓为期间，使用同一组奖励资本流、交易、税后股息与期末市值直接计算非年化资金加权累计收益率；四个旧 V1 缺少 Grant 字段但持仓数量完全未变的交易日按可审计零变动兼容处理。",
         "realizedPnl": 0.0,
         "realizedPnlYtd": 0.0,
-        "totalReturn": 0.5473995900318471,
+        "totalReturn": 0.4236232845165513,
         "totalReturnMethodology": "以首笔获审 Grant Activity 至完成收盘日的连续持仓为期间，使用同一组奖励资本流、交易、税后股息与期末市值直接计算非年化资金加权累计收益率；四个旧 V1 缺少 Grant 字段但持仓数量完全未变的交易日按可审计零变动兼容处理。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 79.05,
+        "closePrice": 76.0,
         "currency": "USD",
-        "dailyPnl": 16.4,
-        "dailyPnlPct": 1.04819123,
-        "marketValue": 1581.0,
-        "portfolioWeightPct": 1.2722770900050504,
+        "dailyPnl": -61.0,
+        "dailyPnlPct": -3.85831752,
+        "marketValue": 1520.0,
+        "portfolioWeightPct": 1.2271223116845333,
         "quantity": 20.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 45.187682,
-        "valuationDate": "20261130"
+        "unrealizedPnl": -15.812318,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
-          "latestEventDate": "20261019",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestEventDate": "20261201",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -6204,12 +6204,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 24,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -6218,6 +6218,30 @@
         }
       },
       "eventTimeline": [
+        {
+          "amount": 2.7,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "INTERACTIVE BROKERS GRO-CL A",
+            "metadata": {
+              "exDate": "20261201",
+              "payDate": "20261214"
+            },
+            "mtmPnl": null,
+            "price": 0.15,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 0.3
+          },
+          "eventTime": "20261130",
+          "eventType": "dividend_accrual_change",
+          "quantity": 20.0,
+          "symbol": "IBKR",
+          "tradeDate": "20261201"
+        },
         {
           "amount": -71.079319358,
           "currency": "USD",
@@ -7777,6 +7801,54 @@
         }
       ],
       "events": [
+        {
+          "amount": 2.7,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "INTERACTIVE BROKERS GRO-CL A",
+            "metadata": {
+              "exDate": "20261201",
+              "payDate": "20261214"
+            },
+            "mtmPnl": null,
+            "price": 0.15,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 0.3
+          },
+          "eventTime": "20261201",
+          "eventType": "open_dividend_accrual",
+          "quantity": 20.0,
+          "symbol": "IBKR",
+          "tradeDate": "20261201"
+        },
+        {
+          "amount": 2.7,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "INTERACTIVE BROKERS GRO-CL A",
+            "metadata": {
+              "exDate": "20261201",
+              "payDate": "20261214"
+            },
+            "mtmPnl": null,
+            "price": 0.15,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 0.3
+          },
+          "eventTime": "20261130",
+          "eventType": "dividend_accrual_change",
+          "quantity": 20.0,
+          "symbol": "IBKR",
+          "tradeDate": "20261201"
+        },
         {
           "amount": -71.079319358,
           "currency": "USD",
@@ -11542,315 +11614,315 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20251114",
             "averagePrice": 64.750222124,
             "costBasisMoney": 29.441926,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 35.944035,
+            "marketPrice": 76.0,
+            "marketValue": 34.5572,
             "pnlCurrency": "USD",
             "quantity": 0.4547,
-            "totalPnl": 6.502109,
-            "totalPnlPct": 0.22084523274734133
+            "totalPnl": 5.115274,
+            "totalPnlPct": 0.17374114723337056
           },
           {
             "acquisitionDate": "20251114",
             "averagePrice": 64.8689734,
             "costBasisMoney": 324.344867,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 395.25,
+            "marketPrice": 76.0,
+            "marketValue": 380.0,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": 70.905133,
-            "totalPnlPct": 0.2186103133243049
+            "totalPnl": 55.655133,
+            "totalPnlPct": 0.17159245809800344
           },
           {
             "acquisitionDate": "20251128",
             "averagePrice": 65.020098267,
             "costBasisMoney": 25.143272,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 30.568635,
+            "marketPrice": 76.0,
+            "marketValue": 29.3892,
             "pnlCurrency": "USD",
             "quantity": 0.3867,
-            "totalPnl": 5.425363,
-            "totalPnlPct": 0.21577792261882225
+            "totalPnl": 4.245928,
+            "totalPnlPct": 0.16886935001936104
           },
           {
             "acquisitionDate": "20251128",
             "averagePrice": 65.020123916,
             "costBasisMoney": 26.23562,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 31.896675,
+            "marketPrice": 76.0,
+            "marketValue": 30.666,
             "pnlCurrency": "USD",
             "quantity": 0.4035,
-            "totalPnl": 5.661055,
-            "totalPnlPct": 0.21577744303355514
+            "totalPnl": 4.43038,
+            "totalPnlPct": 0.16886888893801635
           },
           {
             "acquisitionDate": "20251212",
             "averagePrice": 64.150442338,
             "costBasisMoney": 8.121446,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 10.00773,
+            "marketPrice": 76.0,
+            "marketValue": 9.6216,
             "pnlCurrency": "USD",
             "quantity": 0.1266,
-            "totalPnl": 1.886284,
-            "totalPnlPct": 0.23225962470230055
+            "totalPnl": 1.500154,
+            "totalPnlPct": 0.18471513570366654
           },
           {
             "acquisitionDate": "20251226",
             "averagePrice": 66.160374251,
             "costBasisMoney": 8.839026,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 10.56108,
+            "marketPrice": 76.0,
+            "marketValue": 10.1536,
             "pnlCurrency": "USD",
             "quantity": 0.1336,
-            "totalPnl": 1.722054,
-            "totalPnlPct": 0.19482395458504137
+            "totalPnl": 1.314574,
+            "totalPnlPct": 0.14872385260547935
           },
           {
             "acquisitionDate": "20260106",
             "averagePrice": 72.880037061,
             "costBasisMoney": 33.430073,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 36.260235,
+            "marketPrice": 76.0,
+            "marketValue": 34.8612,
             "pnlCurrency": "USD",
             "quantity": 0.4587,
-            "totalPnl": 2.830162,
-            "totalPnlPct": 0.08465916302366436
+            "totalPnl": 1.431127,
+            "totalPnlPct": 0.04280956849839963
           },
           {
             "acquisitionDate": "20260128",
             "averagePrice": 75.4645,
             "costBasisMoney": 0.150929,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 0.1581,
+            "marketPrice": 76.0,
+            "marketValue": 0.152,
             "pnlCurrency": "USD",
             "quantity": 0.002,
-            "totalPnl": 0.007171,
-            "totalPnlPct": 0.04751240649576954
+            "totalPnl": 0.001071,
+            "totalPnlPct": 0.007096051785939083
           },
           {
             "acquisitionDate": "20260212",
             "averagePrice": 73.060046735,
             "costBasisMoney": 53.151184,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 57.508875,
+            "marketPrice": 76.0,
+            "marketValue": 55.29,
             "pnlCurrency": "USD",
             "quantity": 0.7275,
-            "totalPnl": 4.357691,
-            "totalPnlPct": 0.08198671547937672
+            "totalPnl": 2.138816,
+            "totalPnlPct": 0.040240232465940926
           },
           {
             "acquisitionDate": "20260227",
             "averagePrice": 71.190111391,
             "costBasisMoney": 33.872255,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 37.61199,
+            "marketPrice": 76.0,
+            "marketValue": 36.1608,
             "pnlCurrency": "USD",
             "quantity": 0.4758,
-            "totalPnl": 3.739735,
-            "totalPnlPct": 0.11040702781671902
+            "totalPnl": 2.288545,
+            "totalPnlPct": 0.06756399891297464
           },
           {
             "acquisitionDate": "20260326",
             "averagePrice": 66.200177891,
             "costBasisMoney": 20.839816,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 24.88494,
+            "marketPrice": 76.0,
+            "marketValue": 23.9248,
             "pnlCurrency": "USD",
             "quantity": 0.3148,
-            "totalPnl": 4.045124,
-            "totalPnlPct": 0.19410555256341996
+            "totalPnl": 3.084984,
+            "totalPnlPct": 0.1480331688149262
           },
           {
             "acquisitionDate": "20260327",
             "averagePrice": 64.222307692,
             "costBasisMoney": 0.166978,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 0.20553,
+            "marketPrice": 76.0,
+            "marketValue": 0.1976,
             "pnlCurrency": "USD",
             "quantity": 0.0026,
-            "totalPnl": 0.038552,
-            "totalPnlPct": 0.23088071482470748
+            "totalPnl": 0.030622,
+            "totalPnlPct": 0.18338942854747334
           },
           {
             "acquisitionDate": "20260415",
             "averagePrice": 79.75,
             "costBasisMoney": 0.0957,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 0.09486,
+            "marketPrice": 76.0,
+            "marketValue": 0.0912,
             "pnlCurrency": "USD",
             "quantity": 0.0012,
-            "totalPnl": -0.00084,
-            "totalPnlPct": -0.00877742946708464
+            "totalPnl": -0.0045,
+            "totalPnlPct": -0.047021943573667714
           },
           {
             "acquisitionDate": "20260505",
             "averagePrice": 83.91,
             "costBasisMoney": 37.59168,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 35.4144,
+            "marketPrice": 76.0,
+            "marketValue": 34.048,
             "pnlCurrency": "USD",
             "quantity": 0.448,
-            "totalPnl": -2.17728,
-            "totalPnlPct": -0.0579191991419378
+            "totalPnl": -3.54368,
+            "totalPnlPct": -0.09426766773924444
           },
           {
             "acquisitionDate": "20260703",
             "averagePrice": 91.330008637,
             "costBasisMoney": 42.294927,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 36.608055,
+            "marketPrice": 76.0,
+            "marketValue": 35.1956,
             "pnlCurrency": "USD",
             "quantity": 0.4631,
-            "totalPnl": -5.686872,
-            "totalPnlPct": -0.13445754380897737
+            "totalPnl": -7.099327,
+            "totalPnlPct": -0.1678529200440516
           },
           {
             "acquisitionDate": "20260707",
             "averagePrice": 94.570028002,
             "costBasisMoney": 30.394807,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 25.40667,
+            "marketPrice": 76.0,
+            "marketValue": 24.4264,
             "pnlCurrency": "USD",
             "quantity": 0.3214,
-            "totalPnl": -4.988137,
-            "totalPnlPct": -0.16411148786040983
+            "totalPnl": -5.968407,
+            "totalPnlPct": -0.1963627207766116
           },
           {
             "acquisitionDate": "20260717",
             "averagePrice": 90.530009193,
             "costBasisMoney": 39.389607,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 34.394655,
+            "marketPrice": 76.0,
+            "marketValue": 33.0676,
             "pnlCurrency": "USD",
             "quantity": 0.4351,
-            "totalPnl": -4.994952,
-            "totalPnlPct": -0.12680888133765844
+            "totalPnl": -6.322007,
+            "totalPnlPct": -0.16049936725695182
           },
           {
             "acquisitionDate": "20260807",
             "averagePrice": 87.831149733,
             "costBasisMoney": 3.284885,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 2.95647,
+            "marketPrice": 76.0,
+            "marketValue": 2.8424,
             "pnlCurrency": "USD",
             "quantity": 0.0374,
-            "totalPnl": -0.328415,
-            "totalPnlPct": -0.09997762478747353
+            "totalPnl": -0.442485,
+            "totalPnlPct": -0.13470334577922818
           },
           {
             "acquisitionDate": "20260811",
             "averagePrice": 89.780427227,
             "costBasisMoney": 12.398677,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 10.916805,
+            "marketPrice": 76.0,
+            "marketValue": 10.4956,
             "pnlCurrency": "USD",
             "quantity": 0.1381,
-            "totalPnl": -1.481872,
-            "totalPnlPct": -0.1195185583106972
+            "totalPnl": -1.903077,
+            "totalPnlPct": -0.153490328040645
           },
           {
             "acquisitionDate": "20260903",
             "averagePrice": 92.950005818,
             "costBasisMoney": 63.903129,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 54.346875,
+            "marketPrice": 76.0,
+            "marketValue": 52.25,
             "pnlCurrency": "USD",
             "quantity": 0.6875,
-            "totalPnl": -9.556254,
-            "totalPnlPct": -0.1495428181615332
+            "totalPnl": -11.653129,
+            "totalPnlPct": -0.18235615661323876
           },
           {
             "acquisitionDate": "20260930",
             "averagePrice": 85.420078993,
             "costBasisMoney": 34.603674,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 32.023155,
+            "marketPrice": 76.0,
+            "marketValue": 30.7876,
             "pnlCurrency": "USD",
             "quantity": 0.4051,
-            "totalPnl": -2.580519,
-            "totalPnlPct": -0.07457355539761472
+            "totalPnl": -3.816074,
+            "totalPnlPct": -0.11027944604957265
           },
           {
             "acquisitionDate": "20261002",
             "averagePrice": 88.3,
             "costBasisMoney": 63.0462,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 56.4417,
+            "marketPrice": 76.0,
+            "marketValue": 54.264,
             "pnlCurrency": "USD",
             "quantity": 0.714,
-            "totalPnl": -6.6045,
-            "totalPnlPct": -0.10475651189127973
+            "totalPnl": -8.7822,
+            "totalPnlPct": -0.1392978482446206
           },
           {
             "acquisitionDate": "20261019",
             "averagePrice": 81.998903,
             "costBasisMoney": 573.992321,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 553.35,
+            "marketPrice": 76.0,
+            "marketValue": 532.0,
             "pnlCurrency": "USD",
             "quantity": 7.0,
-            "totalPnl": -20.642321,
-            "totalPnlPct": -0.03596271281824344
+            "totalPnl": -41.992321,
+            "totalPnlPct": -0.07315833237427578
           },
           {
             "acquisitionDate": "20261019",
             "averagePrice": 82.401250869,
             "costBasisMoney": 71.079319,
             "currency": "USD",
-            "marketPrice": 79.05,
-            "marketValue": 68.18853,
+            "marketPrice": 76.0,
+            "marketValue": 65.5576,
             "pnlCurrency": "USD",
             "quantity": 0.8626,
-            "totalPnl": -2.890789,
-            "totalPnlPct": -0.040669902872873614
+            "totalPnl": -5.521719,
+            "totalPnlPct": -0.07768390409030228
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 1535.812318,
           "quantity": 20.0,
-          "totalPnl": 45.18768200000001,
-          "totalPnlPct": 0.029422658921531068
+          "totalPnl": -15.812317999999996,
+          "totalPnlPct": -0.010295735888218078
         }
       },
       "summary": {
         "isCurrentlyHeld": true,
         "lifecycle": {
-          "displayEventCount": 83,
+          "displayEventCount": 84,
           "earliestTradeDate": "20241115",
-          "eventCount": 172,
-          "latestTradeDate": "20261019",
-          "returnedEventCount": 172,
+          "eventCount": 174,
+          "latestTradeDate": "20261201",
+          "returnedEventCount": 174,
           "truncated": false
         },
         "positionLots": {
@@ -11860,22 +11932,22 @@
           "totals": {
             "costBasis": 1535.812318,
             "quantity": 20.0,
-            "totalPnl": 45.18768200000001,
-            "totalPnlPct": 0.029422658921531068
+            "totalPnl": -15.812317999999996,
+            "totalPnlPct": -0.010295735888218078
           }
         }
       }
     },
     "INTC": {
       "accountPerformance": {
-        "aggregateReturn": -323.882409,
+        "aggregateReturn": -257.082409,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": -0.9378836877498553,
+        "annualizedTotalReturn": -0.8827388191067729,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 42.758165,
         "comprehensiveCost": 75.39412045,
         "costBasisResidual": -6.000000212225132e-07,
-        "costBasisXirr": -0.9381622780056085,
+        "costBasisXirr": -0.8841243625221613,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -11883,46 +11955,46 @@
         "dividendTotal": 0.0,
         "excludedNoPositionDays": 639,
         "feeTotal": -1.8824100000000001,
-        "holdingCalendarDays": 711,
+        "holdingCalendarDays": 712,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 72,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 73,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20241219",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 42.758165,
         "realizedPnlYtd": 0.0,
-        "totalReturn": -0.3597718612828794,
+        "totalReturn": -0.28806807820977265,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 59.2,
+        "closePrice": 62.54,
         "currency": "USD",
-        "dailyPnl": 36.0,
-        "dailyPnlPct": 3.1358885,
-        "marketValue": 1184.0,
-        "portfolioWeightPct": 0.9527995411549525,
+        "dailyPnl": 66.8,
+        "dailyPnlPct": 5.641891889999999,
+        "marketValue": 1250.8,
+        "portfolioWeightPct": 1.0097924917467198,
         "quantity": 20.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": -366.640574,
-        "valuationDate": "20261130"
+        "unrealizedPnl": -299.840574,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261030",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -11930,12 +12002,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 2,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -12384,41 +12456,41 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20261022",
             "averagePrice": 86.0320287,
             "costBasisMoney": 860.320287,
             "currency": "USD",
-            "marketPrice": 59.2,
-            "marketValue": 592.0,
+            "marketPrice": 62.54,
+            "marketValue": 625.4,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -268.320287,
-            "totalPnlPct": -0.3118841797113172
+            "totalPnl": -234.920287,
+            "totalPnlPct": -0.27306142903962466
           },
           {
             "acquisitionDate": "20261030",
             "averagePrice": 69.0320287,
             "costBasisMoney": 690.320287,
             "currency": "USD",
-            "marketPrice": 59.2,
-            "marketValue": 592.0,
+            "marketPrice": 62.54,
+            "marketValue": 625.4,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -98.320287,
-            "totalPnlPct": -0.14242705719584334
+            "totalPnl": -64.920287,
+            "totalPnlPct": -0.09404371886871696
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 1550.640574,
           "quantity": 20.0,
-          "totalPnl": -366.640574,
-          "totalPnlPct": -0.23644458951194708
+          "totalPnl": -299.840574,
+          "totalPnlPct": -0.19336561871751978
         }
       },
       "summary": {
@@ -12438,22 +12510,22 @@
           "totals": {
             "costBasis": 1550.640574,
             "quantity": 20.0,
-            "totalPnl": -366.640574,
-            "totalPnlPct": -0.23644458951194708
+            "totalPnl": -299.840574,
+            "totalPnlPct": -0.19336561871751978
           }
         }
       }
     },
     "KHC": {
       "accountPerformance": {
-        "aggregateReturn": 38.21382599999998,
+        "aggregateReturn": -15.786174000000017,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 0.006606473304727714,
+        "annualizedTotalReturn": -0.0027363174432175974,
         "cashFlowQuality": "complete",
         "closedPositionTotal": -85.778293,
         "comprehensiveCost": 24.96786174,
         "costBasisResidual": -2.000000222324161e-06,
-        "costBasisXirr": -0.04086913638580393,
+        "costBasisXirr": -0.054156924781465984,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -12461,46 +12533,46 @@
         "dividendTotal": 291.59999999999997,
         "excludedNoPositionDays": 0,
         "feeTotal": -3.7861751999999997,
-        "holdingCalendarDays": 731,
+        "holdingCalendarDays": 732,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 731,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 732,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20241129",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": -85.778293,
         "realizedPnlYtd": -90.13095100000001,
-        "totalReturn": 0.013274871818927905,
+        "totalReturn": -0.005480079358407443,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 25.35,
+        "closePrice": 24.81,
         "currency": "USD",
-        "dailyPnl": -114.0,
-        "dailyPnlPct": -4.30351076,
-        "marketValue": 2535.0,
-        "portfolioWeightPct": 2.039988882455916,
+        "dailyPnl": -54.0,
+        "dailyPnlPct": -2.1301775099999998,
+        "marketValue": 2481.0,
+        "portfolioWeightPct": 2.002954246900873,
         "quantity": 100.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": -167.607881,
-        "valuationDate": "20261130"
+        "unrealizedPnl": -221.607881,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20260925",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -12508,12 +12580,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 3,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -17582,53 +17654,53 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20250110",
             "averagePrice": 28.719810233,
             "costBasisMoney": 861.594307,
             "currency": "USD",
-            "marketPrice": 25.35,
-            "marketValue": 760.5,
+            "marketPrice": 24.81,
+            "marketValue": 744.3,
             "pnlCurrency": "USD",
             "quantity": 30.0,
-            "totalPnl": -101.094307,
-            "totalPnlPct": -0.11733400067602814
+            "totalPnl": -117.294307,
+            "totalPnlPct": -0.13613635332434945
           },
           {
             "acquisitionDate": "20250613",
             "averagePrice": 26.367391425,
             "costBasisMoney": 1054.695657,
             "currency": "USD",
-            "marketPrice": 25.35,
-            "marketValue": 1014.0,
+            "marketPrice": 24.81,
+            "marketValue": 992.4,
             "pnlCurrency": "USD",
             "quantity": 40.0,
-            "totalPnl": -40.695657,
-            "totalPnlPct": -0.038585213402466866
+            "totalPnl": -62.295657,
+            "totalPnlPct": -0.05906505501046166
           },
           {
             "acquisitionDate": "20250902",
             "averagePrice": 26.210597233,
             "costBasisMoney": 786.317917,
             "currency": "USD",
-            "marketPrice": 25.35,
-            "marketValue": 760.5,
+            "marketPrice": 24.81,
+            "marketValue": 744.3,
             "pnlCurrency": "USD",
             "quantity": 30.0,
-            "totalPnl": -25.817917,
-            "totalPnlPct": -0.03283394215217914
+            "totalPnl": -42.017917,
+            "totalPnlPct": -0.05343629604716231
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 2702.607881,
           "quantity": 100.0,
-          "totalPnl": -167.607881,
-          "totalPnlPct": -0.0620170917795085
+          "totalPnl": -221.607881,
+          "totalPnlPct": -0.08199779278302194
         }
       },
       "summary": {
@@ -17648,22 +17720,22 @@
           "totals": {
             "costBasis": 2702.607881,
             "quantity": 100.0,
-            "totalPnl": -167.607881,
-            "totalPnlPct": -0.0620170917795085
+            "totalPnl": -221.607881,
+            "totalPnlPct": -0.08199779278302194
           }
         }
       }
     },
     "KO": {
       "accountPerformance": {
-        "aggregateReturn": 1736.153368,
+        "aggregateReturn": 1647.953368,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 0.3486367469339844,
+        "annualizedTotalReturn": 0.33220627418328774,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 274.972407,
         "comprehensiveCost": 57.35881404444444,
         "costBasisResidual": -2.749999566731276e-06,
-        "costBasisXirr": 0.2761133678241856,
+        "costBasisXirr": 0.25862788314346774,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -17671,46 +17743,46 @@
         "dividendTotal": 119.46,
         "excludedNoPositionDays": 0,
         "feeTotal": -3.1066335699999996,
-        "holdingCalendarDays": 728,
+        "holdingCalendarDays": 729,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 728,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 729,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20241202",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 274.972407,
         "realizedPnlYtd": 0.0,
-        "totalReturn": 0.8158427002559592,
+        "totalReturn": 0.7733793933585351,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 95.94,
+        "closePrice": 93.98,
         "currency": "USD",
-        "dailyPnl": -65.7,
-        "dailyPnlPct": -1.49897331,
-        "marketValue": 4317.3,
-        "portfolioWeightPct": 3.474257989044152,
+        "dailyPnl": -88.2,
+        "dailyPnlPct": -2.04294351,
+        "marketValue": 4229.1,
+        "portfolioWeightPct": 3.4142256370691184,
         "quantity": 45.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 1341.720961,
-        "valuationDate": "20261130"
+        "unrealizedPnl": 1253.520961,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
-          "latestEventDate": "20261001",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestEventDate": "20261201",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -17718,12 +17790,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 4,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -17732,6 +17804,30 @@
         }
       },
       "eventTimeline": [
+        {
+          "amount": 21.47,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "COCA-COLA CO/THE",
+            "metadata": {
+              "exDate": "20261201",
+              "payDate": "20261215"
+            },
+            "mtmPnl": null,
+            "price": 0.53,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 2.38
+          },
+          "eventTime": "20261130",
+          "eventType": "dividend_accrual_change",
+          "quantity": 45.0,
+          "symbol": "KO",
+          "tradeDate": "20261201"
+        },
         {
           "amount": 21.46,
           "currency": "USD",
@@ -18572,6 +18668,54 @@
         }
       ],
       "events": [
+        {
+          "amount": 21.46,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "COCA-COLA CO/THE",
+            "metadata": {
+              "exDate": "20261201",
+              "payDate": "20261215"
+            },
+            "mtmPnl": null,
+            "price": 0.53,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 2.39
+          },
+          "eventTime": "20261201",
+          "eventType": "open_dividend_accrual",
+          "quantity": 45.0,
+          "symbol": "KO",
+          "tradeDate": "20261201"
+        },
+        {
+          "amount": 21.47,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "COCA-COLA CO/THE",
+            "metadata": {
+              "exDate": "20261201",
+              "payDate": "20261215"
+            },
+            "mtmPnl": null,
+            "price": 0.53,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 2.38
+          },
+          "eventTime": "20261130",
+          "eventType": "dividend_accrual_change",
+          "quantity": 45.0,
+          "symbol": "KO",
+          "tradeDate": "20261201"
+        },
         {
           "amount": -2.39,
           "currency": "USD",
@@ -21635,75 +21779,75 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20250106",
             "averagePrice": 61.2340607,
             "costBasisMoney": 612.340607,
             "currency": "USD",
-            "marketPrice": 95.94,
-            "marketValue": 959.4,
+            "marketPrice": 93.98,
+            "marketValue": 939.8,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": 347.059393,
-            "totalPnlPct": 0.5667750742520984
+            "totalPnl": 327.459393,
+            "totalPnlPct": 0.5347667446134272
           },
           {
             "acquisitionDate": "20250106",
             "averagePrice": 61.4165478,
             "costBasisMoney": 614.165478,
             "currency": "USD",
-            "marketPrice": 95.94,
-            "marketValue": 959.4,
+            "marketPrice": 93.98,
+            "marketValue": 939.8,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": 345.234522,
-            "totalPnlPct": 0.5621197126289799
+            "totalPnl": 325.634522,
+            "totalPnlPct": 0.5302064893982856
           },
           {
             "acquisitionDate": "20250723",
             "averagePrice": 68.73653485,
             "costBasisMoney": 1374.730697,
             "currency": "USD",
-            "marketPrice": 95.94,
-            "marketValue": 1918.8,
+            "marketPrice": 93.98,
+            "marketValue": 1879.6,
             "pnlCurrency": "USD",
             "quantity": 20.0,
-            "totalPnl": 544.069303,
-            "totalPnlPct": 0.3957642789146215
+            "totalPnl": 504.869303,
+            "totalPnlPct": 0.3672496032144687
           },
           {
             "acquisitionDate": "20260210",
             "averagePrice": 74.8684514,
             "costBasisMoney": 374.342257,
             "currency": "USD",
-            "marketPrice": 95.94,
-            "marketValue": 479.7,
+            "marketPrice": 93.98,
+            "marketValue": 469.9,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": 105.357743,
-            "totalPnlPct": 0.2814476352318408
+            "totalPnl": 95.557743,
+            "totalPnlPct": 0.25526838398049195
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 2975.579039,
           "quantity": 45.0,
-          "totalPnl": 1341.720961,
-          "totalPnlPct": 0.45091087933288804
+          "totalPnl": 1253.520961,
+          "totalPnlPct": 0.421269589740513
         }
       },
       "summary": {
         "isCurrentlyHeld": true,
         "lifecycle": {
-          "displayEventCount": 37,
+          "displayEventCount": 38,
           "earliestTradeDate": "20241202",
-          "eventCount": 127,
-          "latestTradeDate": "20261001",
-          "returnedEventCount": 127,
+          "eventCount": 129,
+          "latestTradeDate": "20261201",
+          "returnedEventCount": 129,
           "truncated": false
         },
         "positionLots": {
@@ -21713,22 +21857,22 @@
           "totals": {
             "costBasis": 2975.579039,
             "quantity": 45.0,
-            "totalPnl": 1341.720961,
-            "totalPnlPct": 0.45091087933288804
+            "totalPnl": 1253.520961,
+            "totalPnlPct": 0.421269589740513
           }
         }
       }
     },
     "MCD": {
       "accountPerformance": {
-        "aggregateReturn": 762.2655320000001,
+        "aggregateReturn": 630.265532,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 0.09648410238775437,
+        "annualizedTotalReturn": 0.07976330391986888,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 910.374685,
         "comprehensiveCost": 240.3067234,
         "costBasisResidual": -4.5000015234109014e-06,
-        "costBasisXirr": -0.06734861836693948,
+        "costBasisXirr": -0.09662054691437086,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -21736,46 +21880,46 @@
         "dividendTotal": 149.44000000000003,
         "excludedNoPositionDays": 55,
         "feeTotal": -7.97447215,
-        "holdingCalendarDays": 665,
+        "holdingCalendarDays": 666,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 610,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 611,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20250203",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 910.374685,
         "realizedPnlYtd": 612.207002,
-        "totalReturn": 0.1657620645413631,
+        "totalReturn": 0.1365375575617101,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 278.41999999999996,
+        "closePrice": 271.82,
         "currency": "USD",
-        "dailyPnl": -84.0,
-        "dailyPnlPct": -1.4860943999999998,
-        "marketValue": 5568.4,
-        "portfolioWeightPct": 4.4810548690601655,
+        "dailyPnl": -132.0,
+        "dailyPnlPct": -2.37051936,
+        "marketValue": 5436.4,
+        "portfolioWeightPct": 4.388899825816972,
         "quantity": 20.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": -297.549153,
-        "valuationDate": "20261130"
+        "unrealizedPnl": -429.549153,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
-          "latestEventDate": "20261125",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestEventDate": "20261201",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -21783,12 +21927,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 4,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -21797,6 +21941,30 @@
         }
       },
       "eventTimeline": [
+        {
+          "amount": 34.74,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "MC DONALD'S-CORP",
+            "metadata": {
+              "exDate": "20261201",
+              "payDate": "20261215"
+            },
+            "mtmPnl": null,
+            "price": 1.93,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 3.86
+          },
+          "eventTime": "20261130",
+          "eventType": "dividend_accrual_change",
+          "quantity": 20.0,
+          "symbol": "MCD",
+          "tradeDate": "20261201"
+        },
         {
           "amount": 5667.56492195,
           "currency": "USD",
@@ -23109,6 +23277,54 @@
         }
       ],
       "events": [
+        {
+          "amount": 34.74,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "MC DONALD'S-CORP",
+            "metadata": {
+              "exDate": "20261201",
+              "payDate": "20261215"
+            },
+            "mtmPnl": null,
+            "price": 1.93,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 3.86
+          },
+          "eventTime": "20261201",
+          "eventType": "open_dividend_accrual",
+          "quantity": 20.0,
+          "symbol": "MCD",
+          "tradeDate": "20261201"
+        },
+        {
+          "amount": 34.74,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "MC DONALD'S-CORP",
+            "metadata": {
+              "exDate": "20261201",
+              "payDate": "20261215"
+            },
+            "mtmPnl": null,
+            "price": 1.93,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 3.86
+          },
+          "eventTime": "20261130",
+          "eventType": "dividend_accrual_change",
+          "quantity": 20.0,
+          "symbol": "MCD",
+          "tradeDate": "20261201"
+        },
         {
           "amount": 5667.56492195,
           "currency": "USD",
@@ -26083,75 +26299,75 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20251001",
             "averagePrice": 298.4886734,
             "costBasisMoney": 1492.443367,
             "currency": "USD",
-            "marketPrice": 278.42,
-            "marketValue": 1392.1,
+            "marketPrice": 271.82,
+            "marketValue": 1359.1,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": -100.343367,
-            "totalPnlPct": -0.06723428789241287
+            "totalPnl": -133.343367,
+            "totalPnlPct": -0.08934567967428944
           },
           {
             "acquisitionDate": "20260402",
             "averagePrice": 304.0670514,
             "costBasisMoney": 1520.335257,
             "currency": "USD",
-            "marketPrice": 278.42,
-            "marketValue": 1392.1,
+            "marketPrice": 271.82,
+            "marketValue": 1359.1,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": -128.235257,
-            "totalPnlPct": -0.08434669682859298
+            "totalPnl": -161.235257,
+            "totalPnlPct": -0.10605243564380484
           },
           {
             "acquisitionDate": "20260429",
             "averagePrice": 290.1670514,
             "costBasisMoney": 1450.835257,
             "currency": "USD",
-            "marketPrice": 278.42,
-            "marketValue": 1392.1,
+            "marketPrice": 271.82,
+            "marketValue": 1359.1,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": -58.735257,
-            "totalPnlPct": -0.04048375355962279
+            "totalPnl": -91.735257,
+            "totalPnlPct": -0.06322927193655868
           },
           {
             "acquisitionDate": "20260508",
             "averagePrice": 280.4670544,
             "costBasisMoney": 1402.335272,
             "currency": "USD",
-            "marketPrice": 278.42,
-            "marketValue": 1392.1,
+            "marketPrice": 271.82,
+            "marketValue": 1359.1,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": -10.235272,
-            "totalPnlPct": -0.007298733907906725
+            "totalPnl": -43.235272,
+            "totalPnlPct": -0.030830909600054617
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 5865.949153,
           "quantity": 20.0,
-          "totalPnl": -297.549153,
-          "totalPnlPct": -0.050724809445002704
+          "totalPnl": -429.549153,
+          "totalPnlPct": -0.07322756160958492
         }
       },
       "summary": {
         "isCurrentlyHeld": true,
         "lifecycle": {
-          "displayEventCount": 56,
+          "displayEventCount": 57,
           "earliestTradeDate": "20250203",
-          "eventCount": 123,
-          "latestTradeDate": "20261125",
-          "returnedEventCount": 123,
+          "eventCount": 125,
+          "latestTradeDate": "20261201",
+          "returnedEventCount": 125,
           "truncated": false
         },
         "positionLots": {
@@ -26161,22 +26377,22 @@
           "totals": {
             "costBasis": 5865.949153,
             "quantity": 20.0,
-            "totalPnl": -297.549153,
-            "totalPnlPct": -0.050724809445002704
+            "totalPnl": -429.549153,
+            "totalPnlPct": -0.07322756160958492
           }
         }
       }
     },
     "MSFT": {
       "accountPerformance": {
-        "aggregateReturn": 2847.6910390000003,
+        "aggregateReturn": 2554.1910390000003,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 0.48242413541491524,
+        "annualizedTotalReturn": 0.42830242608644975,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 59.115127,
         "comprehensiveCost": 373.29235844000004,
         "costBasisResidual": -1.4999986888142303e-06,
-        "costBasisXirr": 0.611687901477981,
+        "costBasisXirr": 0.537403664445403,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -26184,46 +26400,46 @@
         "dividendTotal": 40.94,
         "excludedNoPositionDays": 0,
         "feeTotal": -2.798963,
-        "holdingCalendarDays": 312,
+        "holdingCalendarDays": 313,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 312,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 313,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20260122",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 59.115127,
         "realizedPnlYtd": 59.115127,
-        "totalReturn": 0.40005899651188837,
+        "totalReturn": 0.35757427914013695,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 487.2,
+        "closePrice": 475.46,
         "currency": "USD",
-        "dailyPnl": -141.25,
-        "dailyPnlPct": -1.14639343,
-        "marketValue": 12180.0,
-        "portfolioWeightPct": 9.801603387894696,
+        "dailyPnl": -293.5,
+        "dailyPnlPct": -2.40968801,
+        "marketValue": 11886.5,
+        "portfolioWeightPct": 9.59617720910408,
         "quantity": 25.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 2747.635912,
-        "valuationDate": "20261130"
+        "unrealizedPnl": 2454.135912,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
-          "latestEventDate": "20261130",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestEventDate": "20261201",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -26231,12 +26447,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 4,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -26679,6 +26895,30 @@
         }
       ],
       "events": [
+        {
+          "amount": 22.05,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "MICROSOFT CORP",
+            "metadata": {
+              "exDate": "20261119",
+              "payDate": "20261210"
+            },
+            "mtmPnl": null,
+            "price": 0.98,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 2.45
+          },
+          "eventTime": "20261201",
+          "eventType": "open_dividend_accrual",
+          "quantity": 25.0,
+          "symbol": "MSFT",
+          "tradeDate": "20261201"
+        },
         {
           "amount": 22.05,
           "currency": "USD",
@@ -28484,65 +28724,65 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20260129",
             "averagePrice": 424.0689514,
             "costBasisMoney": 2120.344757,
             "currency": "USD",
-            "marketPrice": 487.2,
-            "marketValue": 2436.0,
+            "marketPrice": 475.46,
+            "marketValue": 2377.3,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": 315.655243,
-            "totalPnlPct": 0.14886977316208205
+            "totalPnl": 256.955243,
+            "totalPnlPct": 0.1211855959516493
           },
           {
             "acquisitionDate": "20260618",
             "averagePrice": 381.0689544,
             "costBasisMoney": 1905.344772,
             "currency": "USD",
-            "marketPrice": 487.2,
-            "marketValue": 2436.0,
+            "marketPrice": 475.46,
+            "marketValue": 2377.3,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": 530.655228,
-            "totalPnlPct": 0.27850876954042414
+            "totalPnl": 471.955228,
+            "totalPnlPct": 0.24770069697391228
           },
           {
             "acquisitionDate": "20260622",
             "averagePrice": 368.0670544,
             "costBasisMoney": 1840.335272,
             "currency": "USD",
-            "marketPrice": 487.2,
-            "marketValue": 2436.0,
+            "marketPrice": 475.46,
+            "marketValue": 2377.3,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": 595.664728,
-            "totalPnlPct": 0.3236718532013225
+            "totalPnl": 536.964728,
+            "totalPnlPct": 0.29177549122147134
           },
           {
             "acquisitionDate": "20260625",
             "averagePrice": 356.6339287,
             "costBasisMoney": 3566.339287,
             "currency": "USD",
-            "marketPrice": 487.2,
-            "marketValue": 4872.0,
+            "marketPrice": 475.46,
+            "marketValue": 4754.6,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": 1305.660713,
-            "totalPnlPct": 0.36610670155792163
+            "totalPnl": 1188.260713,
+            "totalPnlPct": 0.3331877921238288
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 9432.364088,
           "quantity": 25.0,
-          "totalPnl": 2747.6359119999997,
-          "totalPnlPct": 0.29129875462457866
+          "totalPnl": 2454.1359119999997,
+          "totalPnlPct": 0.260182483320612
         }
       },
       "summary": {
@@ -28550,9 +28790,9 @@
         "lifecycle": {
           "displayEventCount": 19,
           "earliestTradeDate": "20260122",
-          "eventCount": 75,
-          "latestTradeDate": "20261130",
-          "returnedEventCount": 75,
+          "eventCount": 76,
+          "latestTradeDate": "20261201",
+          "returnedEventCount": 76,
           "truncated": false
         },
         "positionLots": {
@@ -28562,22 +28802,22 @@
           "totals": {
             "costBasis": 9432.364088,
             "quantity": 25.0,
-            "totalPnl": 2747.6359119999997,
-            "totalPnlPct": 0.29129875462457866
+            "totalPnl": 2454.1359119999997,
+            "totalPnlPct": 0.260182483320612
           }
         }
       }
     },
     "NVDA": {
       "accountPerformance": {
-        "aggregateReturn": -450.5256090000001,
+        "aggregateReturn": -285.72560900000013,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": -0.13254761539842785,
+        "annualizedTotalReturn": -0.08338143487431776,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 1019.2695529999999,
         "comprehensiveCost": 163.813140225,
         "costBasisResidual": -1.2300003618292976e-05,
-        "costBasisXirr": -0.7173825260485951,
+        "costBasisXirr": -0.6585356045629425,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -28585,46 +28825,46 @@
         "dividendTotal": 5.16,
         "excludedNoPositionDays": 335,
         "feeTotal": -38.28761363000001,
-        "holdingCalendarDays": 672,
+        "holdingCalendarDays": 673,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 337,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 338,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20250127",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 1019.2695529999999,
         "realizedPnlYtd": 962.5063090000001,
-        "totalReturn": -0.12018506404041596,
+        "totalReturn": -0.0757477934808781,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 152.55,
+        "closePrice": 156.67000000000002,
         "currency": "USD",
-        "dailyPnl": 82.4,
-        "dailyPnlPct": 1.36886172,
-        "marketValue": 6102.0,
-        "portfolioWeightPct": 4.9104584460536485,
+        "dailyPnl": 164.8,
+        "dailyPnlPct": 2.70075385,
+        "marketValue": 6266.8,
+        "portfolioWeightPct": 5.05929612030568,
         "quantity": 40.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": -1474.955162,
-        "valuationDate": "20261130"
+        "unrealizedPnl": -1310.155162,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261123",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -28632,12 +28872,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 6,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -36758,89 +36998,89 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20260521",
             "averagePrice": 218.5289544,
             "costBasisMoney": 1092.644772,
             "currency": "USD",
-            "marketPrice": 152.55,
-            "marketValue": 762.75,
+            "marketPrice": 156.67,
+            "marketValue": 783.35,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": -329.894772,
-            "totalPnlPct": -0.3019231688594946
+            "totalPnl": -309.294772,
+            "totalPnlPct": -0.2830698319581581
           },
           {
             "acquisitionDate": "20260729",
             "averagePrice": 192.0670544,
             "costBasisMoney": 960.335272,
             "currency": "USD",
-            "marketPrice": 152.55,
-            "marketValue": 762.75,
+            "marketPrice": 156.67,
+            "marketValue": 783.35,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": -197.585272,
-            "totalPnlPct": -0.20574613654303014
+            "totalPnl": -176.985272,
+            "totalPnlPct": -0.1842952947374404
           },
           {
             "acquisitionDate": "20260825",
             "averagePrice": 211.7889544,
             "costBasisMoney": 1058.944772,
             "currency": "USD",
-            "marketPrice": 152.55,
-            "marketValue": 762.75,
+            "marketPrice": 156.67,
+            "marketValue": 783.35,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": -296.194772,
-            "totalPnlPct": -0.27970747845573196
+            "totalPnl": -275.594772,
+            "totalPnlPct": -0.26025415044024597
           },
           {
             "acquisitionDate": "20261022",
             "averagePrice": 213.6689544,
             "costBasisMoney": 1068.344772,
             "currency": "USD",
-            "marketPrice": 152.55,
-            "marketValue": 762.75,
+            "marketPrice": 156.67,
+            "marketValue": 783.35,
             "pnlCurrency": "USD",
             "quantity": 5.0,
-            "totalPnl": -305.594772,
-            "totalPnlPct": -0.28604508582740557
+            "totalPnl": -284.994772,
+            "totalPnlPct": -0.26676292098708376
           },
           {
             "acquisitionDate": "20261108",
             "averagePrice": 180.0346287,
             "costBasisMoney": 1800.346287,
             "currency": "USD",
-            "marketPrice": 152.55,
-            "marketValue": 1525.5,
+            "marketPrice": 156.67,
+            "marketValue": 1566.7,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -274.846287,
-            "totalPnlPct": -0.15266301210196015
+            "totalPnl": -233.646287,
+            "totalPnlPct": -0.12977852576869284
           },
           {
             "acquisitionDate": "20261123",
             "averagePrice": 159.6339287,
             "costBasisMoney": 1596.339287,
             "currency": "USD",
-            "marketPrice": 152.55,
-            "marketValue": 1525.5,
+            "marketPrice": 156.67,
+            "marketValue": 1566.7,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -70.839287,
-            "totalPnlPct": -0.04437608444325658
+            "totalPnl": -29.639287,
+            "totalPnlPct": -0.018567034740904674
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 7576.955162,
           "quantity": 40.0,
-          "totalPnl": -1474.955162,
-          "totalPnlPct": -0.19466330873874055
+          "totalPnl": -1310.155162,
+          "totalPnlPct": -0.172913147034405
         }
       },
       "summary": {
@@ -36860,22 +37100,22 @@
           "totals": {
             "costBasis": 7576.955162,
             "quantity": 40.0,
-            "totalPnl": -1474.955162,
-            "totalPnlPct": -0.19466330873874055
+            "totalPnl": -1310.155162,
+            "totalPnlPct": -0.172913147034405
           }
         }
       }
     },
     "PFE": {
       "accountPerformance": {
-        "aggregateReturn": 1268.26829,
+        "aggregateReturn": 1236.26829,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 0.18463778494591887,
+        "annualizedTotalReturn": 0.18012571621000423,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 330.794038,
         "comprehensiveCost": 15.9073171,
         "costBasisResidual": -2.5000013010867406e-06,
-        "costBasisXirr": 0.16206144078598755,
+        "costBasisXirr": 0.15207331114093908,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -36883,46 +37123,46 @@
         "dividendTotal": 414.09000000000003,
         "excludedNoPositionDays": 0,
         "feeTotal": -4.67171207,
-        "holdingCalendarDays": 728,
+        "holdingCalendarDays": 729,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 728,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 729,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20241202",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 330.794038,
         "realizedPnlYtd": 287.040817,
-        "totalReturn": 0.40206436930634815,
+        "totalReturn": 0.3920649048041196,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 28.59,
+        "closePrice": 28.27,
         "currency": "USD",
-        "dailyPnl": 7.0,
-        "dailyPnlPct": 0.2454418,
-        "marketValue": 2859.0,
-        "portfolioWeightPct": 2.300721189326021,
+        "dailyPnl": -32.0,
+        "dailyPnlPct": -1.11927247,
+        "marketValue": 2827.0,
+        "portfolioWeightPct": 2.282286036271168,
         "quantity": 100.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 523.384252,
-        "valuationDate": "20261130"
+        "unrealizedPnl": 491.384252,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
-          "latestEventDate": "20261130",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestEventDate": "20261201",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -36930,12 +37170,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 4,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -38052,6 +38292,30 @@
         }
       ],
       "events": [
+        {
+          "amount": 38.7,
+          "currency": "USD",
+          "details": {
+            "closePrice": null,
+            "commission": null,
+            "costBasis": null,
+            "description": "PFIZER INC",
+            "metadata": {
+              "exDate": "20261106",
+              "payDate": "20261207"
+            },
+            "mtmPnl": null,
+            "price": 0.43,
+            "proceeds": null,
+            "realizedPnl": null,
+            "taxes": 4.3
+          },
+          "eventTime": "20261201",
+          "eventType": "open_dividend_accrual",
+          "quantity": 100.0,
+          "symbol": "PFE",
+          "tradeDate": "20261201"
+        },
         {
           "amount": 38.7,
           "currency": "USD",
@@ -44119,65 +44383,65 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20250508",
             "averagePrice": 22.547791425,
             "costBasisMoney": 901.911657,
             "currency": "USD",
-            "marketPrice": 28.59,
-            "marketValue": 1143.6,
+            "marketPrice": 28.27,
+            "marketValue": 1130.8,
             "pnlCurrency": "USD",
             "quantity": 40.0,
-            "totalPnl": 241.688343,
-            "totalPnlPct": 0.26797341083706605
+            "totalPnl": 228.888343,
+            "totalPnlPct": 0.2537813334859691
           },
           {
             "acquisitionDate": "20250731",
             "averagePrice": 23.61453485,
             "costBasisMoney": 472.290697,
             "currency": "USD",
-            "marketPrice": 28.59,
-            "marketValue": 571.8,
+            "marketPrice": 28.27,
+            "marketValue": 565.4,
             "pnlCurrency": "USD",
             "quantity": 20.0,
-            "totalPnl": 99.509303,
-            "totalPnlPct": 0.21069503090381642
+            "totalPnl": 93.109303,
+            "totalPnlPct": 0.1971440546922312
           },
           {
             "acquisitionDate": "20250919",
             "averagePrice": 23.85613485,
             "costBasisMoney": 477.122697,
             "currency": "USD",
-            "marketPrice": 28.59,
-            "marketValue": 571.8,
+            "marketPrice": 28.27,
+            "marketValue": 565.4,
             "pnlCurrency": "USD",
             "quantity": 20.0,
-            "totalPnl": 94.677303,
-            "totalPnlPct": 0.19843386951679642
+            "totalPnl": 88.277303,
+            "totalPnlPct": 0.18502012910947307
           },
           {
             "acquisitionDate": "20251030",
             "averagePrice": 24.21453485,
             "costBasisMoney": 484.290697,
             "currency": "USD",
-            "marketPrice": 28.59,
-            "marketValue": 571.8,
+            "marketPrice": 28.27,
+            "marketValue": 565.4,
             "pnlCurrency": "USD",
             "quantity": 20.0,
-            "totalPnl": 87.509303,
-            "totalPnlPct": 0.18069581666979656
+            "totalPnl": 81.109303,
+            "totalPnlPct": 0.1674806134052168
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 2335.615748,
           "quantity": 100.0,
-          "totalPnl": 523.3842520000001,
-          "totalPnlPct": 0.22408833835282055
+          "totalPnl": 491.384252,
+          "totalPnlPct": 0.2103874545377487
         }
       },
       "summary": {
@@ -44185,9 +44449,9 @@
         "lifecycle": {
           "displayEventCount": 48,
           "earliestTradeDate": "20241202",
-          "eventCount": 252,
-          "latestTradeDate": "20261130",
-          "returnedEventCount": 252,
+          "eventCount": 253,
+          "latestTradeDate": "20261201",
+          "returnedEventCount": 253,
           "truncated": false
         },
         "positionLots": {
@@ -44197,22 +44461,22 @@
           "totals": {
             "costBasis": 2335.615748,
             "quantity": 100.0,
-            "totalPnl": 523.3842520000001,
-            "totalPnlPct": 0.22408833835282055
+            "totalPnl": 491.384252,
+            "totalPnlPct": 0.2103874545377487
           }
         }
       }
     },
     "SCHF": {
       "accountPerformance": {
-        "aggregateReturn": 79.897046,
+        "aggregateReturn": 83.497046,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 0.14554611778405557,
+        "annualizedTotalReturn": 0.15164115250667415,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 0.0,
         "comprehensiveCost": 22.0751477,
         "costBasisResidual": -4.999999987376214e-07,
-        "costBasisXirr": 0.11555833511664826,
+        "costBasisXirr": 0.12161773432671805,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -44220,46 +44484,46 @@
         "dividendTotal": 15.17,
         "excludedNoPositionDays": 0,
         "feeTotal": -0.6729545,
-        "holdingCalendarDays": 454,
+        "holdingCalendarDays": 455,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 454,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 455,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20250902",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 0.0,
         "realizedPnlYtd": 0.0,
-        "totalReturn": 0.18413698552254562,
+        "totalReturn": 0.19243984389787594,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 26.07,
+        "closePrice": 26.25,
         "currency": "USD",
-        "dailyPnl": 2.0,
-        "dailyPnlPct": null,
-        "marketValue": 521.4,
-        "portfolioWeightPct": 0.4195858790187434,
+        "dailyPnl": 3.6,
+        "dailyPnlPct": 0.69044879,
+        "marketValue": 525.0,
+        "portfolioWeightPct": 0.4238415879173552,
         "quantity": 20.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 64.727046,
-        "valuationDate": "20261130"
+        "unrealizedPnl": 68.327046,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261130",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -44267,12 +44531,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 2,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -45147,41 +45411,41 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20250902",
             "averagePrice": 22.6336477,
             "costBasisMoney": 226.336477,
             "currency": "USD",
-            "marketPrice": 26.07,
-            "marketValue": 260.7,
+            "marketPrice": 26.25,
+            "marketValue": 262.5,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": 34.363523,
-            "totalPnlPct": 0.15182494423998655
+            "totalPnl": 36.163523,
+            "totalPnlPct": 0.15977770565015906
           },
           {
             "acquisitionDate": "20250925",
             "averagePrice": 23.0336477,
             "costBasisMoney": 230.336477,
             "currency": "USD",
-            "marketPrice": 26.07,
-            "marketValue": 260.7,
+            "marketPrice": 26.25,
+            "marketValue": 262.5,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": 30.363523,
-            "totalPnlPct": 0.13182246857062072
+            "totalPnl": 32.163523,
+            "totalPnlPct": 0.13963712312922108
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 456.672954,
           "quantity": 20.0,
-          "totalPnl": 64.727046,
-          "totalPnlPct": 0.14173610552815877
+          "totalPnl": 68.327046,
+          "totalPnlPct": 0.14961920867334744
         }
       },
       "summary": {
@@ -45201,22 +45465,22 @@
           "totals": {
             "costBasis": 456.672954,
             "quantity": 20.0,
-            "totalPnl": 64.727046,
-            "totalPnlPct": 0.14173610552815877
+            "totalPnl": 68.327046,
+            "totalPnlPct": 0.14961920867334744
           }
         }
       }
     },
     "SIVR": {
       "accountPerformance": {
-        "aggregateReturn": -465.238734,
+        "aggregateReturn": -461.438734,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": -0.5612315077155221,
+        "annualizedTotalReturn": -0.5548061840716705,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 41.01781,
         "comprehensiveCost": 64.0819367,
         "costBasisResidual": -1.249999968422344e-06,
-        "costBasisXirr": -0.6281188979480452,
+        "costBasisXirr": -0.6214601399127926,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -45224,46 +45488,46 @@
         "dividendTotal": 0.0,
         "excludedNoPositionDays": 0,
         "feeTotal": -2.38873579,
-        "holdingCalendarDays": 304,
+        "holdingCalendarDays": 305,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 304,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 305,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20260130",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 41.01781,
         "realizedPnlYtd": 41.01781,
-        "totalReturn": -0.4964689872650184,
+        "totalReturn": -0.49146380415976854,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 40.82,
+        "closePrice": 41.010000000000005,
         "currency": "USD",
-        "dailyPnl": -24.8,
-        "dailyPnlPct": null,
-        "marketValue": 816.4,
-        "portfolioWeightPct": 0.6569810349652897,
+        "dailyPnl": 3.8,
+        "dailyPnlPct": 0.46545811000000004,
+        "marketValue": 820.2,
+        "portfolioWeightPct": 0.6621616579234567,
         "quantity": 20.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": -506.256544,
-        "valuationDate": "20261130"
+        "unrealizedPnl": -502.456544,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261130",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -45271,12 +45535,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 2,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -45725,41 +45989,41 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20260130",
             "averagePrice": 87.4336257,
             "costBasisMoney": 874.336257,
             "currency": "USD",
-            "marketPrice": 40.82,
-            "marketValue": 408.2,
+            "marketPrice": 41.01,
+            "marketValue": 410.1,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -466.136257,
-            "totalPnlPct": -0.5331315649649423
+            "totalPnl": -464.236257,
+            "totalPnlPct": -0.530958487976783
           },
           {
             "acquisitionDate": "20261117",
             "averagePrice": 44.8320287,
             "costBasisMoney": 448.320287,
             "currency": "USD",
-            "marketPrice": 40.82,
-            "marketValue": 408.2,
+            "marketPrice": 41.01,
+            "marketValue": 410.1,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": -40.120287,
-            "totalPnlPct": -0.08949023312879882
+            "totalPnl": -38.220287,
+            "totalPnlPct": -0.08525219158775207
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 1322.656544,
           "quantity": 20.0,
-          "totalPnl": -506.256544,
-          "totalPnlPct": -0.38275737287699085
+          "totalPnl": -502.456544,
+          "totalPnlPct": -0.3798843670182605
         }
       },
       "summary": {
@@ -45779,69 +46043,69 @@
           "totals": {
             "costBasis": 1322.656544,
             "quantity": 20.0,
-            "totalPnl": -506.256544,
-            "totalPnlPct": -0.38275737287699085
+            "totalPnl": -502.456544,
+            "totalPnlPct": -0.3798843670182605
           }
         }
       }
     },
     "VGK": {
       "accountPerformance": {
-        "aggregateReturn": 85.503523,
+        "aggregateReturn": 87.303523,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 0.09552813020028914,
+        "annualizedTotalReturn": 0.09728405721360653,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 0.0,
-        "comprehensiveCost": 76.90964770000001,
-        "costBasisResidual": -2.4999997094710125e-07,
-        "costBasisXirr": 0.06862556006378265,
+        "comprehensiveCost": 76.9096477,
+        "costBasisResidual": -2.5000008463393897e-07,
+        "costBasisXirr": 0.0704250267876901,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
-        "currentCost": 792.3364770000001,
+        "currentCost": 792.336477,
         "dividendTotal": 23.24,
         "excludedNoPositionDays": 0,
         "feeTotal": -0.33647725,
-        "holdingCalendarDays": 416,
+        "holdingCalendarDays": 417,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 416,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 417,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20251010",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 0.0,
         "realizedPnlYtd": 0.0,
-        "totalReturn": 0.10958345534155978,
+        "totalReturn": 0.11189340890087437,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 85.46000000000001,
+        "closePrice": 85.64,
         "currency": "USD",
-        "dailyPnl": -4.5,
-        "dailyPnlPct": null,
-        "marketValue": 854.6,
-        "portfolioWeightPct": 0.6877216958370121,
+        "dailyPnl": 1.8,
+        "dailyPnlPct": 0.21062485,
+        "marketValue": 856.4,
+        "portfolioWeightPct": 0.6913865445569962,
         "quantity": 10.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 62.263523,
-        "valuationDate": "20261130"
+        "unrealizedPnl": 64.063523,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261130",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -45849,12 +46113,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 1,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -46875,29 +47139,29 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20251010",
             "averagePrice": 79.2336477,
             "costBasisMoney": 792.336477,
             "currency": "USD",
-            "marketPrice": 85.46,
-            "marketValue": 854.6,
+            "marketPrice": 85.64,
+            "marketValue": 856.4,
             "pnlCurrency": "USD",
             "quantity": 10.0,
-            "totalPnl": 62.263523,
-            "totalPnlPct": 0.07858217412348163
+            "totalPnl": 64.063523,
+            "totalPnlPct": 0.08085393625011664
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 792.336477,
           "quantity": 10.0,
-          "totalPnl": 62.263523,
-          "totalPnlPct": 0.07858217412348163
+          "totalPnl": 64.063523,
+          "totalPnlPct": 0.08085393625011664
         }
       },
       "summary": {
@@ -46917,22 +47181,22 @@
           "totals": {
             "costBasis": 792.336477,
             "quantity": 10.0,
-            "totalPnl": 62.263523,
-            "totalPnlPct": 0.07858217412348163
+            "totalPnl": 64.063523,
+            "totalPnlPct": 0.08085393625011664
           }
         }
       }
     },
     "VOO": {
       "accountPerformance": {
-        "aggregateReturn": 129.322801,
+        "aggregateReturn": 174.752801,
         "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
-        "annualizedTotalReturn": 0.054580081115415735,
+        "annualizedTotalReturn": 0.07350877624884694,
         "cashFlowQuality": "complete",
         "closedPositionTotal": 19.894848,
         "comprehensiveCost": 654.3653141428573,
         "costBasisResidual": -1.4679990272270516e-06,
-        "costBasisXirr": 0.040775612414515855,
+        "costBasisXirr": 0.062115438849785334,
         "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
         "costBasisXirrQuality": "complete",
         "currency": "USD",
@@ -46940,46 +47204,46 @@
         "dividendTotal": 23.49,
         "excludedNoPositionDays": 0,
         "feeTotal": -12.212248854000004,
-        "holdingCalendarDays": 355,
+        "holdingCalendarDays": 356,
         "holdingClockQuality": "complete",
-        "holdingPeriodDays": 355,
-        "holdingPeriodEndDate": "20261130",
+        "holdingPeriodDays": 356,
+        "holdingPeriodEndDate": "20261201",
         "holdingPeriodStartDate": "20251210",
         "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
         "realizedPnl": 19.894848,
         "realizedPnlYtd": 19.894848,
-        "totalReturn": 0.053045768447058994,
+        "totalReturn": 0.07163282799365828,
         "totalReturnMethodology": "从第一次建仓起保留全部逐笔交易、税后股息和期末完成收盘市值，以交易数量重建持仓时钟并压缩中间零持仓日，直接计算该实际持仓期间的非年化资金加权累计收益率。",
-        "valuationDate": "20261130"
+        "valuationDate": "20261201"
       },
       "currentHolding": {
-        "closePrice": 672.84,
+        "closePrice": 679.33,
         "currency": "USD",
-        "dailyPnl": 21.74868428,
-        "dailyPnlPct": 0.45536661,
-        "marketValue": 4709.88,
-        "portfolioWeightPct": 3.790178634201763,
+        "dailyPnl": 45.43,
+        "dailyPnlPct": 0.9645680999999999,
+        "marketValue": 4755.31,
+        "portfolioWeightPct": 3.8390440789319595,
         "quantity": 7.0,
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "status": "official",
-        "unrealizedPnl": 85.937953,
-        "valuationDate": "20261130"
+        "unrealizedPnl": 131.367953,
+        "valuationDate": "20261201"
       },
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261130",
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": {
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "status": "official",
-          "valuationDate": "20261130"
+          "valuationDate": "20261201"
         },
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_lot",
           "status": "complete"
         }
@@ -46987,12 +47251,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 32,
             "coverageStatus": "complete",
             "sourceMode": "official_activity_flex_lot",
@@ -49485,401 +49749,401 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [
           {
             "acquisitionDate": "20251210",
             "averagePrice": 626.973728473,
             "costBasisMoney": 968.423621,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 1039.268664,
+            "marketPrice": 679.33,
+            "marketValue": 1049.293118,
             "pnlCurrency": "USD",
             "quantity": 1.5446,
-            "totalPnl": 70.845043,
-            "totalPnlPct": 0.07315501342980976
+            "totalPnl": 80.869497,
+            "totalPnlPct": 0.08350632434646077
           },
           {
             "acquisitionDate": "20260105",
             "averagePrice": 635.151361621,
             "costBasisMoney": 100.2904,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 106.241436,
+            "marketPrice": 679.33,
+            "marketValue": 107.266207,
             "pnlCurrency": "USD",
             "quantity": 0.1579,
-            "totalPnl": 5.951036,
-            "totalPnlPct": 0.05933804232508794
+            "totalPnl": 6.975807,
+            "totalPnlPct": 0.06955607914615955
           },
           {
             "acquisitionDate": "20260120",
             "averagePrice": 628.72910401,
             "costBasisMoney": 100.345165,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 107.385264,
+            "marketPrice": 679.33,
+            "marketValue": 108.421068,
             "pnlCurrency": "USD",
             "quantity": 0.1596,
-            "totalPnl": 7.040099,
-            "totalPnlPct": 0.07015882628724562
+            "totalPnl": 8.075903,
+            "totalPnlPct": 0.08048123693852116
           },
           {
             "acquisitionDate": "20260202",
             "averagePrice": 641.267826087,
             "costBasisMoney": 100.294288,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 105.232176,
+            "marketPrice": 679.33,
+            "marketValue": 106.247212,
             "pnlCurrency": "USD",
             "quantity": 0.1564,
-            "totalPnl": 4.937888,
-            "totalPnlPct": 0.04923399027470039
+            "totalPnl": 5.952924,
+            "totalPnlPct": 0.05935456663294724
           },
           {
             "acquisitionDate": "20260217",
             "averagePrice": 628.498477444,
             "costBasisMoney": 100.308357,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 107.385264,
+            "marketPrice": 679.33,
+            "marketValue": 108.421068,
             "pnlCurrency": "USD",
             "quantity": 0.1596,
-            "totalPnl": 7.076907,
-            "totalPnlPct": 0.07055151945116597
+            "totalPnl": 8.112711,
+            "totalPnlPct": 0.08087771789542918
           },
           {
             "acquisitionDate": "20260304",
             "averagePrice": 632.436551072,
             "costBasisMoney": 100.304437,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 106.712424,
+            "marketPrice": 679.33,
+            "marketValue": 107.741738,
             "pnlCurrency": "USD",
             "quantity": 0.1586,
-            "totalPnl": 6.407987,
-            "totalPnlPct": 0.06388537926791814
+            "totalPnl": 7.437301,
+            "totalPnlPct": 0.07414727825051248
           },
           {
             "acquisitionDate": "20260316",
             "averagePrice": 617.791828818,
             "costBasisMoney": 100.329393,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 109.269216,
+            "marketPrice": 679.33,
+            "marketValue": 110.323192,
             "pnlCurrency": "USD",
             "quantity": 0.1624,
-            "totalPnl": 8.939823,
-            "totalPnlPct": 0.08910472527228387
+            "totalPnl": 9.993799,
+            "totalPnlPct": 0.09960988202131353
           },
           {
             "acquisitionDate": "20260330",
             "averagePrice": 586.182162478,
             "costBasisMoney": 100.295768,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 115.122924,
+            "marketPrice": 679.33,
+            "marketValue": 116.233363,
             "pnlCurrency": "USD",
             "quantity": 0.1711,
-            "totalPnl": 14.827156,
-            "totalPnlPct": 0.14783431340791967
+            "totalPnl": 15.937595,
+            "totalPnlPct": 0.15890595702901444
           },
           {
             "acquisitionDate": "20260413",
             "averagePrice": 627.93005632,
             "costBasisMoney": 100.343223,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 107.519832,
+            "marketPrice": 679.33,
+            "marketValue": 108.556934,
             "pnlCurrency": "USD",
             "quantity": 0.1598,
-            "totalPnl": 7.176609,
-            "totalPnlPct": 0.07152061480026409
+            "totalPnl": 8.213711,
+            "totalPnlPct": 0.08185616082911748
           },
           {
             "acquisitionDate": "20260427",
             "averagePrice": 658.672626395,
             "costBasisMoney": 100.315841,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 102.473532,
+            "marketPrice": 679.33,
+            "marketValue": 103.461959,
             "pnlCurrency": "USD",
             "quantity": 0.1523,
-            "totalPnl": 2.157691,
-            "totalPnlPct": 0.02150897583563098
+            "totalPnl": 3.146118,
+            "totalPnlPct": 0.03136212554904464
           },
           {
             "acquisitionDate": "20260511",
             "averagePrice": 681.941651937,
             "costBasisMoney": 100.313617,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 98.974764,
+            "marketPrice": 679.33,
+            "marketValue": 99.929443,
             "pnlCurrency": "USD",
             "quantity": 0.1471,
-            "totalPnl": -1.338853,
-            "totalPnlPct": -0.013346672565899007
+            "totalPnl": -0.384174,
+            "totalPnlPct": -0.003829729317805379
           },
           {
             "acquisitionDate": "20260526",
             "averagePrice": 692.062213793,
             "costBasisMoney": 100.349021,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 97.5618,
+            "marketPrice": 679.33,
+            "marketValue": 98.50285,
             "pnlCurrency": "USD",
             "quantity": 0.145,
-            "totalPnl": -2.787221,
-            "totalPnlPct": -0.02777526848019773
+            "totalPnl": -1.846171,
+            "totalPnlPct": -0.0183974988654847
           },
           {
             "acquisitionDate": "20260608",
             "averagePrice": 684.504331514,
             "costBasisMoney": 100.348335,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 98.638344,
+            "marketPrice": 679.33,
+            "marketValue": 99.589778,
             "pnlCurrency": "USD",
             "quantity": 0.1466,
-            "totalPnl": -1.709991,
-            "totalPnlPct": -0.017040551793908686
+            "totalPnl": -0.758557,
+            "totalPnlPct": -0.00755923852647879
           },
           {
             "acquisitionDate": "20260706",
             "averagePrice": 692.24757764,
             "costBasisMoney": 100.306674,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 97.494516,
+            "marketPrice": 679.33,
+            "marketValue": 98.434917,
             "pnlCurrency": "USD",
             "quantity": 0.1449,
-            "totalPnl": -2.812158,
-            "totalPnlPct": -0.028035602097623135
+            "totalPnl": -1.871757,
+            "totalPnlPct": -0.0186603435779358
           },
           {
             "acquisitionDate": "20260720",
             "averagePrice": 687.072047945,
             "costBasisMoney": 100.312519,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 98.23464,
+            "marketPrice": 679.33,
+            "marketValue": 99.18218,
             "pnlCurrency": "USD",
             "quantity": 0.146,
-            "totalPnl": -2.077879,
-            "totalPnlPct": -0.020714054643568465
+            "totalPnl": -1.130339,
+            "totalPnlPct": -0.011268174812756921
           },
           {
             "acquisitionDate": "20260803",
             "averagePrice": 696.466520833,
             "costBasisMoney": 100.291179,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 96.88896,
+            "marketPrice": 679.33,
+            "marketValue": 97.82352,
             "pnlCurrency": "USD",
             "quantity": 0.144,
-            "totalPnl": -3.402219,
-            "totalPnlPct": -0.033923412147742325
+            "totalPnl": -2.467659,
+            "totalPnlPct": -0.02460494556555168
           },
           {
             "acquisitionDate": "20260817",
             "averagePrice": 714.37494302,
             "costBasisMoney": 100.298242,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 94.466736,
+            "marketPrice": 679.33,
+            "marketValue": 95.377932,
             "pnlCurrency": "USD",
             "quantity": 0.1404,
-            "totalPnl": -5.831506,
-            "totalPnlPct": -0.05814165715885628
+            "totalPnl": -4.92031,
+            "totalPnlPct": -0.04905679204227727
           },
           {
             "acquisitionDate": "20260826",
             "averagePrice": 706.401007042,
             "costBasisMoney": 100.308943,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 95.54328,
+            "marketPrice": 679.33,
+            "marketValue": 96.46486,
             "pnlCurrency": "USD",
             "quantity": 0.142,
-            "totalPnl": -4.765663,
-            "totalPnlPct": -0.04750985163905077
+            "totalPnl": -3.844083,
+            "totalPnlPct": -0.03832243551803751
           },
           {
             "acquisitionDate": "20260902",
             "averagePrice": 705.293129395,
             "costBasisMoney": 100.292683,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 95.677848,
+            "marketPrice": 679.33,
+            "marketValue": 96.600726,
             "pnlCurrency": "USD",
             "quantity": 0.1422,
-            "totalPnl": -4.614835,
-            "totalPnlPct": -0.04601367579327796
+            "totalPnl": -3.691957,
+            "totalPnlPct": -0.03681182803734546
           },
           {
             "acquisitionDate": "20260909",
             "averagePrice": 703.767775439,
             "costBasisMoney": 100.286908,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 95.8797,
+            "marketPrice": 679.33,
+            "marketValue": 96.804525,
             "pnlCurrency": "USD",
             "quantity": 0.1425,
-            "totalPnl": -4.407208,
-            "totalPnlPct": -0.043945995423450485
+            "totalPnl": -3.482383,
+            "totalPnlPct": -0.03472420348227308
           },
           {
             "acquisitionDate": "20260916",
             "averagePrice": 700.264270761,
             "costBasisMoney": 100.34787,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 96.417972,
+            "marketPrice": 679.33,
+            "marketValue": 97.347989,
             "pnlCurrency": "USD",
             "quantity": 0.1433,
-            "totalPnl": -3.929898,
-            "totalPnlPct": -0.0391627445604974
+            "totalPnl": -2.999881,
+            "totalPnlPct": -0.02989481490738169
           },
           {
             "acquisitionDate": "20260923",
             "averagePrice": 711.143231751,
             "costBasisMoney": 100.34231,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 94.937724,
+            "marketPrice": 679.33,
+            "marketValue": 95.853463,
             "pnlCurrency": "USD",
             "quantity": 0.1411,
-            "totalPnl": -5.404586,
-            "totalPnlPct": -0.05386148674472414
+            "totalPnl": -4.488847,
+            "totalPnlPct": -0.04473533646973046
           },
           {
             "acquisitionDate": "20260930",
             "averagePrice": 707.966831334,
             "costBasisMoney": 100.3189,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 95.341428,
+            "marketPrice": 679.33,
+            "marketValue": 96.261061,
             "pnlCurrency": "USD",
             "quantity": 0.1417,
-            "totalPnl": -4.977472,
-            "totalPnlPct": -0.049616493003810845
+            "totalPnl": -4.057839,
+            "totalPnlPct": -0.040449396873370826
           },
           {
             "acquisitionDate": "20261009",
             "averagePrice": 717.286819157,
             "costBasisMoney": 100.348426,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 94.130316,
+            "marketPrice": 679.33,
+            "marketValue": 95.038267,
             "pnlCurrency": "USD",
             "quantity": 0.1399,
-            "totalPnl": -6.21811,
-            "totalPnlPct": -0.0619651971422053
+            "totalPnl": -5.310159,
+            "totalPnlPct": -0.05291721267257345
           },
           {
             "acquisitionDate": "20261014",
             "averagePrice": 711.130772502,
             "costBasisMoney": 100.340552,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 94.937724,
+            "marketPrice": 679.33,
+            "marketValue": 95.853463,
             "pnlCurrency": "USD",
             "quantity": 0.1411,
-            "totalPnl": -5.402828,
-            "totalPnlPct": -0.053844910081818166
+            "totalPnl": -4.487089,
+            "totalPnlPct": -0.04471859991362216
           },
           {
             "acquisitionDate": "20261021",
             "averagePrice": 711.990943932,
             "costBasisMoney": 100.319524,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 94.803156,
+            "marketPrice": 679.33,
+            "marketValue": 95.717597,
             "pnlCurrency": "USD",
             "quantity": 0.1409,
-            "totalPnl": -5.516368,
-            "totalPnlPct": -0.05498798020612618
+            "totalPnl": -4.601927,
+            "totalPnlPct": -0.045872695727703014
           },
           {
             "acquisitionDate": "20261028",
             "averagePrice": 711.196711552,
             "costBasisMoney": 100.349856,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 94.937724,
+            "marketPrice": 679.33,
+            "marketValue": 95.853463,
             "pnlCurrency": "USD",
             "quantity": 0.1411,
-            "totalPnl": -5.412132,
-            "totalPnlPct": -0.0539326334459314
+            "totalPnl": -4.496393,
+            "totalPnlPct": -0.04480716942932136
           },
           {
             "acquisitionDate": "20261104",
             "averagePrice": 707.309866008,
             "costBasisMoney": 100.296539,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 95.408712,
+            "marketPrice": 679.33,
+            "marketValue": 96.328994,
             "pnlCurrency": "USD",
             "quantity": 0.1418,
-            "totalPnl": -4.887827,
-            "totalPnlPct": -0.04873375540904756
+            "totalPnl": -3.967545,
+            "totalPnlPct": -0.039558144673367046
           },
           {
             "acquisitionDate": "20261111",
             "averagePrice": 700.458065642,
             "costBasisMoney": 100.305595,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 96.350688,
+            "marketPrice": 679.33,
+            "marketValue": 97.280056,
             "pnlCurrency": "USD",
             "quantity": 0.1432,
-            "totalPnl": -3.954907,
-            "totalPnlPct": -0.03942857823633866
+            "totalPnl": -3.025539,
+            "totalPnlPct": -0.030163212730057582
           },
           {
             "acquisitionDate": "20261118",
             "averagePrice": 674.634922663,
             "costBasisMoney": 100.318213,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 100.051308,
+            "marketPrice": 679.33,
+            "marketValue": 101.016371,
             "pnlCurrency": "USD",
             "quantity": 0.1487,
-            "totalPnl": -0.266905,
-            "totalPnlPct": -0.0026605836768643395
+            "totalPnl": 0.698158,
+            "totalPnlPct": 0.006959434175726395
           },
           {
             "acquisitionDate": "20261122",
             "averagePrice": 645.94986,
             "costBasisMoney": 645.94986,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 672.84,
+            "marketPrice": 679.33,
+            "marketValue": 679.33,
             "pnlCurrency": "USD",
             "quantity": 1.0,
-            "totalPnl": 26.89014,
-            "totalPnlPct": 0.04162883478293501
+            "totalPnl": 33.38014,
+            "totalPnlPct": 0.05167605423739855
           },
           {
             "acquisitionDate": "20261125",
             "averagePrice": 650.750894942,
             "costBasisMoney": 100.345788,
             "currency": "USD",
-            "marketPrice": 672.84,
-            "marketValue": 103.751928,
+            "marketPrice": 679.33,
+            "marketValue": 104.752686,
             "pnlCurrency": "USD",
             "quantity": 0.1542,
-            "totalPnl": 3.40614,
-            "totalPnlPct": 0.03394402563264539
+            "totalPnl": 4.406898,
+            "totalPnlPct": 0.043917119869545496
           }
         ],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
           "costBasis": 4623.942047,
           "quantity": 7.0,
-          "totalPnl": 85.93795300000001,
-          "totalPnlPct": 0.018585430380935745
+          "totalPnl": 131.367953,
+          "totalPnlPct": 0.028410380507521964
         }
       },
       "summary": {
@@ -49899,8 +50163,8 @@
           "totals": {
             "costBasis": 4623.942047,
             "quantity": 7.0,
-            "totalPnl": 85.93795300000001,
-            "totalPnlPct": 0.018585430380935745
+            "totalPnl": 131.367953,
+            "totalPnlPct": 0.028410380507521964
           }
         }
       }
@@ -49938,14 +50202,14 @@
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": null,
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": null,
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_summary",
           "status": "not_applicable"
         }
@@ -49953,12 +50217,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 0,
             "coverageStatus": "not_applicable",
             "sourceMode": "official_activity_flex_summary",
@@ -49969,9 +50233,9 @@
       "eventTimeline": [],
       "events": [],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_summary",
         "status": "not_applicable",
         "summary": {
@@ -50037,14 +50301,14 @@
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": null,
-          "latestSourceAt": "2026-12-01T07:21:22.705137Z",
+          "latestSourceAt": "2026-12-02T15:22:47.260592Z",
           "statementCoverageStart": "20241112",
-          "statementThrough": "20261130"
+          "statementThrough": "20261201"
         },
         "portfolioClose": null,
         "positionLots": {
-          "asOf": "20261130",
-          "sourceAt": "2026-12-01T07:21:22.705137Z",
+          "asOf": "20261201",
+          "sourceAt": "2026-12-02T15:22:47.260592Z",
           "sourceMode": "official_activity_flex_summary",
           "status": "not_applicable"
         }
@@ -50052,12 +50316,12 @@
       "dataQuality": {
         "domains": {
           "lifecycle": {
-            "ingestionWindows": 98,
+            "ingestionWindows": 99,
             "responseTruncated": false,
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261130",
+            "asOf": "20261201",
             "count": 0,
             "coverageStatus": "not_applicable",
             "sourceMode": "official_activity_flex_summary",
@@ -50068,9 +50332,9 @@
       "eventTimeline": [],
       "events": [],
       "positionLots": {
-        "asOf": "20261130",
+        "asOf": "20261201",
         "items": [],
-        "sourceAt": "2026-12-01T07:21:22.705137Z",
+        "sourceAt": "2026-12-02T15:22:47.260592Z",
         "sourceMode": "official_activity_flex_summary",
         "status": "not_applicable",
         "summary": {
@@ -50106,5 +50370,5 @@
   },
   "packageType": "flex",
   "schemaVersion": 1,
-  "valuationDate": "20261130"
+  "valuationDate": "20261201"
 }
