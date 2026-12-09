@@ -478,6 +478,12 @@
     .research-interpretation { margin-top: 22px; }
     .research-interpretation h4 { margin: 0 0 9px; color: var(--navy); font-size: 13px; }
     .research-interpretation p { margin: 0; color: #344754; font-size: 13px; line-height: 1.9; }
+    .research-compact-copy { margin-top: 18px; color: #344754; }
+    .research-compact-copy > p, .research-compact-copy > ul { font-size: 14px; line-height: 1.75; }
+    .research-compact-copy > p { margin: 0; }
+    .research-compact-copy > ul { margin: 11px 0 0; padding-inline-start: 20px; }
+    .research-compact-copy li + li { margin-top: 8px; }
+    .research-interpretation > .research-compact-copy { margin-top: 0; }
     .provider-section-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; margin-top: 14px; }
     .provider-section { padding: 14px; border: 1px solid #e0e6ea; background: #fbfcfd; }
     .provider-section h4 { margin: 0; color: var(--navy); font-size: 12px; }
@@ -1079,7 +1085,7 @@
       <div class="footer-meta-item"><span class="footer-meta-label" id="footerAccountLabel">账户事实</span><span class="footer-meta-value" id="footerAccountMethod">最近获审核完成收盘持仓<br>生命周期资料</span></div>
         <div class="footer-meta-item"><span class="footer-meta-label" id="footerMarketLabel">市场历史</span><span class="footer-meta-value" id="footerMarketMethod">IBKR 日线<br>申报日起生效的基本面事实<br>两者分别保留日期</span></div>
         <div class="footer-meta-item"><span class="footer-meta-label" id="footerResearchLabel">研究资料</span><span class="footer-meta-value" id="footerResearchMethod">外部研报<br>项目独立分析<br>分栏、分版本、分日期</span></div>
-        <!-- PRODUCT:FOOTER:START --><div class="footer-meta-item"><span class="footer-meta-label">产品版本与更新</span><span class="footer-meta-value">Dashboard v9.7.0</span><time class="footer-meta-value" datetime="2026-12-02T10:37:48Z">2026-12-02 10:37 UTC</time></div><!-- PRODUCT:FOOTER:END -->
+        <!-- PRODUCT:FOOTER:START --><div class="footer-meta-item"><span class="footer-meta-label">产品版本与更新</span><span class="footer-meta-value">Dashboard v10.2.0</span><time class="footer-meta-value" datetime="2026-12-09T06:59:43Z">2026-12-09 06:59 UTC</time></div><!-- PRODUCT:FOOTER:END -->
       </div>
       <p class="footer-disclaimer" id="footerDisclaimer">不同资料域不共用一个虚假的更新时间；缺失字段不会估填。公开家庭版不会发送交易指令，不构成交易建议。</p>
     </footer>
@@ -4324,7 +4330,7 @@
       function researchTextHasMarkup(value) {
         return /(^|\n)(?:#{1,6}\s|\|)|\*\*[^*]+\*\*|\x60[^\x60]+\x60|\[[^\]]+\]\(https:\/\//.test(String(value || ""));
       }
-      function renderResearchOverview(body, result, dcf) {
+      function renderResearchOverview(body, result, dcf, reviewedEtfPoints) {
         function textItems(values) {
           return (values || []).map(function (value) {
             if (value && typeof value === "object") return value.text || value.summary || "";
@@ -4336,6 +4342,8 @@
         }
         var structuredLayers = result.fiveLayerDecisionSummary || {};
         function layerItems(key, fallback) {
+          var points = reviewedEtfPoints?.[key]?.points;
+          if (Array.isArray(points) && points.length) return textItems(points);
           var layer = structuredLayers[key];
           if (layer && typeof layer === "object" && String(layer.summary || "").trim()) {
             return [layer.summary];
@@ -4840,6 +4848,9 @@
         var isCoverageStatus = metrics.researchType === "coverage_status";
         var vooUndatedGold = isFundMedalist && primarySymbol(state.detail) === "VOO"
           && metrics.medalistRating === "gold" && metrics.medalistRatedDate === null;
+        var datedMedalistObservation = !staticConfig() && isFundMedalist && !vooUndatedGold
+          && /^\d{4}-(0[1-9]|1[0-2])$/.test(metrics.medalistObservationPeriod || "")
+          && /^\d{8}$/.test(metrics.medalistEvidencePublishedDate || "");
         morningstarTitle.textContent = isFundResearch ? "晨星基金研究" : "晨星研报";
         applyFreshnessBadge(freshnessBadge, providerFreshnessState(provider, Date.now()));
         var overview = document.createElement("div"); overview.className = "morningstar-overview";
@@ -4859,15 +4870,21 @@
         reportTitle.textContent = vooUndatedGold ? "Vanguard S&P 500 ETF 基金分析" : provider.title;
         var publicAnalysisUnavailable = metrics.coverageStatus === "us_quote_no_analysis_data_available";
         var analystLine = document.createElement("div"); analystLine.className = "morningstar-analyst";
-        analystLine.textContent = isCoverageStatus && !analyst.name
+        var localQuantitativeAnalysis = !staticConfig() && isFundMedalist
+          && metrics.medalistMethod === "quantitatively_derived"
+          && analyst.name === "Morningstar Automated Analysis";
+        var analystLabel = localQuantitativeAnalysis ? "分析署名 " : "分析师 ";
+        analystLine.textContent = isFundArticle
+          ? "专题作者 " + (analyst.name || "未标注")
+          : isCoverageStatus && !analyst.name
           ? (publicAnalysisUnavailable ? "美国公开页未见可用分析" : "分析师 · 当前无覆盖")
-          : "分析师 " + (analyst.name || "未标注") + (analyst.role ? " · " + analyst.role : "");
+          : analystLabel + (analyst.name || "未标注") + (analyst.role ? " · " + analyst.role : "");
         if (sourceHref) copy.appendChild(reportLink);
         copy.append(reportTitle, analystLine);
         var dateBlock = document.createElement("div"); dateBlock.className = "section-note";
         var reportAsOf = metrics.reportAsOf ? utcDateTime(metrics.reportAsOf) : null;
         dateBlock.textContent = isFundMedalist
-          ? "Medalist 发布 " + utcDateOnly(provider.publishedDate)
+          ? (localQuantitativeAnalysis || datedMedalistObservation ? "基金分析发布 " : "Medalist 发布 ") + utcDateOnly(provider.publishedDate)
             + (metrics.medalistRatedDate ? " · 评级日期 " + compactToIso(metrics.medalistRatedDate) : "")
           : isCoverageStatus
             ? "覆盖状态核验 " + utcDateOnly(provider.publishedDate)
@@ -4893,8 +4910,10 @@
             [
               "Medalist Rating",
               vooUndatedGold ? "Gold" : medalistLabels[metrics.medalistRating] || metrics.medalistRating || "—",
-              vooUndatedGold ? null : (medalistMethodLabels[metrics.medalistMethod] || "评级方式未核实")
-                + " · " + compactToIso(metrics.medalistRatedDate)
+              vooUndatedGold ? null : datedMedalistObservation
+                ? "观察月 " + metrics.medalistObservationPeriod
+                : (medalistMethodLabels[metrics.medalistMethod] || "评级方式未核实")
+                  + " · " + compactToIso(metrics.medalistRatedDate)
             ],
             ["晨星分类", metrics.morningstarCategory || "—", "基金类别，不是信用评级"],
             [
@@ -4989,12 +5008,17 @@
           metricGrid.appendChild(item);
         });
         body.appendChild(metricGrid);
-        var useReportAsOf = useLocalMorningstarReportAsOf(primaryResearchAssessment(), provider);
-        var presentation = morningstarDetailPresentation(primarySymbol(state.detail), provider, useReportAsOf);
+        var assessment = primaryResearchAssessment();
+        var useReportAsOf = useLocalMorningstarReportAsOf(assessment, provider);
+        var reading = !staticConfig() && assessment?.localPresentation?.morningstarReading;
+        var presentation = reading || morningstarDetailPresentation(primarySymbol(state.detail), provider, useReportAsOf);
         var interpretation = document.createElement("section"); interpretation.className = "research-interpretation";
-        var interpretationTitle = document.createElement("h4"); interpretationTitle.textContent = isFundResearch ? "研究解读" : "研报解读";
+        var interpretationTitle = document.createElement("h4");
+        interpretationTitle.textContent = reading?.headline || (isFundResearch ? "研究解读" : "研报解读");
         var interpretationCopy = document.createElement("p"); interpretationCopy.textContent = normalizeUtcDisplayText(presentation.interpretation);
-        interpretation.append(interpretationTitle, interpretationCopy); body.appendChild(interpretation);
+        var signedOverview = reading && compactEtfOverview(presentation.interpretation);
+        interpretation.append(interpretationTitle, signedOverview ? compactEtfCopy(signedOverview, "") : interpretationCopy);
+        body.appendChild(interpretation);
 
         var details = document.createElement("details"); details.className = "research-details";
         var summary = document.createElement("summary"); summary.textContent = "查看晨星各部分要点与来源登记";
@@ -5033,6 +5057,16 @@
           var dateContext = document.createElement("p"); dateContext.className = "section-note";
           dateContext.textContent = presentation.dateContext; details.appendChild(dateContext);
         }
+        if (datedMedalistObservation) {
+          var datedEvidence = document.createElement("p"); datedEvidence.className = "section-note";
+          var observations = [];
+          if (metrics.analysisPageRatedDate) observations.push("分析页列示评级日 " + utcDateOnly(metrics.analysisPageRatedDate));
+          observations.push("奖牌观察月 " + metrics.medalistObservationPeriod,
+            "晨星文章发表 " + utcDateOnly(metrics.medalistEvidencePublishedDate));
+          if (!metrics.medalistRatedDate) observations.push("奖牌授予或调整日待核实");
+          datedEvidence.textContent = observations.join(" · ");
+          details.appendChild(datedEvidence);
+        }
         var sourceList = document.createElement("div"); sourceList.className = "source-list";
         var source = document.createElement(sourceHref ? "a" : "div"); source.className = "source-link";
         if (sourceHref) { source.href = sourceHref; source.target = "_blank"; source.rel = "noreferrer"; }
@@ -5061,9 +5095,30 @@
             ? "晨星 Prospects 下半年名单"
             : (Object.hasOwn(vooSourceLabels, entry.label) ? vooSourceLabels[entry.label] : entry.label) || "Morningstar 补充资料";
           var date = document.createElement("span"); date.className = "source-date";
-          date.textContent = utcDateOnly(entry.publishedAt || entry.asOf);
+          var observed = datedMedalistObservation ? entry.published || entry.observed : null;
+          date.textContent = utcDateOnly(entry.publishedAt || entry.asOf
+            || (/^\d{4}-\d{2}-\d{2}$/.test(observed || "") ? observed : null));
           link.append(label, date); sourceList.appendChild(link);
         });
+        if (reading?.previous) {
+          var previous = reading.previous;
+          var archive = document.createElement("details"); archive.className = "research-history";
+          var archiveTitle = document.createElement("summary");
+          archiveTitle.textContent = "历史晨星卡片 · 第 " + number(previous.version, 0) + " 版";
+          var archiveDate = document.createElement("p"); archiveDate.className = "section-note";
+          archiveDate.textContent = previous.title + " · 当时分析发布 " + utcDateOnly(previous.publishedDate)
+            + " · 当时核验 " + utcDateTime(previous.verifiedAt);
+          var archiveCopy = document.createElement("p"); archiveCopy.textContent = previous.interpretation;
+          archive.append(archiveTitle, archiveDate, archiveCopy);
+          var priorHref = morningstarPublicSourceHref(previous.sourceUrl);
+          if (priorHref) {
+            var priorLink = document.createElement("a");
+            priorLink.href = priorHref; priorLink.target = "_blank"; priorLink.rel = "noreferrer";
+            priorLink.textContent = "历史卡片所引晨星来源 ↗";
+            archive.appendChild(priorLink);
+          }
+          details.appendChild(archive);
+        }
         body.appendChild(details);
         updateResearchTimestamps();
       }
@@ -5583,12 +5638,23 @@
         var summary = document.createElement("p"); summary.className = "research-summary";
         var reading = localEtf?.reading;
         summary.textContent = fund ? (reading?.overview || display.overview) : assessment.summary;
-        body.appendChild(summary);
+        var signedOverview = reading && assessment.localPresentation?.morningstarReading
+          && compactEtfOverview(reading.overview);
+        body.appendChild(signedOverview ? compactEtfCopy(signedOverview, "research-summary") : summary);
+        var reviewedPoints = reading?.formatId === "dashboard-local-etf-reading-v2" ? reading.layers : null;
         if (fund) renderResearchOverview(body,
-          Object.assign({}, result, {fiveLayerDecisionSummary: reading?.layers || display.layers}), null);
+          Object.assign({}, result, {fiveLayerDecisionSummary: reviewedPoints ? display.layers : reading?.layers || display.layers}),
+          null, reviewedPoints);
         var hinge = document.createElement("div"); hinge.className = "research-hinge";
         var strong = document.createElement("strong"); strong.textContent = fund ? "关键判断：" : "篮子关键判断：";
-        hinge.append(strong, document.createTextNode(result.decisionHinge || "—")); body.appendChild(hinge);
+        hinge.appendChild(strong);
+        if (reading?.decisionPoints?.length) {
+          if (signedOverview) hinge.appendChild(document.createTextNode(reading.decisionHinge));
+          hinge.appendChild(renderList(reading.decisionPoints));
+        } else {
+          hinge.appendChild(document.createTextNode(reading?.decisionHinge || result.decisionHinge || "—"));
+        }
+        body.appendChild(hinge);
         if (fund) {
           var recommendation = document.createElement("p"); recommendation.className = "section-note";
           recommendation.textContent = "当前建议 · " + result.recommendedAction;
@@ -5623,7 +5689,7 @@
           renderResearchOverview(body, Object.assign({}, result, {fiveLayerDecisionSummary:display.layers}), null);
         }
         var cases = document.createElement("div"); cases.className = "case-grid";
-        [["支持论据", result.bullCase], ["反方论据", result.bearCase]].forEach(function (entry) {
+        [["支持论据", reading?.bullCase || result.bullCase], ["反方论据", reading?.bearCase || result.bearCase]].forEach(function (entry) {
           var card = document.createElement("article"); card.className = "case-card";
           var title = document.createElement("h3"); title.textContent = entry[0]; card.append(title, renderList(entry[1])); cases.appendChild(card);
         }); body.appendChild(cases);
@@ -5934,7 +6000,10 @@
           : "事实与判断分离；结论是只读研究记录，不是交易指令。";
         renderHero(); renderFundamentals(); renderChart(); renderDates(); renderEvents(); renderPositionLots();
         if (isBond) renderFixedIncomeResearch();
-        else { renderCorporateEvents(); renderProviderResearch(); renderResearch(); }
+        else {
+          renderCorporateEvents(); renderProviderResearch(); renderResearch();
+          if (!staticConfig() && state.compactEtfReview) renderLocalCompactEtfReview(state.compactEtfReview);
+        }
         /* FAMILY:INSTRUMENT_DECISION_RENDER:START *//* FAMILY:INSTRUMENT_DECISION_RENDER:END */
         renderQuality();
         renderMethodFooter();
