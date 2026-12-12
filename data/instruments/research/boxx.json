@@ -12,7 +12,7 @@
         "research": {
           "count": 2,
           "message": "Morningstar 中文摘要已按书面许可公开；内容为独立转述，公开链接仅指向 Morningstar 官方股票／研究入口，PDF 不随页面发布。",
-          "status": "pass"
+          "status": "warning"
         }
       }
     },
@@ -23,10 +23,10 @@
           "role": "量化评价 / 2026-01 历史 Prospects 人工专题"
         },
         "freshness": {
-          "ageDays": 1.1784698799768518,
+          "ageDays": 22.477625566296297,
           "maximumDays": 7,
-          "status": "current",
-          "warning": null
+          "status": "stale",
+          "warning": "资料超过七天未重新核验"
         },
         "interpretation": "晨星对 BOXX 的量化衍生 Medalist 评级维持中性，2026 年 9 月 30 日评级、10 月 27 日发布。模型对完整市场周期内相对同类的超额或落后表现没有明确预期。Alpha Architect 的公司级 Parent 评价由平均升至高于平均，官网日期为 2026 年 10 月 27 日。BOXX 基金自身三项支柱的具体分数仍缺公开证据。7 月发布的下半年 Prospects 固定收益名单继续收录 BOXX，附表资料截至 2026 年 6 月 30 日。Lan Anh Tran 的 2026 年 1 月人工专题是独立历史资料，指出箱式价差策略可用于寻求潜在税务效率的现金管理，但税务效率取决于条件，并记录了 2024 年 8 月的资本利得分配。2024 年相关文章提供策略背景，其收益和分配资料保留原观察时点。",
         "metrics": {
@@ -108,6 +108,20 @@
         "assessmentType": "fund_research",
         "completedAt": "2026-11-04T04:15:04.167933Z",
         "frameworkVersion": "research-workflow-10.1.0",
+        "researchPresentation": {
+          "basis": {
+            "date": "2026-11-03",
+            "kind": "valuation_date"
+          },
+          "completion": {
+            "precision": "second",
+            "utc": "2026-11-04T04:15:04.167933Z"
+          },
+          "displayReportName": "BOXX-20261104-v2.1-短端收益与税务条件复核",
+          "reportTitle": "BOXX v2.1 独立产品研究",
+          "researchHeadline": "可用于短端现金管理，税后优势仍取决于全成本与适用税务条件",
+          "researchVersion": "v2.1"
+        },
         "result": {
           "assetResearch": {
             "model": {
@@ -410,7 +424,7 @@
       }
     }
   },
-  "generatedAt": "2026-11-21T10:48:32.792490Z",
+  "generatedAt": "2026-12-12T17:53:31.940235Z",
   "packageType": "research",
   "schemaVersion": 1,
   "symbol": "BOXX"

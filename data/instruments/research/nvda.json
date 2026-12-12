@@ -2,9 +2,9 @@
   "detail": {
     "dataAsOf": {
       "research": {
-        "latestAsOfDate": "20260831",
-        "providerPublishedDate": "20260827",
-        "providerVerifiedAt": "2026-08-31T11:19:00Z"
+        "latestAsOfDate": "20261209",
+        "providerPublishedDate": "20261210",
+        "providerVerifiedAt": "2026-12-10T14:00:50.034520Z"
       }
     },
     "dataQuality": {
@@ -12,7 +12,7 @@
         "research": {
           "count": 3,
           "message": "Morningstar 中文摘要已按书面许可公开；内容为独立转述，公开链接仅指向 Morningstar 官方股票／研究入口，PDF 不随页面发布。",
-          "status": "warning"
+          "status": "pass"
         }
       }
     },
@@ -23,261 +23,418 @@
           "role": "Senior Equity Analyst"
         },
         "freshness": {
-          "ageDays": 80.59941120765046,
+          "ageDays": 2.1616919151967595,
           "maximumDays": 7,
-          "status": "stale",
-          "warning": "资料超过七天未重新核验"
+          "status": "current",
+          "warning": null
         },
-        "interpretation": "Morningstar 在 FY2027 Q2 后把公允价值由 US$280 上调至 US$310，并继续以宽护城河、很高不确定性和优秀资本配置评价 NVIDIA。其三阶段模型比本项目内部筛查模型更乐观：后期收入与 FCFF 更高，WACC 约 9.8%，还通过长期淡化期与回购减股支持每股价值；约 66.9% 的公司价值来自后两个阶段。可见估值表从企业价值到股权价值仍存在约 US$220B 未解释差额，因此本项目把 US$310 视为独立外部偏乐观情景，不与内部 US$220.07 基准值平均，也不据此形成新增资金或交易结论。",
+        "interpretation": "晨星认为，NVIDIA 的优势来自可编程 GPU、互连技术和开发者多年积累的 CUDA 软件。训练和推理需求增长时，这套平台有望把算力规模转为利润；客户集中、自研芯片、筹资及供电约束会削弱这种转化。黄仁勋离任后，晨星因长期收入预期下降和折现率上调，将公允价值从 310 降至 250 美元。复任和递交季报缓解了过渡与申报风险，研究员仍保留宽护城河和非常高不确定性，认为股价对能承担风险的投资者有吸引力。四星的日期是 12 月 8 日，12 月 9 日收盘为 132.82 美元，12 月 10 日为申报后的点评及报告快照。",
         "metrics": {
           "capitalAllocation": "exemplary",
           "economicMoat": "wide",
-          "fairValue": 310,
+          "fairValue": 250,
           "fairValueCurrency": "USD",
-          "fairValueUpdatedDate": "20260827",
+          "fairValueUpdatedDate": "20261112",
           "ratingStars": 4,
-          "ratingUpdatedDate": "20260724",
+          "ratingUpdatedDate": "20261208",
           "uncertainty": "very_high"
         },
         "provider": "Morningstar",
-        "publishedDate": "20260827",
+        "publishedDate": "20261210",
         "sections": {
           "bearish": [
-            "约三分之二公司价值来自后两个阶段，长期假设对估值影响很大。",
-            "自研芯片、现金转换和生态融资风险可能使后期收入、利润率或估值倍数低于模型。"
+            "大型客户集中，并有资金和技术能力转用自研芯片、开发软件或压价。AI 项目若缺乏商业回报，投资可能放缓。",
+            "晨星的下行情景包括 2027 日历年低于公司预测、2028 日历年收入降约 20%、随后仅高个位数增长，毛利率降至 60% 出头。出口限制也约束市场。"
           ],
           "bullish": [
-            "FY2027—FY2031 收入与 FCFF 路径高于内部基准，长期淡化期及回购减股支持更高每股价值。",
-            "NVIDIA 的完整平台仍可能在训练和多样化推理工作负载中维持优先地位。"
+            "晨星认为行业投资扩张可使 NVIDIA 受益，公司提出的 2030 年全球 AI 基建年支出 3 万亿至 4 万亿美元是行业情景。",
+            "训练和推理的软件生态，以及从 GPU 延伸到网络、系统的能力，使公司有望在每个数据中心获得更高价值。"
           ],
           "capitalAllocation": [
-            "Morningstar 继续给予优秀资本配置评价。",
-            "本项目对大额权益投资、云采购、回购与或有支持保持独立监控，不直接采用发布方标签。"
+            "11 月 18 日的优秀评级基于资产负债表、GPU／网络／软件投资和股东回报。晨星承认生态投资存在资金循环，但判断现时真实算力需求足以支持这些投资。",
+            "晨星指出股东现金回报以回购为主，股息仍较小。截至 2026 年 10 月，管理层计划在 FY2028 财年末前用完 2,270 亿美元回购授权，实际回购金额须以后续披露核实。"
           ],
           "economicMoat": [
-            "宽护城河判断来自 CUDA、GPU、网络互连、系统设计和开发者生态。",
-            "定制推理芯片已经进入实际部署，平台优势不等于在所有推理负载中免疫份额流失。"
+            "晨星将宽护城河归因于 GPU 与互连设计的无形资产，以及 CUDA 开发工具、软件库和既有模型带来的迁移成本。",
+            "机架级系统把计算、网络和软件协同起来，能改善单位功耗的模型产出。客户自研芯片与议价能力依然会侵蚀部分市场。"
           ],
           "fairValue": [
-            "公允价值由 US$280 上调至 US$310；报告价 US$209.66 对应 Price/FVE 约 0.68。",
-            "模型 WACC 约 9.8%，低于本项目内部筛查情景 10.5%。",
-            "可见企业价值至股权价值桥存在约 US$220B 未解释差额，本项目不作猜测修复。"
+            "11 月 12 日把每股公允价值从 310 调低至 250 美元。11 月 17 日模型把 FY2027 调整后稀释 EPS 从 9.46 上调至 9.62 美元，同期 GAAP 稀释 EPS 从 10.64 下调至 10.46 美元。FY2028 两项预测分别由 16.61 升至 17.25、由 17.88 升至 18.20 美元。 11 月 23 日复任及 12 月 10 日申报点评均维持 250 美元。",
+            "晨星预计 FY2027／2028 收入约 4,247 亿／7,425 亿美元，营业利润率约 65%／66%，中期以后利润率回落。模型资本成本为 10.9%，第二阶段 EBI 增长率为 8%、再投资比例为 30%，第 20 年进入永续阶段。",
+            "11 月 17 日附表企业价至权益价的加减可对平。每股栏为空、预测股数取整，未给出从该表到标题 250 美元的精确桥接。"
           ],
           "financialHealth": [
-            "强利润与流动性支持研发、供应链安排、投资和股东回报。",
-            "权益证券收益必须与经营利润及 FCFF 分开，保证与承诺也不能按已发生现金流处理。"
+            "晨星以截至 10 月约 977 亿美元现金和可流通投资对约 324 亿美元债务，判断有能力承担资本开支及债务。前者含可流通股票。",
+            "其 11 月估值附表使用的现金、债务和其他调整属于模型输入，和上述当期资产负债表口径分别列示。"
           ],
           "strategyOutlook": [
-            "三阶段模型通过较长淡化期刻画 AI 基础设施增长，而非把当前增速永久外推。",
-            "本项目把 US$310 保留为外部情景；新增资金仍需内部估值安全边际和需求质量证据。"
+            "晨星看好以 CUDA、GPU、网络及机架系统扩展 AI 基建。其数据中心收入预测为 FY27 约 3,960 亿、FY28 约 7,060 亿美元。",
+            "它预计 FY29、FY30 数据中心仍增长，FY31 增速放慢，并在 FY32 模拟一次收入停顿。11 月 23 日的复任降低了领导层过渡风险，12 月的观察仍以项目能否融资并上电为条件。"
           ],
           "uncertainty": [
-            "不确定性仍为很高；长期需求、毛利率、客户融资和定制芯片会显著改变估值。",
-            "应收、DSO、采购与容量承诺、生态投资及担保需要用现金回收逐季验证。"
+            "晨星维持非常高不确定性，涉及 AI 基础设施最终规模、模型和客户技术变化、出口政策及高管变动。",
+            "12 月 10 日点评认为提交 10-Q 缓解了逾期风险，特别留意专营 AI 云服务商筹资、取得土地及电力的困难。"
           ]
         },
-        "sourceUrl": "https://www.morningstar.com/stocks/xnas/nvda",
-        "title": "NVIDIA Equity Research Report — FY2027 Q2 update",
-        "verifiedAt": "2026-08-31T11:19:00Z",
-        "version": 3
+        "sourceUrl": "https://www.morningstar.com/company-reports/1513652-nvidia-10-q-filing-overcomes-one-of-many-steps-needed-to-resolve-the-companys-turmoil?listing=0P000003RE",
+        "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company’s Turmoil",
+        "verifiedAt": "2026-12-10T14:00:50.034520Z",
+        "version": 4
       }
     ],
     "publicationStatus": "internal_and_morningstar_research_published",
     "research": [
       {
-        "asOfDate": "20260831",
+        "asOfDate": "20261209",
         "assessmentType": "equity_research",
-        "completedAt": "UTC 2026-09-01 12:51",
-        "frameworkVersion": "IBKR-Public-Equity-Research-Workflow-4.0+research-collaboration-v5",
+        "completedAt": "2026-12-11T05:16:10.465287Z",
+        "frameworkVersion": "research-workflow-15.0.0",
         "result": {
-          "actionState": "hold_current_no_add",
           "bearCase": [
-            "应收、延长付款条件、担保或生态融资增速持续快于第三方终端需求和现金回收。",
-            "定制加速器在重要推理工作负载中造成可观察的份额或定价损失。",
-            "毛利率持续低于 70%，而当前估值仍依赖高增长、高利润率与较大终值。"
+            "客户自研、价格下行与赊销同时加剧，FY28 收入降至 5,000 亿美元、毛利 61%，次年收缩并发生担保损失，五年压力价值 44.86 美元。",
+            "10 月 25 日披露控制无效，财务报告内控有重大缺陷。管理层判断未引致报表错报，整改运行有效性待证。台湾交付的退款或监管后果及 Ohio 逐栋担保净付仍可压低股东所得。",
+            "即使 75% 增长兑现，联合信用压力下若应收达 100 天，按计划回购会留下约 6.9 亿美元资金缺口，尚未保留流动性缓冲。"
           ],
           "bullCase": [
-            "收入和毛利率继续兑现指引，且现金转换恢复、DSO 回落。",
-            "NVIDIA 在训练和多样化推理工作负载中维持平台定价与部署广度。",
-            "Rubin、Vera CPU、NVLink 和网络产品扩大整机系统价值。"
+            "客户复购能在正常信用条件下维持收入规模和毛利。FY28 增长 75% 后，若后续保留原增长率、毛利优势逐步消退，即使有联合信用压力，五年过渡价值仍达 144.84 美元。",
+            "若多客户如期投入运行且现金回收更快，FY28 收入 7,350 亿美元、毛利 72%、账期 62 天，五年上行价值 228.21 美元。"
           ],
-          "cashDecision": "watchlist",
-          "decisionHinge": "经营论点继续成立，但新增资金需要更好的估值安全边际，并需由现金转换、应收质量和生态融资风险证明需求质量；低于 20 股上限本身不是增持理由。",
-          "evidenceConfidence": "medium",
-          "existingPositionAction": "hold",
-          "existingPositionDecision": "hold_15_shares",
-          "facts": [
-            {
-              "asOf": "20260826",
-              "label": "reported_fact",
-              "text": "FY2027 Q2 收入 US$96.221B，数据中心收入 US$89.023B；下一季收入指引中点为 US$108B。"
-            },
-            {
-              "asOf": "20260827",
-              "label": "reported_fact",
-              "text": "DSO 由上季 45 天升至 60 天，应收账款较财年末增长 64%，库存增长 48%。"
-            },
-            {
-              "asOf": "20260827",
-              "label": "reported_fact",
-              "text": "Q2 自由现金流 US$21.341B，只相当于 non-GAAP 净利润约 39.55%；利润表强度与现金质量需要分开判断。"
-            }
-          ],
-          "falsifiers": [
-            "连续两个季度 DSO 高于 60 天且自由现金流低于 non-GAAP 净利润的 45%，又没有可逆解释。",
-            "发生重大担保兑付、客户违约、重组或减值，表明客户信用损失正在由 NVIDIA 吸收。",
-            "定制加速器造成可观察的定价权或重要客户推理份额损失。",
-            "毛利率在当前产品转换窗口后仍连续两个季度低于 70%。"
-          ],
+          "decisionHinge": "FY2028 增加的收入能否在 FY2029 以后以足够毛利和真实回款延续，使无需新增借款的每股现金支持 132.82 美元？",
+          "existingPositionDecision": "一般长期持有人若仍认可平台的迁移成本和系统优势，能承受客户融资、治理与估值波动，可有条件继续持有。重大展期、担保赔付或控制更正触发复核。",
           "fiveLayerDecisionSummary": {
             "actionFalsifiersAndGaps": {
-              "evidenceClass": "my_judgment_missing_and_unresolved",
-              "status": "hold_and_monitor_not_implementation_ready",
-              "summary": "维持 15 股、暂不新增、20 股上限不变；重点反证包括持续弱现金转换、DSO 高位、担保提款或客户信用损失、过渡期后毛利率低于 70% 和定制芯片造成可见份额或定价流失。当前执行盘口、订单、现金、完整 WACC 与客户级利用率仍缺失。"
+              "summary": "关注多客户复购、应收天数与净股数。FY28 高增长叠加信用压力，若仅兑现一年每股约 124.23 美元，规模持续约 144.84 美元。客户实收、台湾交付、Ohio 追偿与独董整改仍有缺口。"
             },
             "latestEvidenceDelta": {
-              "evidenceClass": "reported_fact_and_independently_derived",
-              "status": "operating_evidence_stronger_cash_quality_risk_higher",
-              "summary": "Q2 收入、数据中心收入和 Q3 指引显著强于旧基线；60 天 DSO、应收和库存扩张、39.55% 的 FCF/非 GAAP 净利润，以及投资、采购承诺与担保使回款和终端利用率成为主要验证点。"
+              "summary": "12 月 11 日已核到 12 月 9 日 Nasdaq 官方收盘字段 132.82 美元。10-Q 在估值日收盘后才披露完整条款。Q3 净少约 8,400 万股，季末余 2,273 亿美元回购授权，管理层计划 FY2028 财年末用完。"
             },
             "longTermThesisAndStatus": {
-              "evidenceClass": "my_judgment",
-              "status": "maintained_with_lower_quality_confidence",
-              "summary": "NVIDIA 的全栈计算、网络与软件生态继续支撑长期 AI 基础设施卫星论点；定制推理芯片与生态融资没有推翻护城河，但降低了对份额稳定性和需求质量的置信度。"
+              "summary": "CUDA、互连和整柜集成能节省投产时间。迁移工具和客户多芯片部署已存在。优先用 FY2031 后五年衰减，若多轮正常付款仍有定价优势，再提高十年路径权重。"
             },
             "portfolioRoleExistingAndNewMoney": {
-              "evidenceClass": "provider_fact_and_my_judgment",
-              "status": "role_confirmed_existing_hold_new_money_defer",
-              "summary": "15 股约占 NAV 3.16%，作为受控 AI 基础设施卫星仓位规模适中；现有持仓继续持有，新增资金暂不配置，20 股上限继续作为行为与共同因子风险护栏。"
+              "summary": "长期成长敞口有条件保留，等额新钱观察。基准现金更支持部分回购。若按 132.82 美元完成全部剩余额度，可增厚每股现金流，持续持股价值仍可能下降。"
             },
             "valuationAndPricedExpectations": {
-              "evidenceClass": "model_derived_external_estimate_and_my_judgment",
-              "status": "approximately_fair_no_margin_of_safety",
-              "summary": "217.55 美元接近内部 screen-grade 基准值约 220 美元，反向预期要求 FY31 FCFF 约 405B 美元；Morningstar 310 美元依赖更高后期 FCFF、低 70bp 的 WACC、长期淡化期和回购，并存在可见估值桥缺口，不能与内部值机械平均。"
+              "summary": "按同一 132.82 美元收盘，五年过渡压力、基准、上行每股 44.86／122.35／228.21 美元。基准收入路径需整体提高约 9.1% 才解释现价。延长至十年为 128.77 美元。长期资本回报和回款存在重要不确定性。"
             }
           },
           "missingEvidence": [
-            "当前可执行买卖报价和深度未请求；本研究不支持订单实施。",
-            "当前订单、现金、保证金、结算和资金来源未请求。",
-            "当前证券 beta 与完整 WACC 构建缺失，内部估值只达到筛查级。",
-            "客户逐户利用率、转售经济性与 NVIDIA 支持容量的信用证据仍不完整。"
+            "同一工作负载迁移成本、各客户自研芯片分流比例、平台续购和长期新增资本回报。",
+            "Rubin 订单可撤性、逐客户验收与期后实收、再次展期、退货和坏账。",
+            "估值日实际授权余额和稀释股数、未来回购均价与激励发行、股权投资实付、收购交割和季度内现金低点。",
+            "供应商预付、客户支持与第三方转售抵减、Ohio 逐栋起租、另约 3.8 GW 选择权行使金额及追偿能力。",
+            "独董调查、整改实际运行测试和独立鉴证、台湾交付合同许可及其财务后果。前版 12 月 10 日出席只列日程。",
+            "早期倍数的预测口径及逐笔竞价成交明细仍缺。本次已补 Nasdaq 日期明确的官方收盘字段。",
+            "晨星附表试算 230.60 美元与 250 美元的差额，后续评级和精确分母未核实。"
           ],
           "monitoring": [
             {
-              "baseline": "收入 US$108B ±2%；GAAP 毛利率 74% ±50bp",
-              "challengingDirection": "收入低于区间或毛利率无可逆解释地低于 71%",
-              "confirmingDirection": "收入达到或超过区间中点且毛利率在指引区间",
-              "metric": "Q3 FY2027 收入与毛利率"
+              "baseline": "Rubin 首个量产出货季度收入近 200 亿美元，客户已有多种芯片。",
+              "challengingDirection": "替代方案分流训练和推理，单位定价下降，持续依赖配套融资。",
+              "confirmingDirection": "连续两代同负载总成本或交付时间领先，客户正常付款并复购。",
+              "metric": "平台经济性"
             },
             {
-              "baseline": "Q2 FCF/non-GAAP 净利润 39.55%；DSO 60 天；应收 US$63.059B",
-              "challengingDirection": "DSO 连续高于 60 天，或 FCF 转换连续两个季度低于 45%",
-              "confirmingDirection": "DSO 回落至 55 天附近或以下，FCF 转换恢复至 60% 以上",
-              "metric": "现金转换、DSO 与应收"
+              "baseline": "Q3 应收 810.33 亿美元，周转 64 天，公司自由现金流约为调整后净利的 67.5%。",
+              "challengingDirection": "连续两季应收天数均超 60 且现金转换均低于 45%，或出现重大二次展期、扣款和退货。",
+              "confirmingDirection": "多客户按期实付，账龄和现金转换正常。",
+              "metric": "收款与现金质量"
             },
             {
-              "baseline": "异质敞口算术堆叠 US$530.5B；最大总担保敞口 US$108.5B",
-              "challengingDirection": "担保兑付、客户重组、重大减值或支持义务快于现金创造",
-              "confirmingDirection": "无担保兑付、客户信用恶化或支持义务快于收入增长",
-              "metric": "生态融资与担保"
+              "baseline": "基准每股 122.35 美元。五年过渡下，其他基准条件相同时，132.82 美元隐含 FY28／31 收入约 6,820／8,565 亿美元。",
+              "challengingDirection": "高增长仅一年，次年规模回到旧路径且回收承压。",
+              "confirmingDirection": "FY28 高增长有持续复购支撑，毛利与可分配现金同步改善。",
+              "metric": "新增资金所需规模"
             },
             {
-              "baseline": "直接 NVDA 3.1614% NAV；估算 NVDA+MSFT+VOO AI 暴露 15.9699% NAV",
-              "challengingDirection": "共同因子暴露明显上升或出现更优风险调整替代机会",
-              "confirmingDirection": "暴露保持在政策约束内且机会成本仍有利",
-              "metric": "组合集中度"
+              "baseline": "10 月 25 日余 2,273 亿美元。Q3 交易表推算均价 220.37，净减少约 8,400 万股。",
+              "challengingDirection": "回购依赖新增融资，或员工发行抵销回购，供货现金不足。",
+              "confirmingDirection": "保留经营流动性，低于持续持有价值回购，净稀释股数下降。",
+              "metric": "回购与净股数"
+            },
+            {
+              "baseline": "上限 1,180 亿美元包含 Ohio 初始 4.25 GW 九阶段的 1,050 亿，披露实付零。扩建另行决定。",
+              "challengingDirection": "供应支出提前，客户违约、残值下降、赔付后难以追偿。",
+              "confirmingDirection": "融资、供电和逐栋起租落实，客户自行偿付，担保释放。",
+              "metric": "担保与融资"
+            },
+            {
+              "baseline": "披露控制无效，财报内控有重大缺陷。管理层判断未致错报，整改成效待证。",
+              "challengingDirection": "重大退款、处罚、关联方更正、错报或整改失败。",
+              "confirmingDirection": "独立测试满足运行期间，台湾合同、许可、会计和资金证据闭合。",
+              "metric": "治理与受控交付"
             }
           ],
-          "myJudgments": [
-            "CUDA、GPU、网络互连、系统设计和开发者生态共同支持宽护城河判断，但定制推理芯片正在取得真实部署。",
-            "生态投资、云采购、容量承诺和担保不证明需求虚假，却使 NVIDIA 承担更多客户信用与利用率风险。",
-            "当前价格接近内部基准值且估值主要依赖终值，不足以支持新增资金；15 股现有仓位可继续持有。"
-          ],
-          "newMoneyDecision": "no_add_now",
-          "portfolioRole": "confirmed_long_term_ai_infrastructure_satellite",
-          "recommendedAction": "hold_15_shares_do_not_add_now_keep_20_share_cap",
-          "researchCompletedAt": "UTC 2026-09-01 12:51",
-          "researchMaturity": "research_ready",
+          "newMoneyDecision": "等额新增资金在 2026 年 12 月 9 日收盘 132.82 美元宜观察。需看到复购和毛利转成可分配现金、独董整改测试有效并留出估值余量，或经营与风险证据维持且价格提供足够余量。",
+          "recommendedAction": "复核客户级实收及融资来源、续订后的毛利与应收、实际回购价及净股数、供应商预付和担保现金、控制整改运行证据。",
+          "researchCompletedAt": "2026-12-11T05:16:10.465287Z",
+          "researchMaturity": "conditional",
+          "researchMethodVersion": "15.0.0",
+          "reviewedDisplay": {
+            "formatId": "ordinary-frozen-native-reader-v1",
+            "layers": {
+              "actionFalsifiersAndGaps": {
+                "summary": "关注多客户复购、应收天数与净股数。FY28 高增长叠加信用压力，若仅兑现一年每股约 124.23 美元，规模持续约 144.84 美元。客户实收、台湾交付、Ohio 追偿与独董整改仍有缺口。"
+              },
+              "latestEvidenceDelta": {
+                "summary": "12 月 11 日已核到 12 月 9 日 Nasdaq 官方收盘字段 132.82 美元。10-Q 在估值日收盘后才披露完整条款。Q3 净少约 8,400 万股，季末余 2,273 亿美元回购授权，管理层计划 FY2028 财年末用完。"
+              },
+              "longTermThesisAndStatus": {
+                "summary": "CUDA、互连和整柜集成能节省投产时间。迁移工具和客户多芯片部署已存在。优先用 FY2031 后五年衰减，若多轮正常付款仍有定价优势，再提高十年路径权重。"
+              },
+              "portfolioRoleExistingAndNewMoney": {
+                "summary": "长期成长敞口有条件保留，等额新钱观察。基准现金更支持部分回购。若按 132.82 美元完成全部剩余额度，可增厚每股现金流，持续持股价值仍可能下降。"
+              },
+              "valuationAndPricedExpectations": {
+                "summary": "按同一 132.82 美元收盘，五年过渡压力、基准、上行每股 44.86／122.35／228.21 美元。基准收入路径需整体提高约 9.1% 才解释现价。延长至十年为 128.77 美元。长期资本回报和回款存在重要不确定性。"
+              }
+            },
+            "overview": "NVIDIA 将 GPU、CUDA 软件、网络和整机配套交付，客户迁移要重做优化和验证。管理层称 Rubin 量产出货首季收入接近 200 亿美元，Google Cloud 已提供服务。客户也在使用自研芯片，应收天数从 60 升至 64 天。FY2031 后让优势逐步衰减五年，基准价值每股 122.35 美元，低于 12 月 9 日常规收盘 132.82 美元。即使 FY2028 增长约 75%，后续能保住的规模、毛利与客户实付仍决定价值。用完回购授权可能挤压经营现金。研究和估值均有条件。一般长期持有人若仍认可平台、能承担融资与内控风险，可继续持有。等额新增资金宜观察。若续购不再依赖垫资、客户按期结清且整改有效，上修理由增强。若反复展期、担保赔付或重大更正，须重审持有。"
+          },
           "sourceRegister": [
             {
-              "asOf": "20260826",
-              "label": "NVIDIA FY2027 Q2 财务结果",
-              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx"
+              "asOf": "2026-10-25",
+              "label": "SEC-Q3 | 10-Q financial statements pp.3–8, Notes 1, 6, 8–11, 13–14, Item 4 pp.38–40 and Part II; fiscal period and public time are distinct.",
+              "publishedAt": "2026-12-09T21:41:29Z",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
             },
             {
-              "asOf": "20260827",
-              "label": "NVIDIA FY2027 Q2 Form 10-Q",
+              "asOf": "2026-10-25",
+              "label": "SEC-TIME | Filing Accepted and Period of Report. Compare accepted times against December 9 21:00 UTC regular close.",
+              "publishedAt": "2026-12-09T21:41:29Z",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+            },
+            {
+              "asOf": "2026-12-07",
+              "label": "SEC-BOARD | 8-K Item 5.02(e); award effects December 8, compensation committee action December 7.",
+              "publishedAt": "2026-12-09T21:39:34Z",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+            },
+            {
+              "asOf": "2026-10-25",
+              "label": "SEC-EARN | Issuer Q3 earnings release, outlook, dividends, GPU revenue and GAAP reconciliation.",
+              "publishedAt": "2026-11-17",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm"
+            },
+            {
+              "asOf": "2026-10-25",
+              "label": "SEC-CFO | CFO balance sheet/cash flow, DSO, outlook, GAAP/non-GAAP reconciliation with capex and principal.",
+              "publishedAt": "2026-11-17",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
+            },
+            {
+              "asOf": "2026-11-17",
+              "label": "CALL | Issuer-hosted earnings transcript pp.3–6 and Q&A. Dates on reproduction and event are separate; management outlook and explanation.",
+              "publishedAt": "2026-11-17/18",
+              "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf"
+            },
+            {
+              "asOf": "2026-07-26",
+              "label": "Q2 | Previous 10-Q balance sheet, six-month cash flow, applicable Ohio form under Exhibits.",
+              "publishedAt": "2026-08-26",
               "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
             },
             {
-              "asOf": "20260826",
-              "label": "NVIDIA Q2 FY2027 CFO commentary",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm"
+              "asOf": "2026-08-17",
+              "label": "OHIO | Residual Value Guaranties, trigger, per-premises start, minimum-value shortfall, remedies and reimbursement.",
+              "publishedAt": "2026-08-17",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm"
             },
             {
-              "asOf": "20260624",
-              "label": "OpenAI 与 Broadcom Jalapeno 公告",
-              "url": "https://investors.broadcom.com/news-releases/news-release-details/openai-and-broadcom-unveil-llm-optimized-intelligence-processor"
+              "asOf": "2026-08-17",
+              "label": "OHIO-FORM | Filed form of residual value guaranty, Exhibit 10.1; model amounts of cash paid are not supplied by this exhibit.",
+              "publishedAt": "2026-08-26",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda2027q2ex101.htm"
+            },
+            {
+              "asOf": "2026-09-30",
+              "label": "CRWV-Q3 | Debt maturity schedule and DDTL 4.0: committed, drawn and borrowing conditions.",
+              "publishedAt": "2026-11-12T12:20:41Z",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+            },
+            {
+              "asOf": "2026-12-09",
+              "label": "CRWV-CLOSE | 8-K Item 8.01. $2.9604bn net equity/warrant financing closed on Dec 9; public filing after regular close.",
+              "publishedAt": "2026-12-09T21:05:42Z",
+              "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm"
+            },
+            {
+              "asOf": "2026-12-10",
+              "label": "CONSENSUS | Forecast fiscal years and data definitions. S&P Global Market Intelligence adjusted estimates; TipRanks supplies named individual analyst data.",
+              "publishedAt": "2026-12-10",
+              "url": "https://stockanalysis.com/stocks/nvda/forecast/"
+            },
+            {
+              "asOf": "2026-12-09",
+              "label": "UST | Treasury daily nominal par curve XML row 2026-12-09, BC_10YEAR; not the corporate WACC.",
+              "publishedAt": "2026-12-09T20:46:54Z",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xmlview?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612&type=daily_treasury_yield_curve&page&_format=csv"
+            },
+            {
+              "asOf": "2026-12-01",
+              "label": "ERP | Damodaran, NYU Stern, US implied ERP adjusted trailing payout, 4.62%; other estimator choices separately identified.",
+              "publishedAt": "2026-12-01",
+              "url": "https://pages.stern.nyu.edu/adamodar/New_Home_Page/home.htm"
+            },
+            {
+              "asOf": "2026-11-06",
+              "label": "GOOGLE | Google Cloud product announcement: dated general availability of the A5X, identity of the Rubin NVL72 platform in article.",
+              "publishedAt": "2026-11-06 update",
+              "url": "https://cloud.google.com/blog/topics/ai-infrastructure/google-cloud-infrastructure-at-nvidia-gtc-berlin-2026"
+            },
+            {
+              "asOf": "2026-12-09",
+              "label": "MARKET | Nasdaq-GS daily history, tradesTable row 12/09/2026 Close/Last, USD. Complete regular session.",
+              "publishedAt": "2026-12-09 close; retrieved Dec 10",
+              "url": "https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&fromdate=2026-12-08&todate=2026-12-10&limit=10"
+            },
+            {
+              "asOf": "2026-12-10",
+              "label": "MARKET-PREV | Nasdaq summaryData.Exchange and PreviousClose on following session; no adjustment/after-hours inference.",
+              "publishedAt": "2026-12-10",
+              "url": "https://api.nasdaq.com/api/quote/NVDA/summary?assetclass=stocks"
+            },
+            {
+              "asOf": "2026-12-10 UTC",
+              "label": "MS-DEC | Morningstar 10-Q note, Brian Colello, US listing 0P000003RE.",
+              "publishedAt": "2026-12-10 UTC",
+              "url": "https://www.morningstar.com/company-reports/1513652-nvidia-10-q-filing-overcomes-one-of-many-steps-needed-to-resolve-the-companys-turmoil?listing=0P000003RE"
+            },
+            {
+              "asOf": "2026-11-17/18",
+              "label": "MS-NOV | Morningstar-owned post-earnings article; dated November 18 in the report archive.",
+              "publishedAt": "2026-11-17/18",
+              "url": "https://www.morningstar.com/stocks/nvidia-earnings-business-usual-forecasts-suggest-that-all-is-well-shares-are-cheap"
+            },
+            {
+              "asOf": "2026-11-23",
+              "label": "MS-RETURN | Morningstar’s reinstatement note keeping $250. Exact currency/type checked in report/header.",
+              "publishedAt": "2026-11-23",
+              "url": "https://www.morningstar.com/company-reports/1511782-nvidia-ceo-saga-probably-ends-with-jensen-huangs-reinstatement-maintain-250-fair-value?listing=0P000003RE"
+            },
+            {
+              "asOf": "2026-12-10",
+              "label": "MS-SHARE | Publisher securities analysis listing XNAS/NVDA.",
+              "publishedAt": "2026-12-10",
+              "url": "https://www.morningstar.com/stocks/xnas/nvda/analysis"
+            },
+            {
+              "asOf": "2026-09-30",
+              "label": "Nebius shareholder letter. PDF pages 4–5, 9 and 16: contract economics, integration before customer deployment, $775m closed facility and 2027 financing forecast.",
+              "publishedAt": "2026-11-12",
+              "url": "https://assets.nebius.com/assets/721c566e-9ba5-4935-ad24-b1209116a4cc/Nebius-SHL-2026-Q3.pdf"
+            },
+            {
+              "asOf": "December 2026 filing",
+              "label": "SB Energy SEC S-1/A; PORTS ownership/guaranty",
+              "publishedAt": "see SEC accession 0001628280-26-075026",
+              "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm"
+            },
+            {
+              "asOf": "2026-12-09",
+              "label": "NOCP | Nasdaq Closing Price, data.nocp.nocpTable[0], 12/09/2026. Now present. No claim of the order-by-order auction tape.",
+              "publishedAt": null,
+              "url": "https://api.nasdaq.com/api/company/NVDA/historical-nocp?timeframe=d5"
+            },
+            {
+              "asOf": "2026-11-06",
+              "label": "A5X | Google Cloud post Oct 22, update Nov 6 on general availability. A5X, Vera Rubin NVL72, Virgo scale-out, GPUDirect and GKE.",
+              "publishedAt": "2026-11-06",
+              "url": "https://cloud.google.com/blog/topics/ai-infrastructure/google-cloud-infrastructure-at-nvidia-gtc-berlin-2026"
+            },
+            {
+              "asOf": null,
+              "label": "HIP | AMD HIP 7.1.1 What is HIP, HIPify manual coding and performance tuning. No exact publication day on page.",
+              "publishedAt": null,
+              "url": "https://rocm.docs.amd.com/projects/HIP/en/docs-7.1.1/what_is_hip.html"
+            },
+            {
+              "asOf": null,
+              "label": "NVLINK | NVIDIA NVLink Technology, GB200 topology and switch trays. Architecture example only, no incremental demand inferred. No dated edition on page.",
+              "publishedAt": null,
+              "url": "https://docs.nvidia.com/base-command-manager/product-manuals/nvidia-mission-control/nvlinkinfo"
+            },
+            {
+              "asOf": "2026-04-06",
+              "label": "CLAUDE | Anthropic, Google and Broadcom agreement. Current training and serving across Trainium, TPUs and GPUs separate from planned 2027 capacity.",
+              "publishedAt": "2026-04-06",
+              "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute"
+            },
+            {
+              "asOf": "2026-04-20",
+              "label": "CUSTOM | Anthropic April 20 statement, April 21 clarification about Claude Platform. Existing Trainium2 usage and up to 5 GW of new AWS capacity are separate.",
+              "publishedAt": "2026-04-20",
+              "url": "https://www.anthropic.com/news/anthropic-amazon-compute"
+            },
+            {
+              "asOf": "2026-12-10",
+              "label": "MS-CHECK | XNAS/NVDA analysis, latest visible note December 10. Dynamic page, not a dated rating feed.",
+              "publishedAt": null,
+              "url": "https://www.morningstar.com/stocks/xnas/nvda/analysis"
+            },
+            {
+              "asOf": "2026-12-10",
+              "label": "MS-NOTE | Same issuer and Dec 10 note, public text can be limited.",
+              "publishedAt": "2026-12-10",
+              "url": "https://www.morningstar.com/company-reports/1513652-nvidia-10-q-filing-overcomes-one-of-many-steps-needed-to-resolve-the-companys-turmoil?listing=0P000003RE"
+            },
+            {
+              "asOf": null,
+              "label": "MS-VALUE | Morningstar XNAS/NVDA valuation landing page. No later verifiable report or star evidence used.",
+              "publishedAt": null,
+              "url": "https://www.morningstar.com/stocks/xnas/nvda/valuation"
+            },
+            {
+              "asOf": null,
+              "label": "SEC-INDEX | Issuer recent filings, Form 10-Q accepted at 21:41:29Z and subsequent forms through this check. Filing index alone does not establish trades by issuer.",
+              "publishedAt": null,
+              "url": "https://data.sec.gov/submissions/CIK0001045810.json"
             }
           ],
-          "underwritingStatus": "active",
           "valuation": {
             "currency": "USD",
             "dcf": {
-              "modelSummary": "内部基准值 US$220.07 只比完成收盘价高约 1.2%，且基准情景约 80.5% 的经营价值来自终值，因此模型只达到筛查级。",
+              "modelSummary": "从营业利润逐项推算企业现金，FY31 后增加五年过渡，WACC 折现。扣新增净资本用途后按估值日稀释代理分摊。另用同一现金检验回购的分配结果。",
               "scenarios": [
                 {
-                  "assumptionSummary": "WACC 11.5% · 永续增长 3.0% · FY2031 FCFF margin 37%",
-                  "name": "bear",
+                  "assumptionSummary": "FY28 收入 5,000 亿美元、毛利 61%，应收 90 天，FY29 收缩并发生担保损失。",
+                  "name": "联合经营压力",
+                  "terminalGrowthPct": 2.0,
+                  "valuePerShareUsd": 44.864383430095025,
+                  "waccPct": 13.915495990067923
+                },
+                {
+                  "assumptionSummary": "FY28 收入 6,250 亿美元、毛利 68%，应收 72 天，FY31 后五年过渡。",
+                  "name": "基准",
                   "terminalGrowthPct": 3.0,
-                  "valuePerShareUsd": 120.77,
-                  "waccPct": 11.5
+                  "valuePerShareUsd": 122.34709956100914,
+                  "waccPct": 12.254778800909467
                 },
                 {
-                  "assumptionSummary": "WACC 10.5% · 永续增长 4.0% · FY2031 FCFF margin 43%",
-                  "name": "base",
-                  "terminalGrowthPct": 4.0,
-                  "valuePerShareUsd": 220.07,
-                  "waccPct": 10.5
-                },
-                {
-                  "assumptionSummary": "WACC 9.5% · 永续增长 4.5% · FY2031 FCFF margin 46%",
-                  "name": "bull",
-                  "terminalGrowthPct": 4.5,
-                  "valuePerShareUsd": 354.8,
-                  "waccPct": 9.5
+                  "assumptionSummary": "FY28 收入 7,350 亿美元、毛利 72%，应收 62 天，长期优势延续。",
+                  "name": "上行",
+                  "terminalGrowthPct": 3.5000000000000004,
+                  "valuePerShareUsd": 228.2086154682303,
+                  "waccPct": 10.873664364086348
                 }
               ],
-              "sensitivityNote": "当前未定义单一核心敏感区间；完整 WACC × 永续增长矩阵保留在估值附录。"
+              "sensitivityNote": "基准经营路径下 WACC 11.255%–13.255%、永续增长 2%–4%，每股 107.41 至 144.41 美元。直接稳定／五年／十年为 114.78／122.35／128.77 美元。"
             },
-            "externalMorningstar": {
-              "classification": "external_estimate",
-              "fairValueUsd": 310,
-              "treatment": "external_bull_leaning_view_not_averaged_with_internal_value"
-            },
-            "method": "screen_grade_fcff_proxy_scenarios_plus_reverse_expectations",
-            "priceAsOf": "20260828",
-            "priceUsd": 217.55,
-            "reverseExpectations": {
-              "impliedFy27ToFy31RevenueCagrPct": 22.89,
-              "requiredFy31RevenueAt43PctFcffMarginUsdB": 942.07
-            },
-            "valuationMaturity": "screen_grade"
+            "priceContextLabel": "2026-12-09 Nasdaq 常规收盘，12 月 11 日复取 NOCP。12 月 9 日 10-Q 在收盘后获接收。",
+            "priceUsd": 132.82
           },
-          "valuationMaturity": "screen_grade",
-          "valuationState": "fair",
-          "valuationStateLabelZh": "接近内部筛查级基准值，尚无新增资金安全边际"
+          "valuationMaturity": "conditional"
         },
         "reviewDueAt": null,
         "reviewDueReason": null,
         "reviewStatus": "current",
         "reviewTriggerType": null,
-        "sourceLabel": "NVDA FY2027 Q2 财报后完整研究",
-        "sourceVersion": "nvda-post-earnings-v2.4-20260901",
+        "sourceLabel": "Independent reviewed frozen equity research",
+        "sourceVersion": "v4.0",
         "status": "active",
-        "summary": "长期论点仍是 NVIDIA 以全栈计算、网络与软件生态承担 AI 基础设施卫星角色，但推理侧定制芯片替代和生态融资使质量置信度低于增长置信度。最新财报的 96.221B 美元收入、89.023B 数据中心收入与 108B 美元 Q3 指引强化经营兑现；与此同时，60 天 DSO、63.059B 美元应收、偏弱现金转换及投资、采购承诺和担保提高需求质量风险。217.55 美元完成收盘价接近内部 screen-grade 基准值约 220 美元；市场已计入很高的长期收入与 FCFF，Morningstar 310 美元属于对后期 FCFF、更低 WACC 和回购更乐观且估值桥未完全复现的 external_estimate。组合层面，15 股约占 NAV 3.16%，继续适合作为受控卫星仓位；existing position 维持持有，new money 暂不新增，20 股上限继续有效。行动为持有并监控现金转换、DSO、担保损失、毛利率与 custom-silicon 替代；当前执行报价、订单、现金与完整 WACC 仍缺失，任何复核区间都不是自动买点或交易授权。",
-        "updatedAt": "2026-09-01T13:17:31.656850Z",
-        "version": 4
+        "summary": "NVIDIA 将 GPU、CUDA 软件、网络和整机配套交付，客户迁移要重做优化和验证。管理层称 Rubin 量产出货首季收入接近 200 亿美元，Google Cloud 已提供服务。客户也在使用自研芯片，应收天数从 60 升至 64 天。FY2031 后让优势逐步衰减五年，基准价值每股 122.35 美元，低于 12 月 9 日常规收盘 132.82 美元。即使 FY2028 增长约 75%，后续能保住的规模、毛利与客户实付仍决定价值。用完回购授权可能挤压经营现金。研究和估值均有条件。一般长期持有人若仍认可平台、能承担融资与内控风险，可继续持有。等额新增资金宜观察。若续购不再依赖垫资、客户按期结清且整改有效，上修理由增强。若反复展期、担保赔付或重大更正，须重审持有。",
+        "updatedAt": "2026-12-12T02:21:31.916244Z",
+        "version": 5
       },
       {
         "asOfDate": "20260831",
@@ -384,10 +541,10 @@
           },
           "valuationMaturity": "screen_grade"
         },
-        "reviewDueAt": null,
-        "reviewDueReason": null,
-        "reviewStatus": "current",
-        "reviewTriggerType": null,
+        "reviewDueAt": "2026-11-29T00:00:00Z",
+        "reviewDueReason": "自研究基准日起已满 90 天，需进行例行复核",
+        "reviewStatus": "review_due",
+        "reviewTriggerType": "time_backstop_90d",
         "sourceLabel": "NVDA 估值口径与模型附录",
         "sourceVersion": "nvda-valuation-appendix-v1.0-20260831",
         "status": "active",
@@ -502,10 +659,10 @@
           },
           "valuationMaturity": "screen_grade"
         },
-        "reviewDueAt": null,
-        "reviewDueReason": null,
-        "reviewStatus": "current",
-        "reviewTriggerType": null,
+        "reviewDueAt": "2026-11-29T00:00:00Z",
+        "reviewDueReason": "自研究基准日起已满 90 天，需进行例行复核",
+        "reviewStatus": "review_due",
+        "reviewTriggerType": "time_backstop_90d",
         "sourceLabel": "NVDA 估值口径与模型附录",
         "sourceVersion": "nvda-valuation-appendix-v1.0-20260831",
         "status": "active",
@@ -515,6 +672,34 @@
       }
     ],
     "researchHistory": [
+      {
+        "asOfDate": "20260831",
+        "assessmentType": "equity_research",
+        "completedAt": "UTC 2026-09-01 12:51",
+        "frameworkVersion": "IBKR-Public-Equity-Research-Workflow-4.0+research-collaboration-v5",
+        "historyEntryKind": "research_version",
+        "result": {
+          "cashDecision": "watchlist",
+          "decisionHinge": "经营论点继续成立，但新增资金需要更好的估值安全边际，并需由现金转换、应收质量和生态融资风险证明需求质量；低于 20 股上限本身不是增持理由。",
+          "existingPositionAction": "hold",
+          "newMoneyDecision": "no_add_now",
+          "sourceRegister": [],
+          "valuation": {
+            "dcf": {}
+          },
+          "valuationState": "fair",
+          "valuationStateLabelZh": "接近内部筛查级基准值，尚无新增资金安全边际"
+        },
+        "sourceLabel": "NVDA FY2027 Q2 财报后完整研究",
+        "sourceVersion": "nvda-post-earnings-v2.4-20260901",
+        "status": "superseded",
+        "summary": "长期论点仍是 NVIDIA 以全栈计算、网络与软件生态承担 AI 基础设施卫星角色，但推理侧定制芯片替代和生态融资使质量置信度低于增长置信度。最新财报的 96.221B 美元收入、89.023B 数据中心收入与 108B 美元 Q3 指引强化经营兑现；与此同时，60 天 DSO、63.059B 美元应收、偏弱现金转换及投资、采购承诺和担保提高需求质量风险。217.55 美元完成收盘价接近内部 screen-grade 基准值约 220 美元；市场已计入很高的长期收入与 FCFF，Morningstar 310 美元属于对后期 FCFF、更低 WACC 和回购更乐观且估值桥未完全复现的 external_estimate。组合层面，15 股约占 NAV 3.16%，继续适合作为受控卫星仓位；existing position 维持持有，new money 暂不新增，20 股上限继续有效。行动为持有并监控现金转换、DSO、担保损失、毛利率与 custom-silicon 替代；当前执行报价、订单、现金与完整 WACC 仍缺失，任何复核区间都不是自动买点或交易授权。",
+        "supersededAt": "2026-12-12T02:21:31.916244Z",
+        "supersededByVersion": 5,
+        "supersededReason": "Authorized frozen research replacement",
+        "updatedAt": "2026-12-12T02:21:31.916244Z",
+        "version": 4
+      },
       {
         "asOfDate": "20260831",
         "assessmentType": "equity_research",
@@ -580,7 +765,7 @@
       }
     }
   },
-  "generatedAt": "2026-11-20T01:42:02.645351Z",
+  "generatedAt": "2026-12-12T17:53:31.940235Z",
   "packageType": "research",
   "schemaVersion": 1,
   "symbol": "NVDA"

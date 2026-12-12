@@ -636,7 +636,7 @@
       .research-subhead { flex-wrap: wrap; align-items: flex-start; gap-block: 10px; }
       .research-subhead-meta { width: 100%; max-width: none; }
       .morningstar-overview { grid-template-columns: 1fr; }
-      .morningstar-metrics { grid-template-columns: 1fr; }
+      .morningstar-metrics, .morningstar-metrics.appendix-metrics { grid-template-columns: minmax(0, 1fr); }
       .bond-cashflow-metrics { grid-template-columns: repeat(2, minmax(0,1fr)); }
       .bond-cashflow-metric:nth-child(3) { border-left: 0; border-top: 1px solid rgba(22,59,89,.11); }
       .bond-cashflow-metric:nth-child(4) { border-top: 1px solid rgba(22,59,89,.11); }
@@ -1085,7 +1085,7 @@
       <div class="footer-meta-item"><span class="footer-meta-label" id="footerAccountLabel">账户事实</span><span class="footer-meta-value" id="footerAccountMethod">最近获审核完成收盘持仓<br>生命周期资料</span></div>
         <div class="footer-meta-item"><span class="footer-meta-label" id="footerMarketLabel">市场历史</span><span class="footer-meta-value" id="footerMarketMethod">IBKR 日线<br>申报日起生效的基本面事实<br>两者分别保留日期</span></div>
         <div class="footer-meta-item"><span class="footer-meta-label" id="footerResearchLabel">研究资料</span><span class="footer-meta-value" id="footerResearchMethod">外部研报<br>项目独立分析<br>分栏、分版本、分日期</span></div>
-        <!-- PRODUCT:FOOTER:START --><div class="footer-meta-item"><span class="footer-meta-label">产品版本与更新</span><span class="footer-meta-value">Dashboard v10.2.0</span><time class="footer-meta-value" datetime="2026-12-09T06:59:43Z">2026-12-09 06:59 UTC</time></div><!-- PRODUCT:FOOTER:END -->
+        <!-- PRODUCT:FOOTER:START --><div class="footer-meta-item"><span class="footer-meta-label">产品版本与更新</span><span class="footer-meta-value">Dashboard v10.7.1</span><time class="footer-meta-value" datetime="2026-12-12T07:15:55Z">2026-12-12 07:15 UTC</time></div><!-- PRODUCT:FOOTER:END -->
       </div>
       <p class="footer-disclaimer" id="footerDisclaimer">不同资料域不共用一个虚假的更新时间；缺失字段不会估填。公开家庭版不会发送交易指令，不构成交易建议。</p>
     </footer>
@@ -3432,7 +3432,7 @@
           ? number(bond.completedCloseValuePer100, 3)
           : closePrice != null
           ? money(closePrice, holding.currency, 2)
-          : (latest ? money(latest.close, instrument.currency, 2) : "—");
+          : (!holding && latest ? money(latest.close, instrument.currency, 2) : "—");
         el("latestCloseNote").textContent = isBond
           ? utcDateOnly(bond.valuationDate) + (isBill ? " · 完成收盘净价" : " · 由净清算值与面值换算")
           : holding
@@ -3465,7 +3465,7 @@
           el("currentCostNote").textContent = "含手续费 " + money(bond.feeTotal, instrument.currency, 2) + (isBill ? " · 国库券无应计票息" : " · 不含购买应计利息");
           el("unrealizedPnl").textContent = holding ? signedMoney(holding.unrealizedPnl, holding.currency) : "—";
           setClassBySign(el("unrealizedPnl"), holding && holding.unrealizedPnl);
-          var bondUnrealizedRatio = finite(bond.currentCost) > 0 && holding
+          var bondUnrealizedRatio = finite(bond.currentCost) > 0 && holding && finite(holding.unrealizedPnl) != null
             ? finite(holding.unrealizedPnl) / finite(bond.currentCost)
             : null;
           el("unrealizedPnlPct").textContent = bondUnrealizedRatio == null ? "—" : signedPercentRatio(bondUnrealizedRatio, 2);
@@ -3499,7 +3499,9 @@
         setClassBySign(el("unrealizedPnlPct"), unrealizedPnlRatio);
         el("unrealizedPnlNote").textContent = holding ? "市值减成本" : "当前未持有";
         el("holdingQuantity").textContent = holding ? number(holding.quantity, Math.abs(holding.quantity % 1) > 0 ? 4 : 0) : "0";
-        el("holdingQuantityNote").textContent = holding ? "截至 " + compactToIso(holding.valuationDate) : "当前未持有";
+        el("holdingQuantityNote").textContent = holding
+          ? (holdingQuantity == null ? "数量未提供 · " : "截至 ") + compactToIso(holding.valuationDate)
+          : "当前未持有";
       }
       function renderFundamentals() {
         var facts = state.detail.fundamentals || {}, metrics = facts.metrics || {}, dates = facts.metricDates || {};
@@ -5053,6 +5055,12 @@
           card.append(title, renderList(presentation.sections[key])); sectionGrid.appendChild(card);
         });
         details.appendChild(sectionGrid);
+        if (reading?.dateLegend) {
+          var dates = document.createElement("p"); dates.className = "section-note";
+          dates.dataset.morningstarDateLegend = "true";
+          dates.textContent = reading.dateLegend;
+          details.appendChild(dates);
+        }
         if (presentation.dateContext) {
           var dateContext = document.createElement("p"); dateContext.className = "section-note";
           dateContext.textContent = presentation.dateContext; details.appendChild(dateContext);
@@ -5168,6 +5176,55 @@
         });
         body.appendChild(monitoring);
       }
+      function localEquityReading(assessment) {
+        return !staticConfig() && assessment?.assessmentType === "equity_research"
+          ? assessment.localPresentation?.equityReading : null;
+      }
+
+      function renderEquityResearchReport(body, report) {
+        var details = document.createElement("details");
+        details.className = "research-details research-excerpt";
+        details.dataset.equityReport = "true";
+        var summary = document.createElement("summary");
+        summary.textContent = "查看冻结原报告与模型表";
+        details.appendChild(summary);
+        var article = document.createElement("article");
+        article.className = "research-report";
+        var rendering = { tableNumber: 0, tableIdPrefix: "equity-report-table-" };
+        function resolveReferences(text) {
+          return text.replace(/\[([^\]]+)\]\[([^\]]+)\]/g, function(original, label, alias) {
+            return Object.hasOwn(report.links, alias) ? "[" + label + "](" + report.links[alias] + ")" : original;
+          });
+        }
+        var tables = new Map(report.tables.map(function(table) { return [table.id, table]; }));
+        report.blocks.forEach(function(block) {
+          if (block.text != null) {
+            renderResearchExcerpt(article, resolveReferences(block.text), rendering);
+            return;
+          }
+          var table = tables.get(block.table);
+          var numbers = table.header.map(function(_, column) {
+            return table.rows.every(function(row) { return /^[\d, .%+−\-／—]+$/.test(row[column]); });
+          });
+          var figure = renderResearchTable(article, [table.header].concat(table.rows), numbers, rendering, table.title,
+            function(cell, value) { appendResearchInline(cell, resolveReferences(value)); });
+          figure.dataset.equityTable = table.id;
+          var units = document.createElement("p");
+          units.className = "research-report-table-note";
+          units.dataset.tableUnits = "true";
+          units.textContent = table.header.map(function(name, index) {
+            return name + "（" + table.columnUnits[index] + "）";
+          }).join("、");
+          var condition = document.createElement("p");
+          condition.className = "research-report-table-note";
+          condition.dataset.tableCondition = "true";
+          condition.textContent = table.caption;
+          figure.append(units, condition);
+        });
+        details.appendChild(article);
+        body.appendChild(details);
+      }
+
       function renderResearch() {
         renderResearchBody();
         applyResearchReadability(el("researchBody"));
@@ -5252,6 +5309,10 @@
           var displayWarning = document.createElement("p"); displayWarning.className = "section-note";
           displayWarning.textContent = error.message; body.appendChild(displayWarning); return;
         }
+        var equityReading = localEquityReading(assessment);
+        if (equityReading && reviewedDisplay) reviewedDisplay = Object.assign({}, reviewedDisplay, {
+          overview: equityReading.overview, layers: equityReading.layers,
+        });
         var summaryText = reviewedDisplay ? reviewedDisplay.overview : assessment.summary;
         var summary = document.createElement(researchTextHasMarkup(summaryText) ? "div" : "p");
         summary.className = "research-summary";
@@ -5338,6 +5399,15 @@
             modelRow.append(modelLabel, modelSummary); valuationContext.appendChild(modelRow);
           }
           body.appendChild(valuationContext);
+          if (equityReading) {
+            var comparisonNote = document.createElement("p");
+            comparisonNote.className = "section-note";
+            comparisonNote.dataset.valuationComparisonBasis = "true";
+            comparisonNote.textContent = equityReading.scenarioNote + (completedClosePrice > 0 && completedCloseAsOf
+              ? " 三张估值卡的价差另与 " + compactToIso(completedCloseAsOf) + " 完成收盘 "
+                + money(completedClosePrice, valuation.currency || "USD", 2) + " 比较。" : "");
+            body.appendChild(comparisonNote);
+          }
         }
         renderResearchMonitoring(body, result.monitoring);
         if (reviewedDisplay) renderResearchDetailedExcerpts(body, assessment, result, function (key, section, report) {
@@ -5361,6 +5431,7 @@
         if (appendResearchSourceMetadata(details, assessment) || (result.missingEvidence || []).length || sources.children.length) {
           details.appendChild(sources); body.appendChild(details);
         }
+        if (equityReading) renderEquityResearchReport(body, equityReading.report);
         renderValuationAppendix(body);
         renderResearchHistory(body, assessment);
       }
@@ -5442,11 +5513,21 @@
         var details = document.createElement("details");
         details.className = "research-details valuation-appendix";
         var heading = document.createElement("summary");
-        heading.textContent = "估值方法与敏感性";
+        var historic = localEquityReading(primaryResearchAssessment())?.historicalAppendix;
+        if (historic && historic.sourceHash !== appendix.sourceHash) historic = null;
+        heading.textContent = historic?.title || "估值方法与敏感性";
         details.appendChild(heading);
         var appendixMeta = document.createElement("p"); appendixMeta.className = "section-note";
-        appendixMeta.textContent = "独立估值附录 · " + researchVersionLabel(appendix);
+        appendixMeta.textContent = historic
+          ? "估值基准 " + compactToIso(historic.asOfDate) + " · 记录 " + utcDateTime(historic.recordedAt)
+          : "独立估值附录 · " + researchVersionLabel(appendix);
         details.appendChild(appendixMeta);
+        if (historic) {
+          var datedNote = document.createElement("p"); datedNote.className = "section-note";
+          datedNote.dataset.historicAppendixNote = "true";
+          datedNote.textContent = historic.text;
+          details.appendChild(datedNote);
+        }
         var badges = document.createElement("div"); badges.className = "badge-row appendix-badges";
         [
           [valuationMaturityLabel(result.valuationMaturity), "warn"],
