@@ -1,48 +1,36 @@
 {
-  "generatedAt": "2026-12-12T17:53:31.940235Z",
+  "generatedAt": "2026-12-14T02:05:40.188122Z",
   "instruments": {
     "BAC": {
       "accountPerformance": {
-        "aggregateReturn": 2.028168,
-        "annualizedReturnMethodology": "生命周期交易成本与官方持仓成本基础无法核对；存在未纳入的非现金取得、转入或其他成本事件。非现金取得不得按零成本伪造负现金流，因此不显示误导性的 XIRR；未实现盈亏率仍按官方 Lot 成本基础单独计算。",
-        "annualizedTotalReturn": null,
-        "cashFlowQuality": "incomplete",
+        "aggregateReturn": null,
+        "annualizedReturnMethodology": "已平仓交易按实际交易和税后股息现金流计算年化 XIRR。",
+        "annualizedTotalReturn": 0.011831640632928887,
+        "cashFlowQuality": "complete",
         "closedPositionTotal": 0.946485,
-        "comprehensiveCost": 50.5685916,
-        "costBasisResidual": 1012.31831675,
-        "costBasisXirr": 0.014018848423021611,
-        "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
-        "costBasisXirrQuality": "complete",
-        "currency": "USD",
-        "currentCost": 1012.318317,
+        "comprehensiveCost": null,
+        "costBasisResidual": null,
+        "costBasisXirr": null,
+        "costBasisXirrMethodology": "尚未取得完成收盘的官方 Lot 取得日期与成本基础；不计算成本基础 XIRR。",
+        "costBasisXirrQuality": "not_collected",
+        "currency": null,
+        "currentCost": 0.0,
         "dividendTotal": 0.0,
-        "excludedNoPositionDays": 0,
+        "excludedNoPositionDays": 29,
         "feeTotal": -0.693515484,
-        "holdingCalendarDays": 28,
+        "holdingCalendarDays": 58,
         "holdingClockQuality": "incomplete",
-        "holdingPeriodDays": 28,
-        "holdingPeriodEndDate": "20261111",
+        "holdingPeriodDays": 29,
+        "holdingPeriodEndDate": "20261211",
         "holdingPeriodStartDate": "20261014",
-        "methodology": "生命周期交易成本与官方持仓成本基础无法核对；存在未纳入的非现金取得、转入或其他成本事件。非现金取得不得按零成本伪造负现金流，因此不显示误导性的 XIRR；未实现盈亏率仍按官方 Lot 成本基础单独计算。第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
+        "methodology": "已平仓交易按实际交易和税后股息现金流计算年化 XIRR。第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
         "realizedPnl": 0.946485,
         "realizedPnlYtd": 0.946485,
         "totalReturn": null,
         "totalReturnMethodology": "第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
-        "valuationDate": "20261111"
+        "valuationDate": "20261211"
       },
-      "currentHolding": {
-        "closePrice": 50.67,
-        "currency": "USD",
-        "dailyPnl": -0.2,
-        "dailyPnlPct": -0.019731649565901677,
-        "marketValue": 1013.4,
-        "portfolioWeightPct": 0.8013984109730852,
-        "quantity": 20.0,
-        "sourceAt": "2026-11-12T07:15:43.616781Z",
-        "status": "official",
-        "unrealizedPnl": 1.081683,
-        "valuationDate": "20261111"
-      },
+      "currentHolding": null,
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261112",
@@ -50,16 +38,12 @@
           "statementCoverageStart": "20241112",
           "statementThrough": "20261211"
         },
-        "portfolioClose": {
-          "sourceAt": "2026-11-12T07:15:43.616781Z",
-          "status": "official",
-          "valuationDate": "20261111"
-        },
+        "portfolioClose": null,
         "positionLots": {
-          "asOf": "20261111",
-          "sourceAt": "2026-11-12T07:15:43.616781Z",
-          "sourceMode": "official_activity_flex_lot",
-          "status": "complete"
+          "asOf": null,
+          "sourceAt": null,
+          "sourceMode": "official_not_applicable",
+          "status": "not_applicable"
         }
       },
       "dataQuality": {
@@ -70,11 +54,11 @@
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261111",
-            "count": 1,
-            "coverageStatus": "complete",
+            "asOf": null,
+            "count": 0,
+            "coverageStatus": "not_applicable",
             "message": null,
-            "sourceMode": "official_activity_flex_lot",
+            "sourceMode": "official_not_applicable",
             "status": "pass"
           }
         }
@@ -180,33 +164,20 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261111",
-        "items": [
-          {
-            "acquisitionDate": "20261014",
-            "averagePrice": 50.61591585,
-            "costBasisMoney": 1012.318317,
-            "currency": "USD",
-            "marketPrice": 50.67,
-            "marketValue": 1013.4,
-            "pnlCurrency": "USD",
-            "quantity": 20.0,
-            "totalPnl": 1.081683,
-            "totalPnlPct": 0.0010685206242297006
-          }
-        ],
-        "sourceAt": "2026-11-12T07:15:43.616781Z",
-        "sourceMode": "official_activity_flex_lot",
-        "status": "complete",
+        "asOf": null,
+        "items": [],
+        "sourceAt": null,
+        "sourceMode": "official_not_applicable",
+        "status": "not_applicable",
         "summary": {
-          "costBasis": 1012.318317,
-          "quantity": 20.0,
-          "totalPnl": 1.081683,
-          "totalPnlPct": 0.0010685206242297006
+          "costBasis": 0,
+          "quantity": 0.0,
+          "totalPnl": 0,
+          "totalPnlPct": null
         }
       },
       "summary": {
-        "isCurrentlyHeld": true,
+        "isCurrentlyHeld": false,
         "lifecycle": {
           "displayEventCount": 2,
           "earliestTradeDate": "20261014",
@@ -216,14 +187,14 @@
           "truncated": false
         },
         "positionLots": {
-          "count": 1,
-          "sourceMode": "official_activity_flex_lot",
-          "status": "complete",
+          "count": 0,
+          "sourceMode": "official_not_applicable",
+          "status": "not_applicable",
           "totals": {
-            "costBasis": 1012.318317,
-            "quantity": 20.0,
-            "totalPnl": 1.081683,
-            "totalPnlPct": 0.0010685206242297006
+            "costBasis": 0,
+            "quantity": 0.0,
+            "totalPnl": 0,
+            "totalPnlPct": null
           }
         }
       }
@@ -3618,10 +3589,10 @@
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
-          "costBasis": 37418.95435,
+          "costBasis": 37418.95434999999,
           "quantity": 320.0,
-          "totalPnl": 795.44565,
-          "totalPnlPct": 0.02125782678371396
+          "totalPnl": 795.4456500000001,
+          "totalPnlPct": 0.021257826783713966
         }
       },
       "summary": {
@@ -3639,10 +3610,10 @@
           "sourceMode": "official_activity_flex_lot",
           "status": "complete",
           "totals": {
-            "costBasis": 37418.95435,
+            "costBasis": 37418.95434999999,
             "quantity": 320.0,
-            "totalPnl": 795.44565,
-            "totalPnlPct": 0.02125782678371396
+            "totalPnl": 795.4456500000001,
+            "totalPnlPct": 0.021257826783713966
           }
         }
       }
@@ -5061,46 +5032,34 @@
     },
     "EWL": {
       "accountPerformance": {
-        "aggregateReturn": 205.07942200000002,
-        "annualizedReturnMethodology": "生命周期交易成本与官方持仓成本基础无法核对；存在未纳入的非现金取得、转入或其他成本事件。非现金取得不得按零成本伪造负现金流，因此不显示误导性的 XIRR；未实现盈亏率仍按官方 Lot 成本基础单独计算。",
-        "annualizedTotalReturn": null,
-        "cashFlowQuality": "incomplete",
+        "aggregateReturn": null,
+        "annualizedReturnMethodology": "已平仓交易按实际交易和税后股息现金流计算年化 XIRR。",
+        "annualizedTotalReturn": 0.18743071701365888,
+        "cashFlowQuality": "complete",
         "closedPositionTotal": 96.651899,
-        "comprehensiveCost": 44.392057799999996,
-        "costBasisResidual": 550.38247675,
-        "costBasisXirr": 0.17300992495695855,
-        "costBasisXirrMethodology": "按当前仍开放的官方 Lot 取得日与成本基础作为负现金流、期末完成收盘市值作为正现金流计算年化 XIRR；不含已平仓收益与现金股息，因此不是生命周期总回报，也不是 PortfolioAnalyst MWR。",
-        "costBasisXirrQuality": "complete",
-        "currency": "USD",
-        "currentCost": 550.382477,
+        "comprehensiveCost": null,
+        "costBasisResidual": null,
+        "costBasisXirr": null,
+        "costBasisXirrMethodology": "尚未取得完成收盘的官方 Lot 取得日期与成本基础；不计算成本基础 XIRR。",
+        "costBasisXirrQuality": "not_collected",
+        "currency": null,
+        "currentCost": 0.0,
         "dividendTotal": 9.81,
-        "excludedNoPositionDays": 0,
+        "excludedNoPositionDays": 28,
         "feeTotal": -0.74810094,
-        "holdingCalendarDays": 377,
+        "holdingCalendarDays": 406,
         "holdingClockQuality": "incomplete",
-        "holdingPeriodDays": 377,
-        "holdingPeriodEndDate": "20261112",
+        "holdingPeriodDays": 378,
+        "holdingPeriodEndDate": "20261211",
         "holdingPeriodStartDate": "20251031",
-        "methodology": "生命周期交易成本与官方持仓成本基础无法核对；存在未纳入的非现金取得、转入或其他成本事件。非现金取得不得按零成本伪造负现金流，因此不显示误导性的 XIRR；未实现盈亏率仍按官方 Lot 成本基础单独计算。第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
+        "methodology": "已平仓交易按实际交易和税后股息现金流计算年化 XIRR。第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
         "realizedPnl": 96.651899,
         "realizedPnlYtd": 96.651899,
         "totalReturn": null,
         "totalReturnMethodology": "第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
-        "valuationDate": "20261112"
+        "valuationDate": "20261211"
       },
-      "currentHolding": {
-        "closePrice": 64.9,
-        "currency": "USD",
-        "dailyPnl": 0.1,
-        "dailyPnlPct": 0.01541069502235537,
-        "marketValue": 649.0,
-        "portfolioWeightPct": 0.5160750667590563,
-        "quantity": 10.0,
-        "sourceAt": "2026-11-13T06:50:30.415513Z",
-        "status": "official",
-        "unrealizedPnl": 98.617523,
-        "valuationDate": "20261112"
-      },
+      "currentHolding": null,
       "dataAsOf": {
         "lifecycle": {
           "latestEventDate": "20261113",
@@ -5108,16 +5067,12 @@
           "statementCoverageStart": "20241112",
           "statementThrough": "20261211"
         },
-        "portfolioClose": {
-          "sourceAt": "2026-11-13T06:50:30.415513Z",
-          "status": "official",
-          "valuationDate": "20261112"
-        },
+        "portfolioClose": null,
         "positionLots": {
-          "asOf": "20261112",
-          "sourceAt": "2026-11-13T06:50:30.415513Z",
-          "sourceMode": "official_activity_flex_lot",
-          "status": "complete"
+          "asOf": null,
+          "sourceAt": null,
+          "sourceMode": "official_not_applicable",
+          "status": "not_applicable"
         }
       },
       "dataQuality": {
@@ -5128,11 +5083,11 @@
             "status": "pass"
           },
           "positionLots": {
-            "asOf": "20261112",
-            "count": 1,
-            "coverageStatus": "complete",
+            "asOf": null,
+            "count": 0,
+            "coverageStatus": "not_applicable",
             "message": null,
-            "sourceMode": "official_activity_flex_lot",
+            "sourceMode": "official_not_applicable",
             "status": "pass"
           }
         }
@@ -5471,33 +5426,20 @@
         }
       ],
       "positionLots": {
-        "asOf": "20261112",
-        "items": [
-          {
-            "acquisitionDate": "20251031",
-            "averagePrice": 55.0382477,
-            "costBasisMoney": 550.382477,
-            "currency": "USD",
-            "marketPrice": 64.9,
-            "marketValue": 649.0,
-            "pnlCurrency": "USD",
-            "quantity": 10.0,
-            "totalPnl": 98.617523,
-            "totalPnlPct": 0.1791799832319153
-          }
-        ],
-        "sourceAt": "2026-11-13T06:50:30.415513Z",
-        "sourceMode": "official_activity_flex_lot",
-        "status": "complete",
+        "asOf": null,
+        "items": [],
+        "sourceAt": null,
+        "sourceMode": "official_not_applicable",
+        "status": "not_applicable",
         "summary": {
-          "costBasis": 550.382477,
-          "quantity": 10.0,
-          "totalPnl": 98.617523,
-          "totalPnlPct": 0.1791799832319153
+          "costBasis": 0,
+          "quantity": 0.0,
+          "totalPnl": 0,
+          "totalPnlPct": null
         }
       },
       "summary": {
-        "isCurrentlyHeld": true,
+        "isCurrentlyHeld": false,
         "lifecycle": {
           "displayEventCount": 5,
           "earliestTradeDate": "20251031",
@@ -5507,14 +5449,14 @@
           "truncated": false
         },
         "positionLots": {
-          "count": 1,
-          "sourceMode": "official_activity_flex_lot",
-          "status": "complete",
+          "count": 0,
+          "sourceMode": "official_not_applicable",
+          "status": "not_applicable",
           "totals": {
-            "costBasis": 550.382477,
-            "quantity": 10.0,
-            "totalPnl": 98.617523,
-            "totalPnlPct": 0.1791799832319153
+            "costBasis": 0,
+            "quantity": 0.0,
+            "totalPnl": 0,
+            "totalPnlPct": null
           }
         }
       }
@@ -12361,8 +12303,8 @@
         "summary": {
           "costBasis": 1535.812318,
           "quantity": 20.0,
-          "totalPnl": 6.587682,
-          "totalPnlPct": 0.0042893795829029155
+          "totalPnl": 6.587681999999996,
+          "totalPnlPct": 0.004289379582902913
         }
       },
       "summary": {
@@ -12382,8 +12324,8 @@
           "totals": {
             "costBasis": 1535.812318,
             "quantity": 20.0,
-            "totalPnl": 6.587682,
-            "totalPnlPct": 0.0042893795829029155
+            "totalPnl": 6.587681999999996,
+            "totalPnlPct": 0.004289379582902913
           }
         }
       }
@@ -27384,10 +27326,10 @@
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
-          "costBasis": 5865.949153,
+          "costBasis": 5865.9491530000005,
           "quantity": 20.0,
           "totalPnl": -190.349153,
-          "totalPnlPct": -0.032449847081038964
+          "totalPnlPct": -0.03244984708103896
         }
       },
       "summary": {
@@ -27405,10 +27347,10 @@
           "sourceMode": "official_activity_flex_lot",
           "status": "complete",
           "totals": {
-            "costBasis": 5865.949153,
+            "costBasis": 5865.9491530000005,
             "quantity": 20.0,
             "totalPnl": -190.349153,
-            "totalPnlPct": -0.032449847081038964
+            "totalPnlPct": -0.03244984708103896
           }
         }
       }
@@ -30127,10 +30069,10 @@
         "sourceMode": "official_activity_flex_lot",
         "status": "complete",
         "summary": {
-          "costBasis": 11693.364103,
+          "costBasis": 11693.364102999998,
           "quantity": 30.0,
           "totalPnl": 1503.935897,
-          "totalPnlPct": 0.12861447601842455
+          "totalPnlPct": 0.12861447601842457
         }
       },
       "summary": {
@@ -30148,10 +30090,10 @@
           "sourceMode": "official_activity_flex_lot",
           "status": "complete",
           "totals": {
-            "costBasis": 11693.364103,
+            "costBasis": 11693.364102999998,
             "quantity": 30.0,
             "totalPnl": 1503.935897,
-            "totalPnlPct": 0.12861447601842455
+            "totalPnlPct": 0.12861447601842457
           }
         }
       }
@@ -52361,8 +52303,8 @@
         "summary": {
           "costBasis": 5466.926964,
           "quantity": 8.2975,
-          "totalPnl": -86.576963,
-          "totalPnlPct": -0.01583649526875223
+          "totalPnl": -86.57696300000003,
+          "totalPnlPct": -0.015836495268752238
         }
       },
       "summary": {
@@ -52382,8 +52324,8 @@
           "totals": {
             "costBasis": 5466.926964,
             "quantity": 8.2975,
-            "totalPnl": -86.576963,
-            "totalPnlPct": -0.01583649526875223
+            "totalPnl": -86.57696300000003,
+            "totalPnlPct": -0.015836495268752238
           }
         }
       }
@@ -52391,9 +52333,9 @@
     "XLF": {
       "accountPerformance": {
         "aggregateReturn": null,
-        "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
+        "annualizedReturnMethodology": "现金流、期末持仓或成本依据不完整，年化收益不可用。",
         "annualizedTotalReturn": null,
-        "cashFlowQuality": "complete",
+        "cashFlowQuality": "incomplete",
         "closedPositionTotal": 0.0,
         "comprehensiveCost": null,
         "costBasisResidual": null,
@@ -52401,21 +52343,21 @@
         "costBasisXirrMethodology": "尚未取得完成收盘的官方 Lot 取得日期与成本基础；不计算成本基础 XIRR。",
         "costBasisXirrQuality": "not_collected",
         "currency": null,
-        "currentCost": 0.0,
+        "currentCost": null,
         "dividendTotal": 0.0,
         "excludedNoPositionDays": null,
         "feeTotal": 0.0,
         "holdingCalendarDays": null,
         "holdingClockQuality": "incomplete",
         "holdingPeriodDays": null,
-        "holdingPeriodEndDate": null,
+        "holdingPeriodEndDate": "20261211",
         "holdingPeriodStartDate": null,
-        "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
+        "methodology": "现金流、期末持仓或成本依据不完整，年化收益不可用。缺少核算依据，总回报率不可用。",
         "realizedPnl": 0.0,
         "realizedPnlYtd": 0.0,
         "totalReturn": null,
-        "totalReturnMethodology": "第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
-        "valuationDate": null
+        "totalReturnMethodology": "缺少核算依据，总回报率不可用。",
+        "valuationDate": "20261211"
       },
       "currentHolding": null,
       "dataAsOf": {
@@ -52456,11 +52398,11 @@
         "asOf": null,
         "items": [],
         "sourceAt": null,
-        "sourceMode": "official_activity_flex_summary",
+        "sourceMode": "official_not_applicable",
         "status": "not_applicable",
         "summary": {
           "costBasis": 0,
-          "quantity": 0,
+          "quantity": 0.0,
           "totalPnl": 0,
           "totalPnlPct": null
         }
@@ -52477,11 +52419,11 @@
         },
         "positionLots": {
           "count": 0,
-          "sourceMode": "official_activity_flex_summary",
+          "sourceMode": "official_not_applicable",
           "status": "not_applicable",
           "totals": {
             "costBasis": 0,
-            "quantity": 0,
+            "quantity": 0.0,
             "totalPnl": 0,
             "totalPnlPct": null
           }
@@ -52491,9 +52433,9 @@
     "XLV": {
       "accountPerformance": {
         "aggregateReturn": null,
-        "annualizedReturnMethodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。",
+        "annualizedReturnMethodology": "现金流、期末持仓或成本依据不完整，年化收益不可用。",
         "annualizedTotalReturn": null,
-        "cashFlowQuality": "complete",
+        "cashFlowQuality": "incomplete",
         "closedPositionTotal": 0.0,
         "comprehensiveCost": null,
         "costBasisResidual": null,
@@ -52501,21 +52443,21 @@
         "costBasisXirrMethodology": "尚未取得完成收盘的官方 Lot 取得日期与成本基础；不计算成本基础 XIRR。",
         "costBasisXirrQuality": "not_collected",
         "currency": null,
-        "currentCost": 0.0,
+        "currentCost": null,
         "dividendTotal": 0.0,
         "excludedNoPositionDays": null,
         "feeTotal": 0.0,
         "holdingCalendarDays": null,
         "holdingClockQuality": "incomplete",
         "holdingPeriodDays": null,
-        "holdingPeriodEndDate": null,
+        "holdingPeriodEndDate": "20261211",
         "holdingPeriodStartDate": null,
-        "methodology": "逐笔净现金流、税后股息与期末完成收盘市值计算资金加权年化 XIRR。第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
+        "methodology": "现金流、期末持仓或成本依据不完整，年化收益不可用。缺少核算依据，总回报率不可用。",
         "realizedPnl": 0.0,
         "realizedPnlYtd": 0.0,
         "totalReturn": null,
-        "totalReturnMethodology": "第一次建仓以来的交易数量、现金流、持仓时钟或期末数量无法完整勾稽，因此不显示排除空仓日的非年化总回报率。",
-        "valuationDate": null
+        "totalReturnMethodology": "缺少核算依据，总回报率不可用。",
+        "valuationDate": "20261211"
       },
       "currentHolding": null,
       "dataAsOf": {
@@ -52556,11 +52498,11 @@
         "asOf": null,
         "items": [],
         "sourceAt": null,
-        "sourceMode": "official_activity_flex_summary",
+        "sourceMode": "official_not_applicable",
         "status": "not_applicable",
         "summary": {
           "costBasis": 0,
-          "quantity": 0,
+          "quantity": 0.0,
           "totalPnl": 0,
           "totalPnlPct": null
         }
@@ -52577,11 +52519,11 @@
         },
         "positionLots": {
           "count": 0,
-          "sourceMode": "official_activity_flex_summary",
+          "sourceMode": "official_not_applicable",
           "status": "not_applicable",
           "totals": {
             "costBasis": 0,
-            "quantity": 0,
+            "quantity": 0.0,
             "totalPnl": 0,
             "totalPnlPct": null
           }
