@@ -1085,7 +1085,7 @@
       <div class="footer-meta-item"><span class="footer-meta-label" id="footerAccountLabel">账户事实</span><span class="footer-meta-value" id="footerAccountMethod">最近获审核完成收盘持仓<br>生命周期资料</span></div>
         <div class="footer-meta-item"><span class="footer-meta-label" id="footerMarketLabel">市场历史</span><span class="footer-meta-value" id="footerMarketMethod">IBKR 日线<br>申报日起生效的基本面事实<br>两者分别保留日期</span></div>
         <div class="footer-meta-item"><span class="footer-meta-label" id="footerResearchLabel">研究资料</span><span class="footer-meta-value" id="footerResearchMethod">外部研报<br>项目独立分析<br>分栏、分版本、分日期</span></div>
-        <!-- PRODUCT:FOOTER:START --><div class="footer-meta-item"><span class="footer-meta-label">产品版本与更新</span><span class="footer-meta-value">Dashboard v10.7.1</span><time class="footer-meta-value" datetime="2026-12-12T07:15:55Z">2026-12-12 07:15 UTC</time></div><!-- PRODUCT:FOOTER:END -->
+        <!-- PRODUCT:FOOTER:START --><div class="footer-meta-item"><span class="footer-meta-label">产品版本与更新</span><span class="footer-meta-value">Dashboard v10.8.1</span><time class="footer-meta-value" datetime="2026-12-13T15:01:24Z">2026-12-13 15:01 UTC</time></div><!-- PRODUCT:FOOTER:END -->
       </div>
       <p class="footer-disclaimer" id="footerDisclaimer">不同资料域不共用一个虚假的更新时间；缺失字段不会估填。公开家庭版不会发送交易指令，不构成交易建议。</p>
     </footer>
@@ -1315,13 +1315,16 @@
         var digits = suffix ? (Math.abs(scaled) >= 100 ? 0 : (Math.abs(scaled) >= 10 ? 1 : 2)) : 0;
         return number(scaled, digits) + suffix;
       }
-      function quantityNumber(value) {
+      function quantityNumber(value, fixed) {
         var n = finite(value);
         if (n == null) return "—";
-        return new Intl.NumberFormat("zh-CN", {
-          minimumFractionDigits: 0,
-          maximumFractionDigits: Number.isInteger(n) ? 0 : 4
-        }).format(n);
+        if (n !== 0 && Math.abs(n) < 0.0001) {
+          if (Math.abs(n) < 1e-12) return n.toExponential();
+          return new Intl.NumberFormat("zh-CN", { maximumFractionDigits: 12 }).format(n);
+        }
+        var digits = Number.isInteger(n) ? 0 : 4;
+        if (fixed) return number(n, digits);
+        return new Intl.NumberFormat("zh-CN", { maximumFractionDigits: digits }).format(n);
       }
       function signedMoney(value, currency) {
         var n = finite(value);
@@ -3449,6 +3452,8 @@
         setClassBySign(el("dailyPnlPct"), holding && holding.dailyPnlPct);
         var performance = detail.accountPerformance || {};
         var holdingQuantity = holding ? finite(holding.quantity) : null;
+        var positionUnknown = detail.summary && detail.summary.currentPositionStatus === "unknown";
+        var noHoldingNote = positionUnknown ? "持仓状态待核" : "当前未持有";
         if (isBond) {
           var faceValue = finite(bond.faceValue);
           var costPer100 = faceValue && finite(bond.currentCost) != null
@@ -3480,11 +3485,11 @@
           ? finite(performance.currentCost) / holdingQuantity
           : null;
         el("averageCost").textContent = holding ? money(averageCost, holding.currency, 2) : "—";
-        el("averageCostNote").textContent = holding ? "每股持仓成本" : "当前未持有";
+        el("averageCostNote").textContent = holding ? "每股持仓成本" : noHoldingNote;
         el("currentCost").textContent = holding ? money(performance.currentCost, holding.currency, 2) : "—";
         el("currentCostNote").textContent = holding
           ? "投资组合权重 " + percent(holding.portfolioWeightPct, 2)
-          : "当前未持有";
+          : noHoldingNote;
         el("unrealizedPnl").textContent = holding ? signedMoney(holding.unrealizedPnl, holding.currency) : "—";
         setClassBySign(el("unrealizedPnl"), holding && holding.unrealizedPnl);
         var unrealizedPnlRatio = holding
@@ -3497,11 +3502,11 @@
           ? "—"
           : signedPercentRatio(unrealizedPnlRatio, 2);
         setClassBySign(el("unrealizedPnlPct"), unrealizedPnlRatio);
-        el("unrealizedPnlNote").textContent = holding ? "市值减成本" : "当前未持有";
-        el("holdingQuantity").textContent = holding ? number(holding.quantity, Math.abs(holding.quantity % 1) > 0 ? 4 : 0) : "0";
+        el("unrealizedPnlNote").textContent = holding ? "市值减成本" : noHoldingNote;
+        el("holdingQuantity").textContent = holding ? quantityNumber(holding.quantity, true) : (positionUnknown ? "—" : "0");
         el("holdingQuantityNote").textContent = holding
           ? (holdingQuantity == null ? "数量未提供 · " : "截至 ") + compactToIso(holding.valuationDate)
-          : "当前未持有";
+          : noHoldingNote;
       }
       function renderFundamentals() {
         var facts = state.detail.fundamentals || {}, metrics = facts.metrics || {}, dates = facts.metricDates || {};
@@ -3914,7 +3919,8 @@
         el("eventHoldingTotalLabel").textContent = isBond ? "面值总计" : "持股总计";
         el("eventHoldingTotal").textContent = isBond
           ? money(state.detail.fixedIncome && state.detail.fixedIncome.faceValue, state.detail.instrument.currency, 2)
-          : quantityNumber(holding.quantity == null ? 0 : holding.quantity);
+          : quantityNumber(state.detail.currentHolding ? holding.quantity
+              : state.detail.summary.currentPositionStatus === "unknown" ? null : 0);
         el("eventFeesTotal").textContent = isBond
           ? money(performance.feeTotal, performance.currency || state.detail.instrument.currency, 2)
           : signedMoney(performance.feeTotal, performance.currency || state.detail.instrument.currency);
