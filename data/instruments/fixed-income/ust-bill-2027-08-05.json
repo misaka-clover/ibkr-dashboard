@@ -1,32 +1,32 @@
 {
   "detail": {
     "accountPerformance": {
-      "aggregateReturn": 35.37,
+      "aggregateReturn": 36.81,
       "annualizedReturnMethodology": "按国库券成交净现金流与期末完成收盘市值，以真实日期计算资金加权年化 XIRR；成交日与估值日相同时没有可年化的已流逝期间，结果保持缺失。",
-      "annualizedTotalReturn": 0.02500161727030381,
+      "annualizedTotalReturn": 0.025786872603239974,
       "cashFlowQuality": "complete",
-      "closedPositionTotal": 35.37,
+      "closedPositionTotal": 36.81,
       "comprehensiveCost": 4823.05,
-      "costBasisResidual": null,
+      "costBasisResidual": -9.094947017729282e-13,
       "costBasisXirr": null,
       "costBasisXirrMethodology": null,
       "costBasisXirrQuality": "not_applicable",
       "currency": "USD",
-      "currentCost": 4823.05,
+      "currentCost": 4823.049999999999,
       "dividendTotal": 0.0,
       "excludedNoPositionDays": 0,
       "feeTotal": 5.0,
-      "holdingCalendarDays": 108,
+      "holdingCalendarDays": 109,
       "holdingClockQuality": "complete",
-      "holdingPeriodDays": 108,
-      "holdingPeriodEndDate": "20261214",
+      "holdingPeriodDays": 109,
+      "holdingPeriodEndDate": "20261215",
       "holdingPeriodStartDate": "20260828",
-      "methodology": "按国库券成交净现金流与期末完成收盘市值，以真实日期计算资金加权年化 XIRR；成交日与估值日相同时没有可年化的已流逝期间，结果保持缺失。使用与年化收益相同的国库券现金流，以面值数量重建持仓时钟；成交日与估值日相同时没有可计算的持有期，非年化总回报保持缺失。",
+      "methodology": "国库券以含手续费的 IBKR 成本基础与到期面值计算合同回报；页面主收益率另以模型未舍入成交价款加佣金，从成交日起算有效 XIRR，并明确标为估算。计划结算日不等于实际结算，实际结算证据缺失时不会生成结算日起算 XIRR。",
       "realizedPnl": 0.0,
-      "realizedPnlYtd": 0.0,
-      "totalReturn": 0.007333533759614763,
+      "realizedPnlYtd": 0,
+      "totalReturn": 0.007632100019816512,
       "totalReturnMethodology": "使用与年化收益相同的国库券现金流，以面值数量重建持仓时钟；成交日与估值日相同时没有可计算的持有期，非年化总回报保持缺失。",
-      "valuationDate": "20261214"
+      "valuationDate": "20261215"
     },
     "barSelection": {
       "series": []
@@ -42,33 +42,33 @@
     },
     "coverage": [],
     "currentHolding": {
-      "closePrice": 97.168403,
+      "closePrice": 97.197247,
       "currency": "USD",
-      "dailyPnl": -0.19,
-      "dailyPnlPct": -0.0039486600000000005,
-      "marketValue": 4858.42,
-      "portfolioWeightPct": 4.013310840555801,
+      "dailyPnl": 1.44,
+      "dailyPnlPct": 0.02968455,
+      "marketValue": 4859.86,
+      "portfolioWeightPct": 4.044576684121594,
       "quantity": 5000.0,
-      "sourceAt": "2026-12-15T14:34:21.788635Z",
+      "sourceAt": "2026-12-16T07:53:54.189314Z",
       "status": "official",
-      "unrealizedPnl": 35.37,
-      "valuationDate": "20261214"
+      "unrealizedPnl": 36.81,
+      "valuationDate": "20261215"
     },
     "dataAsOf": {
       "lifecycle": {
         "latestEventDate": "20261118",
-        "latestSourceAt": "2026-11-19T07:30:24.497728Z",
+        "latestSourceAt": "2026-12-16T07:53:54.189314Z",
         "statementCoverageStart": "20241112",
-        "statementThrough": "20261214"
+        "statementThrough": "20261215"
       },
       "portfolioClose": {
-        "sourceAt": "2026-12-15T14:34:21.788635Z",
+        "sourceAt": "2026-12-16T07:53:54.189314Z",
         "status": "official",
-        "valuationDate": "20261214"
+        "valuationDate": "20261215"
       },
       "positionLots": {
-        "asOf": "20261214",
-        "sourceAt": "2026-12-15T14:34:21.788635Z",
+        "asOf": "20261215",
+        "sourceAt": "2026-12-16T07:53:54.189314Z",
         "sourceMode": "official_activity_flex_lot",
         "status": "complete"
       },
@@ -99,7 +99,7 @@
           "status": "not_available"
         },
         "lifecycle": {
-          "ingestionWindows": 109,
+          "ingestionWindows": 110,
           "responseTruncated": false,
           "status": "pass"
         },
@@ -110,10 +110,9 @@
           "status": "unavailable"
         },
         "positionLots": {
-          "asOf": "20261214",
+          "asOf": "20261215",
           "count": 1,
           "coverageStatus": "complete",
-          "message": null,
           "sourceMode": "official_activity_flex_lot",
           "status": "pass"
         },
@@ -211,31 +210,6 @@
           "costBasis": 4823.05,
           "description": "B 08/05/27",
           "metadata": {
-            "direction": "OUT",
-            "settleDate": "20261119",
-            "type": "INTERNAL"
-          },
-          "mtmPnl": null,
-          "price": 0.0,
-          "proceeds": null,
-          "realizedPnl": null,
-          "taxes": null
-        },
-        "eventTime": "20261118;042006",
-        "eventType": "asset_transfer",
-        "quantity": -5000.0,
-        "symbol": "912797VR5",
-        "tradeDate": "20261118"
-      },
-      {
-        "amount": 0.0,
-        "currency": "USD",
-        "details": {
-          "closePrice": null,
-          "commission": null,
-          "costBasis": 4823.05,
-          "description": "B 08/05/27",
-          "metadata": {
             "direction": "IN",
             "settleDate": "20261119",
             "type": "INTERNAL"
@@ -249,6 +223,31 @@
         "eventTime": "20261118;042006",
         "eventType": "asset_transfer",
         "quantity": 5000.0,
+        "symbol": "912797VR5",
+        "tradeDate": "20261118"
+      },
+      {
+        "amount": 0.0,
+        "currency": "USD",
+        "details": {
+          "closePrice": null,
+          "commission": null,
+          "costBasis": 4823.05,
+          "description": "B 08/05/27",
+          "metadata": {
+            "direction": "OUT",
+            "settleDate": "20261119",
+            "type": "INTERNAL"
+          },
+          "mtmPnl": null,
+          "price": 0.0,
+          "proceeds": null,
+          "realizedPnl": null,
+          "taxes": null
+        },
+        "eventTime": "20261118;042006",
+        "eventType": "asset_transfer",
+        "quantity": -5000.0,
         "symbol": "912797VR5",
         "tradeDate": "20261118"
       },
@@ -281,17 +280,17 @@
       "accruedInterest": 0.0,
       "accruedInterestStatus": "not_applicable_zero_coupon",
       "acquisitionCashOutflow": 4823.05,
-      "actualTotalReturn": 0.007333533759614763,
+      "actualTotalReturn": 0.007632100019816512,
       "actualYield": 0.03920351526559679,
       "actualYieldQuality": "complete",
-      "aggregateReturn": 35.37,
+      "aggregateReturn": 36.81,
       "annualizedReturnMethodology": "按国库券成交净现金流与期末完成收盘市值，以真实日期计算资金加权年化 XIRR；成交日与估值日相同时没有可年化的已流逝期间，结果保持缺失。",
       "annualizedReturnQuality": "complete",
       "annualizedReturnRootCount": 1,
-      "annualizedTotalReturn": 0.02500161727030381,
+      "annualizedTotalReturn": 0.025786872603239974,
       "cashFlowMethodology": "国库券按零票息合同生成唯一到期本金；日期是合同日，不把计划结算日或未来支付日冒充证据截止时间。",
       "cashFlowQuality": "complete",
-      "cashFlowReconciliationResidual": -1.0658141036401503e-13,
+      "cashFlowReconciliationResidual": -5.115907697472721e-13,
       "cashFlows": [
         {
           "coupon": 0.0,
@@ -302,12 +301,12 @@
         }
       ],
       "completedCloseValueMethod": "完成收盘净价按每 US$100 面值表示；国库券风险指标使用 clean market-value 基础。",
-      "completedCloseValuePer100": 97.168403,
+      "completedCloseValuePer100": 97.197247,
       "contractCode": "UST-BILL-2027-08-05",
       "contractName": "United States Treasury Bill due 2027-08-05",
       "contractNameZh": "美国国库券 · 2027-08-05 到期",
       "couponRate": 0.0,
-      "currentCost": 4823.05,
+      "currentCost": 4823.049999999999,
       "currentCouponIncomeYield": 0.0,
       "displayAcquisitionYield": 0.039204329311932185,
       "displayAcquisitionYieldLabel": "费后成交日起算有效 XIRR",
@@ -319,15 +318,15 @@
       "expectedCouponTotal": 0.0,
       "faceValue": 5000.0,
       "feeTotal": 5.0,
-      "holdingCalendarDays": 108,
+      "holdingCalendarDays": 109,
       "holdingClockQuality": "complete",
-      "holdingPeriodDays": 108,
-      "holdingPeriodEndDate": "20261214",
+      "holdingPeriodDays": 109,
+      "holdingPeriodEndDate": "20261215",
       "holdingPeriodStartDate": "20260828",
       "instrumentType": "treasury_bill",
       "issuer": "United States Department of the Treasury",
       "issuerLabelZh": "美国财政部",
-      "marketValue": 4858.42,
+      "marketValue": 4859.86,
       "marketYieldAsOf": null,
       "marketYieldAsk": null,
       "marketYieldBid": null,
@@ -368,8 +367,8 @@
       "remainingCashFlowTotal": 5000.0,
       "remainingCouponTotal": 0.0,
       "remainingPrincipal": 5000.0,
-      "remainingTermDays": 234,
-      "remainingTermYears": 0.6406702396353108,
+      "remainingTermDays": 233,
+      "remainingTermYears": 0.6379323326283223,
       "returnBasis": "accrual_inclusive_v1",
       "sources": {
         "acquisition": "IBKR Activity Flex trade and cost basis",
@@ -378,7 +377,7 @@
         "interest": "Not applicable: Treasury Bill has no coupon"
       },
       "status": "pass",
-      "totalReturn": 0.007333533759614763,
+      "totalReturn": 0.007632100019816512,
       "totalReturnMethodology": "使用与年化收益相同的国库券现金流，以面值数量重建持仓时钟；成交日与估值日相同时没有可计算的持有期，非年化总回报保持缺失。",
       "totalReturnQuality": "complete",
       "totalReturnRootCount": 1,
@@ -413,26 +412,26 @@
         "pnlBridge": {
           "basis": "completed_close_clean_mark_vs_trade_clean_price",
           "commissionPnlEffect": -5.0,
-          "completedCloseCleanMarketValue": 4858.42015,
-          "completedCloseCleanPricePer100": 97.168403,
-          "priceMarkChange": 40.37368999999944,
+          "completedCloseCleanMarketValue": 4859.86235,
+          "completedCloseCleanPricePer100": 97.197247,
+          "priceMarkChange": 41.815889999999854,
           "providerLedgerRoundingPnlEffect": -0.003539999999702559,
-          "providerReportedUnrealizedPnl": 35.37,
-          "reconciledUnrealizedPnl": 35.37014999999974,
-          "residual": 0.00014999999974207867,
+          "providerReportedUnrealizedPnl": 36.81,
+          "reconciledUnrealizedPnl": 36.81235000000015,
+          "residual": 0.002350000000149066,
           "status": "pass"
         },
         "risk": {
           "basis": "clean_market_value",
-          "closeEffectiveAnnualYield": 0.045824390517343216,
-          "completedCloseCleanMarketValue": 4858.42015,
-          "completedCloseCleanPricePer100": 97.168403,
-          "convexity": 0.6994978244343864,
-          "dv01UsdPerBp": 0.3045710911535956,
-          "modifiedDuration": 0.6268932734308612,
-          "remainingDays": 234,
+          "closeEffectiveAnnualYield": 0.04553928714962385,
+          "completedCloseCleanMarketValue": 4859.86235,
+          "completedCloseCleanPricePer100": 97.197247,
+          "convexity": 0.6950256998752846,
+          "dv01UsdPerBp": 0.30340088752008093,
+          "modifiedDuration": 0.6242993436225224,
+          "remainingDays": 233,
           "status": "pass",
-          "valuationDate": "2026-12-14"
+          "valuationDate": "2026-12-15"
         },
         "schemaVersion": 1,
         "settlementEvidence": {
@@ -449,10 +448,10 @@
             "value": null
           },
           "scheduledSettlementDateTarget": {
-            "asOf": "2026-12-15T14:34:21.788635Z",
-            "completionState": "scheduled_not_actual",
-            "status": "provided",
-            "value": "2026-08-31"
+            "asOf": null,
+            "completionState": null,
+            "status": "missing",
+            "value": null
           }
         },
         "status": "pass",
@@ -521,8 +520,8 @@
           }
         }
       },
-      "unrealizedPnl": 35.37,
-      "valuationDate": "2026-12-14",
+      "unrealizedPnl": 36.81,
+      "valuationDate": "2026-12-15",
       "yieldReference": {
         "closestSeriesId": "DGS2",
         "message": "已载入三条附近期限序列。",
@@ -540,7 +539,7 @@
         "series": [
           {
             "closestTenor": true,
-            "coverageEnd": "2026-12-10",
+            "coverageEnd": "2026-12-14",
             "coverageStart": "2016-12-14",
             "label": "2 年期",
             "points": [
@@ -10531,6 +10530,14 @@
               [
                 "2026-12-10",
                 4.78
+              ],
+              [
+                "2026-12-11",
+                4.74
+              ],
+              [
+                "2026-12-14",
+                4.72
               ]
             ],
             "seriesId": "DGS2",
@@ -10541,7 +10548,7 @@
           },
           {
             "closestTenor": false,
-            "coverageEnd": "2026-12-10",
+            "coverageEnd": "2026-12-14",
             "coverageStart": "2016-12-14",
             "label": "5 年期",
             "points": [
@@ -20532,6 +20539,14 @@
               [
                 "2026-12-10",
                 4.78
+              ],
+              [
+                "2026-12-11",
+                4.73
+              ],
+              [
+                "2026-12-14",
+                4.7
               ]
             ],
             "seriesId": "DGS5",
@@ -20542,7 +20557,7 @@
           },
           {
             "closestTenor": false,
-            "coverageEnd": "2026-12-10",
+            "coverageEnd": "2026-12-14",
             "coverageStart": "2016-12-14",
             "label": "10 年期",
             "points": [
@@ -30533,6 +30548,14 @@
               [
                 "2026-12-10",
                 4.93
+              ],
+              [
+                "2026-12-11",
+                4.88
+              ],
+              [
+                "2026-12-14",
+                4.86
               ]
             ],
             "seriesId": "DGS10",
@@ -30585,29 +30608,29 @@
       "status": "not_collected"
     },
     "positionLots": {
-      "asOf": "20261214",
+      "asOf": "20261215",
       "items": [
         {
           "acquisitionDate": "20260828",
           "averagePrice": 96.461,
           "costBasisMoney": 4823.05,
           "currency": "USD",
-          "marketPrice": 97.168403,
-          "marketValue": 4858.42,
+          "marketPrice": 97.197247,
+          "marketValue": 4859.86,
           "pnlCurrency": "USD",
           "quantity": 5000.0,
-          "totalPnl": 35.37,
-          "totalPnlPct": 0.007333533759757828
+          "totalPnl": 36.81,
+          "totalPnlPct": 0.00763210001969708
         }
       ],
-      "sourceAt": "2026-12-15T14:34:21.788635Z",
+      "sourceAt": "2026-12-16T07:53:54.189314Z",
       "sourceMode": "official_activity_flex_lot",
       "status": "complete",
       "summary": {
         "costBasis": 4823.05,
         "quantity": 5000.0,
-        "totalPnl": 35.37,
-        "totalPnlPct": 0.007333533759757828
+        "totalPnl": 36.81,
+        "totalPnlPct": 0.00763210001969708
       }
     },
     "providerResearch": [],
@@ -30833,8 +30856,8 @@
         "totals": {
           "costBasis": 4823.05,
           "quantity": 5000.0,
-          "totalPnl": 35.37,
-          "totalPnlPct": 0.007333533759757828
+          "totalPnl": 36.81,
+          "totalPnlPct": 0.00763210001969708
         }
       },
       "research": {
