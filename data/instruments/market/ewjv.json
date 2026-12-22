@@ -89831,7 +89831,7 @@
     ],
     "chartEvents": {
       "dividendCoverage": {
-        "coverageEnd": "20261214",
+        "coverageEnd": "20261218",
         "coverageStart": "20241112",
         "issuerCoverageStart": null,
         "lifetimeHistoryComplete": true,
@@ -90066,6 +90066,39 @@
           "distributionType": "fund_distribution",
           "eventDate": "20260615",
           "eventType": "cash_dividend"
+        },
+        {
+          "amountPerShare": 1.433004,
+          "currency": "USD",
+          "distributionComponents": {
+            "incomePerShare": 0.592417,
+            "longTermCapitalGainPerShare": 0.2897,
+            "returnOfCapitalPerShare": 0.0,
+            "shortTermCapitalGainPerShare": 0.550887,
+            "totalCapitalGainPerShare": 0.840587,
+            "unallocatedDistributionPerShare": 0.0
+          },
+          "distributionType": "fund_distribution",
+          "eventDate": "20261215",
+          "eventType": "cash_dividend"
+        },
+        {
+          "amountPerShare": 0.550887,
+          "currency": "USD",
+          "eventDate": "20261215",
+          "eventType": "cash_dividend"
+        },
+        {
+          "amountPerShare": 0.2897,
+          "currency": "USD",
+          "eventDate": "20261215",
+          "eventType": "cash_dividend"
+        },
+        {
+          "amountPerShare": 0.592417,
+          "currency": "USD",
+          "eventDate": "20261215",
+          "eventType": "cash_dividend"
         }
       ]
     },
@@ -90267,17 +90300,43 @@
           "title": "EWJV · 基金分配 · 除息"
         },
         {
-          "currency": null,
-          "description": "iShares 2026–2028 官方分配日程列示的半年度预估除息／登记日。金额尚未宣布，日期可能调整。",
+          "currency": "USD",
+          "description": "每份 US$ 1.433004。登记日与除息日同为 12 月 15 日。",
+          "eventDate": "20261215",
+          "eventTime": null,
+          "eventTimezone": null,
+          "eventType": "dividend_record",
+          "publicKey": "f73e1d045fc0f5074c41860e36c44a10f27e1b7e903a6bd9cee382624368f461",
+          "sourceName": "基金管理人官方资料",
+          "sourceUrl": "https://www.ishares.com/us/products/307263/ishares-msci-japan-value-etf",
+          "status": "occurred",
+          "title": "EWJV · 2026 年下半年基金分配 · 股权登记"
+        },
+        {
+          "currency": "USD",
+          "description": "每份 US$ 1.433004。收入 0.592417 美元、短期资本利得 0.550887 美元、长期资本利得 0.289700 美元。",
           "eventDate": "20261215",
           "eventTime": null,
           "eventTimezone": null,
           "eventType": "ex_dividend",
-          "publicKey": "f6bc03bfefcc2812b3ccc9d79c4a9577a58d11f339c95bf130de4a52dd9109ae",
+          "publicKey": "39cc2d3274f5be2a9c3fcb6b2986ab1851aaf2717bb277712e1ad1c086f1a4fa",
           "sourceName": "基金管理人官方资料",
-          "sourceUrl": "https://www.ishares.com/us/literature/shareholder-letters/isharesandblackrocketfsdistributionschedule.pdf",
-          "status": "estimated",
-          "title": "EWJV · 基金分配 · 除息"
+          "sourceUrl": "https://www.ishares.com/us/products/307263/ishares-msci-japan-value-etf",
+          "status": "occurred",
+          "title": "EWJV · 2026 年下半年基金分配 · 除息"
+        },
+        {
+          "currency": "USD",
+          "description": "每份 US$ 1.433004。12 月 18 日支付，每份共 1.433004 美元，含收入及短期、长期资本利得。",
+          "eventDate": "20261218",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_payment",
+          "publicKey": "c1266a04aa144c18d57169f75a37401841919027566b5aa88c7bd568f161bcf1",
+          "sourceName": "基金管理人官方资料",
+          "sourceUrl": "https://www.ishares.com/us/products/307263/ishares-msci-japan-value-etf",
+          "status": "occurred",
+          "title": "EWJV · 基金分配 · 支付"
         },
         {
           "currency": null,
@@ -90311,10 +90370,10 @@
         {},
         {}
       ],
-      "stale": true,
+      "stale": false,
       "status": "warning",
-      "updatedAt": "2026-10-25T04:33:16Z",
-      "warning": "公司事件来源超过 7 天未核验。"
+      "updatedAt": "2026-12-20T06:06:36Z",
+      "warning": "iShares 官方年度分配日程尚未建立获审的无人值守适配器；人工全标的复核仍须访问官方日程。"
     },
     "coverage": [
       {
@@ -90334,9 +90393,9 @@
     ],
     "dataAsOf": {
       "corporateEvents": {
-        "stale": true,
+        "stale": false,
         "status": "warning",
-        "updatedAt": "2026-10-25T04:33:16Z"
+        "updatedAt": "2026-12-20T06:06:36Z"
       },
       "market": {
         "ADJUSTED_LAST": {
@@ -90353,11 +90412,11 @@
     "dataQuality": {
       "domains": {
         "corporateEvents": {
-          "count": 18,
-          "stale": true,
+          "count": 20,
+          "stale": false,
           "status": "warning",
-          "updatedAt": "2026-10-25T04:33:16Z",
-          "warning": "公司事件来源超过 7 天未核验。"
+          "updatedAt": "2026-12-20T06:06:36Z",
+          "warning": "iShares 官方年度分配日程尚未建立获审的无人值守适配器；人工全标的复核仍须访问官方日程。"
         },
         "fundamentals": {
           "asOfDate": "20261209",
@@ -90446,7 +90505,7 @@
       "englishName": "iShares MSCI Japan Value ETF",
       "firstSeenDate": "20250715",
       "instrumentKind": "etf",
-      "lastSeenDate": "20261214",
+      "lastSeenDate": "20261218",
       "primaryExchange": "NASDAQ",
       "status": "active",
       "symbols": [
@@ -90455,7 +90514,7 @@
           "exchange": null,
           "firstSeenDate": "20250715",
           "isPrimary": true,
-          "lastSeenDate": "20261214",
+          "lastSeenDate": "20261218",
           "symbol": "EWJV"
         }
       ]
@@ -90473,7 +90532,7 @@
         "TRADES": 1952
       },
       "corporateEvents": {
-        "count": 18,
+        "count": 20,
         "sourceCount": 3
       }
     },
@@ -90512,7 +90571,7 @@
       }
     }
   },
-  "generatedAt": "2026-12-15T15:10:02.644167Z",
+  "generatedAt": "2026-12-20T13:22:24.588118Z",
   "packageType": "market",
   "schemaVersion": 1,
   "symbol": "EWJV"

@@ -352445,7 +352445,7 @@
     ],
     "chartEvents": {
       "dividendCoverage": {
-        "coverageEnd": "20261214",
+        "coverageEnd": "20261218",
         "coverageStart": "20241112",
         "issuerCoverageStart": null,
         "lifetimeHistoryComplete": true,
@@ -353497,16 +353497,16 @@
           "title": "EWL · 基金分配 · 除息"
         },
         {
-          "currency": null,
-          "description": "iShares 2026–2028 官方分配日程列示的半年度预估除息／登记日。金额尚未宣布，日期可能调整。",
+          "currency": "USD",
+          "description": "发行人列示 12 月 15 日的分配总额及各分项均为零，本期无现金分配。",
           "eventDate": "20261215",
           "eventTime": null,
-          "eventTimezone": null,
+          "eventTimezone": "America/New_York",
           "eventType": "ex_dividend",
-          "publicKey": "3c41c05d9eff8112b1cd76b9aa5047590cb30ed8a2a9116894169e64e8505712",
+          "publicKey": "b32f46b35be33e65fee9efa53cbcd1c4d6d790a666b7e28c001e027a385077fc",
           "sourceName": "基金管理人官方资料",
-          "sourceUrl": "https://www.ishares.com/us/literature/shareholder-letters/isharesandblackrocketfsdistributionschedule.pdf",
-          "status": "estimated",
+          "sourceUrl": "https://www.ishares.com/us/products/239685/ishares-msci-switzerland-etf",
+          "status": "reconciled",
           "title": "EWL · 基金分配 · 除息"
         },
         {
@@ -353541,10 +353541,10 @@
         {},
         {}
       ],
-      "stale": true,
+      "stale": false,
       "status": "warning",
-      "updatedAt": "2026-10-25T04:33:16Z",
-      "warning": "公司事件来源超过 7 天未核验。"
+      "updatedAt": "2026-12-20T06:06:36Z",
+      "warning": "iShares 官方年度分配日程尚未建立获审的无人值守适配器；人工全标的复核仍须访问官方日程。"
     },
     "coverage": [
       {
@@ -353564,9 +353564,9 @@
     ],
     "dataAsOf": {
       "corporateEvents": {
-        "stale": true,
+        "stale": false,
         "status": "warning",
-        "updatedAt": "2026-10-25T04:33:16Z"
+        "updatedAt": "2026-12-20T06:06:36Z"
       },
       "market": {
         "ADJUSTED_LAST": {
@@ -353584,10 +353584,10 @@
       "domains": {
         "corporateEvents": {
           "count": 40,
-          "stale": true,
+          "stale": false,
           "status": "warning",
-          "updatedAt": "2026-10-25T04:33:16Z",
-          "warning": "公司事件来源超过 7 天未核验。"
+          "updatedAt": "2026-12-20T06:06:36Z",
+          "warning": "iShares 官方年度分配日程尚未建立获审的无人值守适配器；人工全标的复核仍须访问官方日程。"
         },
         "fundamentals": {
           "asOfDate": "20261209",
@@ -353742,7 +353742,7 @@
       }
     }
   },
-  "generatedAt": "2026-12-15T15:10:02.644167Z",
+  "generatedAt": "2026-12-20T13:22:24.588118Z",
   "packageType": "market",
   "schemaVersion": 1,
   "symbol": "EWL"

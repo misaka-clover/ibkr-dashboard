@@ -7,7 +7,7 @@
       "cashFlowQuality": "complete",
       "closedPositionTotal": 38.28,
       "comprehensiveCost": 4823.05,
-      "costBasisResidual": 0.0,
+      "costBasisResidual": null,
       "costBasisXirr": null,
       "costBasisXirrMethodology": null,
       "costBasisXirrQuality": "not_applicable",
@@ -21,9 +21,9 @@
       "holdingPeriodDays": 112,
       "holdingPeriodEndDate": "20261218",
       "holdingPeriodStartDate": "20260828",
-      "methodology": "国库券以含手续费的 IBKR 成本基础与到期面值计算合同回报；页面主收益率另以模型未舍入成交价款加佣金，从成交日起算有效 XIRR，并明确标为估算。计划结算日不等于实际结算，实际结算证据缺失时不会生成结算日起算 XIRR。",
+      "methodology": "按国库券成交净现金流与期末完成收盘市值，以真实日期计算资金加权年化 XIRR；成交日与估值日相同时没有可年化的已流逝期间，结果保持缺失。使用与年化收益相同的国库券现金流，以面值数量重建持仓时钟；成交日与估值日相同时没有可计算的持有期，非年化总回报保持缺失。",
       "realizedPnl": 0.0,
-      "realizedPnlYtd": 0,
+      "realizedPnlYtd": 0.0,
       "totalReturn": 0.007936886410142119,
       "totalReturnMethodology": "使用与年化收益相同的国库券现金流，以面值数量重建持仓时钟；成交日与估值日相同时没有可计算的持有期，非年化总回报保持缺失。",
       "valuationDate": "20261218"
@@ -57,7 +57,7 @@
     "dataAsOf": {
       "lifecycle": {
         "latestEventDate": "20261118",
-        "latestSourceAt": "2026-12-19T10:48:30.584788Z",
+        "latestSourceAt": "2026-11-19T07:30:24.497728Z",
         "statementCoverageStart": "20241112",
         "statementThrough": "20261218"
       },
@@ -113,6 +113,7 @@
           "asOf": "20261218",
           "count": 1,
           "coverageStatus": "complete",
+          "message": null,
           "sourceMode": "official_activity_flex_lot",
           "status": "pass"
         },
@@ -210,31 +211,6 @@
           "costBasis": 4823.05,
           "description": "B 08/05/27",
           "metadata": {
-            "direction": "IN",
-            "settleDate": "20261119",
-            "type": "INTERNAL"
-          },
-          "mtmPnl": null,
-          "price": 0.0,
-          "proceeds": null,
-          "realizedPnl": null,
-          "taxes": null
-        },
-        "eventTime": "20261118;042006",
-        "eventType": "asset_transfer",
-        "quantity": 5000.0,
-        "symbol": "912797VR5",
-        "tradeDate": "20261118"
-      },
-      {
-        "amount": 0.0,
-        "currency": "USD",
-        "details": {
-          "closePrice": null,
-          "commission": null,
-          "costBasis": 4823.05,
-          "description": "B 08/05/27",
-          "metadata": {
             "direction": "OUT",
             "settleDate": "20261119",
             "type": "INTERNAL"
@@ -248,6 +224,31 @@
         "eventTime": "20261118;042006",
         "eventType": "asset_transfer",
         "quantity": -5000.0,
+        "symbol": "912797VR5",
+        "tradeDate": "20261118"
+      },
+      {
+        "amount": 0.0,
+        "currency": "USD",
+        "details": {
+          "closePrice": null,
+          "commission": null,
+          "costBasis": 4823.05,
+          "description": "B 08/05/27",
+          "metadata": {
+            "direction": "IN",
+            "settleDate": "20261119",
+            "type": "INTERNAL"
+          },
+          "mtmPnl": null,
+          "price": 0.0,
+          "proceeds": null,
+          "realizedPnl": null,
+          "taxes": null
+        },
+        "eventTime": "20261118;042006",
+        "eventType": "asset_transfer",
+        "quantity": 5000.0,
         "symbol": "912797VR5",
         "tradeDate": "20261118"
       },
@@ -448,10 +449,10 @@
             "value": null
           },
           "scheduledSettlementDateTarget": {
-            "asOf": null,
-            "completionState": null,
-            "status": "missing",
-            "value": null
+            "asOf": "2026-12-19T10:48:30.584788Z",
+            "completionState": "scheduled_not_actual",
+            "status": "provided",
+            "value": "2026-08-31"
           }
         },
         "status": "pass",
@@ -540,21 +541,9 @@
           {
             "closestTenor": true,
             "coverageEnd": "2026-12-17",
-            "coverageStart": "2016-12-14",
+            "coverageStart": "2016-12-19",
             "label": "2 年期",
             "points": [
-              [
-                "2016-12-14",
-                1.27
-              ],
-              [
-                "2016-12-15",
-                1.29
-              ],
-              [
-                "2016-12-16",
-                1.28
-              ],
               [
                 "2016-12-19",
                 1.24
@@ -10561,21 +10550,9 @@
           {
             "closestTenor": false,
             "coverageEnd": "2026-12-16",
-            "coverageStart": "2016-12-14",
+            "coverageStart": "2016-12-19",
             "label": "5 年期",
             "points": [
-              [
-                "2016-12-14",
-                2.02
-              ],
-              [
-                "2016-12-15",
-                2.1
-              ],
-              [
-                "2016-12-16",
-                2.07
-              ],
               [
                 "2016-12-19",
                 2.03
@@ -20578,21 +20555,9 @@
           {
             "closestTenor": false,
             "coverageEnd": "2026-12-17",
-            "coverageStart": "2016-12-14",
+            "coverageStart": "2016-12-19",
             "label": "10 年期",
             "points": [
-              [
-                "2016-12-14",
-                2.54
-              ],
-              [
-                "2016-12-15",
-                2.6
-              ],
-              [
-                "2016-12-16",
-                2.6
-              ],
               [
                 "2016-12-19",
                 2.54
@@ -30598,8 +30563,8 @@
           }
         ],
         "status": "pass",
-        "windowEnd": "2026-12-17",
-        "windowStart": "2016-12-14"
+        "windowEnd": "2026-12-18",
+        "windowStart": "2016-12-18"
       }
     },
     "fundProfile": {
@@ -30608,7 +30573,7 @@
     "fundamentals": {
       "status": "not_available"
     },
-    "generatedAt": "2026-12-15T15:10:23.556632Z",
+    "generatedAt": "2026-12-20T13:22:32.969156Z",
     "historyProbes": [],
     "instrument": {
       "assetClass": "BILL",
@@ -30619,7 +30584,7 @@
       "englishName": "United States Treasury Bill due 2027-08-05",
       "firstSeenDate": "20260828",
       "instrumentKind": "us_treasury_bill",
-      "lastSeenDate": "20261214",
+      "lastSeenDate": "20261218",
       "primaryExchange": null,
       "status": "active",
       "symbols": [
@@ -30628,7 +30593,7 @@
           "exchange": null,
           "firstSeenDate": "20260828",
           "isPrimary": true,
-          "lastSeenDate": "20261214",
+          "lastSeenDate": "20261218",
           "symbol": "912797VR5"
         }
       ]
@@ -30901,7 +30866,7 @@
     "valuationAnalysis": {},
     "valuationSeries": []
   },
-  "generatedAt": "2026-12-15T15:10:02.644167Z",
+  "generatedAt": "2026-12-20T13:22:24.588118Z",
   "packageType": "fixedIncome",
   "schemaVersion": 1,
   "symbol": "UST-BILL-2027-08-05"

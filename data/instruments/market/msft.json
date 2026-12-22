@@ -554403,7 +554403,7 @@
     ],
     "chartEvents": {
       "dividendCoverage": {
-        "coverageEnd": "20261214",
+        "coverageEnd": "20261218",
         "coverageStart": "20241112",
         "issuerCoverageStart": null,
         "lifetimeHistoryComplete": true,
@@ -555819,6 +555819,12 @@
           "amountPerShare": 0.98,
           "currency": "USD",
           "eventDate": "20261119",
+          "eventType": "cash_dividend"
+        },
+        {
+          "amountPerShare": 0.98,
+          "currency": "USD",
+          "eventDate": "20270218",
           "eventType": "cash_dividend"
         }
       ]
@@ -557503,6 +557509,19 @@
           "title": "MSFT · 季度股息 · 除息"
         },
         {
+          "currency": "USD",
+          "description": "每股 US$ 0.98。每股 0.98 美元，2027 年 2 月 18 日除息并登记，3 月 11 日支付。",
+          "eventDate": "20261202",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_declaration",
+          "publicKey": "c30b91cc21e7d3dd4490b4a263d303b132f4a3bdfcafeccaf076e2c55d10f372",
+          "sourceName": "Microsoft Investor Relations",
+          "sourceUrl": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
+          "status": "occurred",
+          "title": "MSFT · 季度股息 · 宣告"
+        },
+        {
           "currency": null,
           "description": "微软于 12 月 8 日举行线上年度股东大会。12 月 9 日提交的 8-K 公布了表决结果。",
           "eventDate": "20261208",
@@ -557530,14 +557549,53 @@
         },
         {
           "currency": "USD",
-          "description": "每股 US$ 0.98。",
+          "description": "每股 US$ 0.98。12 月 10 日支付，每股0.98 美元。",
           "eventDate": "20261210",
           "eventTime": null,
           "eventTimezone": "America/New_York",
           "eventType": "dividend_payment",
-          "publicKey": "719f0adf8998750cc233f28cd2d6c6d8be264997f269cf4fa10089c49a5139e3",
-          "sourceName": "发行人官方资料",
+          "publicKey": "bd0d67c58eafc4253ffa43c25c1fa0566c448845437123505ff06bcae3d75375",
+          "sourceName": "Microsoft Investor Relations",
           "sourceUrl": "https://news.microsoft.com/source/2026/09/15/microsoft-announces-quarterly-dividend-increase-7/",
+          "status": "occurred",
+          "title": "MSFT · 季度股息 · 支付"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.98。每股 0.98 美元，2027 年 2 月 18 日除息并登记，3 月 11 日支付。",
+          "eventDate": "20270218",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_record",
+          "publicKey": "17afa6e1f55c11b01de831b4b37b0a3bfc6afebb15697734d50f777ed9d86960",
+          "sourceName": "Microsoft Investor Relations",
+          "sourceUrl": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
+          "status": "confirmed",
+          "title": "MSFT · 季度股息 · 股权登记"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.98。每股 0.98 美元，2027 年 2 月 18 日除息并登记，3 月 11 日支付。",
+          "eventDate": "20270218",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "ex_dividend",
+          "publicKey": "af46d0e6b9a0294d48315d00b7983aca58e15aa12327138ed5406aa7cb9afbfe",
+          "sourceName": "Microsoft Investor Relations",
+          "sourceUrl": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
+          "status": "confirmed",
+          "title": "MSFT · 季度股息 · 除息"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.98。每股 0.98 美元，2027 年 2 月 18 日除息并登记，3 月 11 日支付。",
+          "eventDate": "20270311",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_payment",
+          "publicKey": "7bcdbfc3ada7f73aa6e906472959016bd8cd73b824704d64f537a206267555a8",
+          "sourceName": "Microsoft Investor Relations",
+          "sourceUrl": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
           "status": "confirmed",
           "title": "MSFT · 季度股息 · 支付"
         }
@@ -557546,11 +557604,12 @@
         {},
         {},
         {},
+        {},
         {}
       ],
       "stale": false,
       "status": "pass",
-      "updatedAt": "2026-12-10T09:36:12Z",
+      "updatedAt": "2026-12-20T06:06:36Z",
       "warning": null
     },
     "coverage": [
@@ -557573,7 +557632,7 @@
       "corporateEvents": {
         "stale": false,
         "status": "pass",
-        "updatedAt": "2026-12-10T09:36:12Z"
+        "updatedAt": "2026-12-20T06:06:36Z"
       },
       "market": {
         "ADJUSTED_LAST": {
@@ -557590,10 +557649,10 @@
     "dataQuality": {
       "domains": {
         "corporateEvents": {
-          "count": 132,
+          "count": 136,
           "stale": false,
           "status": "pass",
-          "updatedAt": "2026-12-10T09:36:12Z",
+          "updatedAt": "2026-12-20T06:06:36Z",
           "warning": null
         },
         "fundamentals": {
@@ -557690,7 +557749,7 @@
       "englishName": "Microsoft Corporation",
       "firstSeenDate": "20260122",
       "instrumentKind": "common_stock",
-      "lastSeenDate": "20261214",
+      "lastSeenDate": "20261218",
       "primaryExchange": "NASDAQ",
       "status": "active",
       "symbols": [
@@ -557699,7 +557758,7 @@
           "exchange": null,
           "firstSeenDate": "20260122",
           "isPrimary": true,
-          "lastSeenDate": "20261214",
+          "lastSeenDate": "20261218",
           "symbol": "MSFT"
         },
         {
@@ -557725,8 +557784,8 @@
         "TRADES": 10266
       },
       "corporateEvents": {
-        "count": 132,
-        "sourceCount": 4
+        "count": 136,
+        "sourceCount": 5
       }
     },
     "valuationAnalysis": {
@@ -671440,7 +671499,7 @@
       }
     }
   },
-  "generatedAt": "2026-12-15T15:10:02.644167Z",
+  "generatedAt": "2026-12-20T13:22:24.588118Z",
   "packageType": "market",
   "schemaVersion": 1,
   "symbol": "MSFT"

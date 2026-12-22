@@ -232239,7 +232239,7 @@
     ],
     "chartEvents": {
       "dividendCoverage": {
-        "coverageEnd": "20261214",
+        "coverageEnd": "20261218",
         "coverageStart": "20241112",
         "issuerCoverageStart": "20161219",
         "lifetimeHistoryComplete": false,
@@ -232813,41 +232813,41 @@
         },
         {
           "currency": "USD",
-          "description": "每份 US$ 0.5079。12 月 10 日登记，每份分配 0.5079 美元，12 月 15 日付款。",
+          "description": "每份 US$ 0.5079。12 月 10 日除息并登记，每份 0.5079 美元，12 月 15 日支付。",
           "eventDate": "20261210",
           "eventTime": null,
           "eventTimezone": "America/New_York",
           "eventType": "dividend_record",
-          "publicKey": "7068cd39761e983fe787ff49f623affb57a9003666aee250fce01bee394a92c6",
+          "publicKey": "eccac0bbf6af3c2183ae50fd6c8ff45a88bbb82ae5f1f3e134f195542649d528",
           "sourceName": "基金管理人官方资料",
           "sourceUrl": "https://www.schwabassetmanagement.com/products/schf",
-          "status": "confirmed",
+          "status": "occurred",
           "title": "SCHF · 基金分配 · 股权登记"
         },
         {
           "currency": "USD",
-          "description": "每份 US$ 0.5079。基金列示每份 0.5079 美元的常规收入分配。除息和登记均为 12 月 10 日，付款日为 12 月 15 日。",
+          "description": "每份 US$ 0.5079。12 月 10 日除息并登记，每份 0.5079 美元，12 月 15 日支付。",
           "eventDate": "20261210",
           "eventTime": null,
           "eventTimezone": "America/New_York",
           "eventType": "ex_dividend",
-          "publicKey": "6daafb6b4d90c357d6dc328af3cd25b95c503c09f371092e5191848a818c3ca4",
+          "publicKey": "81b66293e9f943eab69f59ab1e612597af75c6c7aa1723f753f2bd94115da4d1",
           "sourceName": "基金管理人官方资料",
           "sourceUrl": "https://www.schwabassetmanagement.com/products/schf",
-          "status": "confirmed",
+          "status": "occurred",
           "title": "SCHF · 基金分配 · 除息"
         },
         {
           "currency": "USD",
-          "description": "每份 US$ 0.5079。常规收入分配为每份 0.5079 美元，12 月 10 日除息及登记，12 月 15 日付款。",
+          "description": "每份 US$ 0.5079。12 月 15 日支付，每份0.5079 美元。",
           "eventDate": "20261215",
           "eventTime": null,
           "eventTimezone": "America/New_York",
           "eventType": "dividend_payment",
-          "publicKey": "73bc5c4265be1f93b8bf48d212aa28ade39db28718e0ed7efd71f44c9affba6a",
+          "publicKey": "1e1ab2b04ae39a11fd6ace457eb08f22b40a423b2ea55f9fa8a9cb03f99a25e8",
           "sourceName": "基金管理人官方资料",
           "sourceUrl": "https://www.schwabassetmanagement.com/products/schf",
-          "status": "confirmed",
+          "status": "occurred",
           "title": "SCHF · 基金分配 · 支付"
         },
         {
@@ -232871,7 +232871,7 @@
       ],
       "stale": false,
       "status": "warning",
-      "updatedAt": "2026-12-10T09:36:12Z",
+      "updatedAt": "2026-12-20T06:06:36Z",
       "warning": "Schwab 官方年度分配日程机器入口持续返回 HTTP 403 且尚无获审无人值守适配器；现有精确哈希 PDF 与分配 CSV 只覆盖已审核资料，未来日程仍须人工复核。"
     },
     "coverage": [
@@ -232894,7 +232894,7 @@
       "corporateEvents": {
         "stale": false,
         "status": "warning",
-        "updatedAt": "2026-12-10T09:36:12Z"
+        "updatedAt": "2026-12-20T06:06:36Z"
       },
       "market": {
         "ADJUSTED_LAST": {
@@ -232914,7 +232914,7 @@
           "count": 24,
           "stale": false,
           "status": "warning",
-          "updatedAt": "2026-12-10T09:36:12Z",
+          "updatedAt": "2026-12-20T06:06:36Z",
           "warning": "Schwab 官方年度分配日程机器入口持续返回 HTTP 403 且尚无获审无人值守适配器；现有精确哈希 PDF 与分配 CSV 只覆盖已审核资料，未来日程仍须人工复核。"
         },
         "fundamentals": {
@@ -233004,7 +233004,7 @@
       "englishName": "Schwab International Equity ETF",
       "firstSeenDate": "20250902",
       "instrumentKind": "etf",
-      "lastSeenDate": "20261214",
+      "lastSeenDate": "20261218",
       "primaryExchange": "ARCA",
       "status": "active",
       "symbols": [
@@ -233013,7 +233013,7 @@
           "exchange": null,
           "firstSeenDate": "20250902",
           "isPrimary": true,
-          "lastSeenDate": "20261214",
+          "lastSeenDate": "20261218",
           "symbol": "SCHF"
         }
       ]
@@ -233070,7 +233070,7 @@
       }
     }
   },
-  "generatedAt": "2026-12-15T15:10:02.644167Z",
+  "generatedAt": "2026-12-20T13:22:24.588118Z",
   "packageType": "market",
   "schemaVersion": 1,
   "symbol": "SCHF"
