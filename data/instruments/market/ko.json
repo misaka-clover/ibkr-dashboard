@@ -635997,7 +635997,7 @@
     ],
     "chartEvents": {
       "dividendCoverage": {
-        "coverageEnd": "20261214",
+        "coverageEnd": "20261218",
         "coverageStart": "20241112",
         "issuerCoverageStart": null,
         "lifetimeHistoryComplete": true,
@@ -641610,17 +641610,30 @@
           "title": "KO · 季度股息 · 股权登记"
         },
         {
+          "currency": null,
+          "description": "日期为 SEC EDGAR 正式申报日。12 月 14 日提交，披露 12 月 9 日选任 Howard G. Buffett 为董事并于当天生效。",
+          "eventDate": "20261214",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "regulatory_filing",
+          "publicKey": "f0928fa2c1aaf52cec60c5534262542a29650616a09a2732f274045780ee9fc5",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm",
+          "status": "occurred",
+          "title": "KO · 8-K 临时报告 · 董事变动"
+        },
+        {
           "currency": "USD",
-          "description": "每股 US$ 0.53。",
+          "description": "每股 US$ 0.53。12 月 15 日支付，每股0.53 美元。",
           "eventDate": "20261215",
           "eventTime": null,
           "eventTimezone": "America/New_York",
           "eventType": "dividend_payment",
-          "publicKey": "9e2adc5439b878f4b35584b84ee9a1d2eab86402b867b408bee98f62fef7ac83",
+          "publicKey": "d57cdcc0566477c9a61df7e4c02e6b4b4a9a80459fa252bf527e233434d7a4dc",
           "sourceName": "发行人官方资料",
           "sourceUrl": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1174/coca-cola-board-of-directors-declares-regular-quarterly-dividend",
-          "status": "confirmed",
-          "title": "KO · 第四季度股息 · 支付"
+          "status": "occurred",
+          "title": "KO · 季度股息 · 支付"
         },
         {
           "currency": null,
@@ -641639,11 +641652,12 @@
       "sources": [
         {},
         {},
+        {},
         {}
       ],
       "stale": false,
       "status": "warning",
-      "updatedAt": "2026-12-10T09:36:12Z",
+      "updatedAt": "2026-12-20T06:06:36Z",
       "warning": "Coca-Cola 官方事件页尚未建立结构变化失败关闭的无人值守适配器；人工全标的复核仍须访问官方事件页。"
     },
     "coverage": [
@@ -641666,7 +641680,7 @@
       "corporateEvents": {
         "stale": false,
         "status": "warning",
-        "updatedAt": "2026-12-10T09:36:12Z"
+        "updatedAt": "2026-12-20T06:06:36Z"
       },
       "market": {
         "ADJUSTED_LAST": {
@@ -641702,10 +641716,10 @@
     "dataQuality": {
       "domains": {
         "corporateEvents": {
-          "count": 214,
+          "count": 215,
           "stale": false,
           "status": "warning",
-          "updatedAt": "2026-12-10T09:36:12Z",
+          "updatedAt": "2026-12-20T06:06:36Z",
           "warning": "Coca-Cola 官方事件页尚未建立结构变化失败关闭的无人值守适配器；人工全标的复核仍须访问官方事件页。"
         },
         "fundamentals": {
@@ -641802,7 +641816,7 @@
       "englishName": "The Coca-Cola Company",
       "firstSeenDate": "20241202",
       "instrumentKind": "common_stock",
-      "lastSeenDate": "20261214",
+      "lastSeenDate": "20261218",
       "primaryExchange": "NYSE",
       "status": "active",
       "symbols": [
@@ -641811,7 +641825,7 @@
           "exchange": null,
           "firstSeenDate": "20241202",
           "isPrimary": true,
-          "lastSeenDate": "20261214",
+          "lastSeenDate": "20261218",
           "symbol": "KO"
         }
       ]
@@ -641829,8 +641843,8 @@
         "TRADES": 11777
       },
       "corporateEvents": {
-        "count": 214,
-        "sourceCount": 3
+        "count": 215,
+        "sourceCount": 4
       }
     },
     "valuationAnalysis": {
@@ -709538,7 +709552,7 @@
       }
     }
   },
-  "generatedAt": "2026-12-15T15:10:02.644167Z",
+  "generatedAt": "2026-12-20T13:22:24.588118Z",
   "packageType": "market",
   "schemaVersion": 1,
   "symbol": "KO"

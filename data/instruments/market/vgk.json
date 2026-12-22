@@ -251751,7 +251751,7 @@
     ],
     "chartEvents": {
       "dividendCoverage": {
-        "coverageEnd": "20261214",
+        "coverageEnd": "20261218",
         "coverageStart": "20241112",
         "issuerCoverageStart": "20160913",
         "lifetimeHistoryComplete": false,
@@ -252376,6 +252376,13 @@
           "distributionType": "fund_distribution",
           "eventDate": "20260918",
           "eventType": "cash_dividend"
+        },
+        {
+          "amountPerShare": 0.9436,
+          "currency": "USD",
+          "distributionType": "cash_dividend",
+          "eventDate": "20261218",
+          "eventType": "cash_dividend"
         }
       ]
     },
@@ -252941,17 +252948,43 @@
           "title": "VGK · 第三季度基金分配 · 支付"
         },
         {
-          "currency": null,
-          "description": "Vanguard 2026 年分配日程列示的第四季度预估除息／登记日。金额尚未宣布，日期可能调整。",
+          "currency": "USD",
+          "description": "每份 US$ 0.9436。每份 0.9436 美元，12 月 18 日除息并登记，12 月 22 日付款。",
           "eventDate": "20261218",
           "eventTime": null,
-          "eventTimezone": null,
-          "eventType": "ex_dividend",
-          "publicKey": "d866d7818d8126c17bb136cd98b4a5a903956f8069c611adedf654be34b88488",
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_record",
+          "publicKey": "8054960c40b7874b3dc748257826b94e60d9c5a2a0401d03088772dc9cc51aca",
           "sourceName": "基金管理人官方资料",
-          "sourceUrl": "https://advisors.vanguard.com/content/dam/fas/pdfs/DIVDAT_2026.pdf",
-          "status": "estimated",
+          "sourceUrl": "https://advisors.vanguard.com/investments/products/api/funds/0963/pricing/distributions?hasDistributionYield=true",
+          "status": "occurred",
+          "title": "VGK · 第四季度基金分配 · 股权登记"
+        },
+        {
+          "currency": "USD",
+          "description": "每份 US$ 0.9436。每份 0.9436 美元，12 月 18 日除息并登记，12 月 22 日付款。",
+          "eventDate": "20261218",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "ex_dividend",
+          "publicKey": "f6778a19d6732e7045ffa57f96f3562506734b7fe3327f879f50bbaddc7570bd",
+          "sourceName": "基金管理人官方资料",
+          "sourceUrl": "https://advisors.vanguard.com/investments/products/api/funds/0963/pricing/distributions?hasDistributionYield=true",
+          "status": "occurred",
           "title": "VGK · 第四季度基金分配 · 除息"
+        },
+        {
+          "currency": "USD",
+          "description": "每份 US$ 0.9436。每份 0.9436 美元，12 月 18 日除息并登记，12 月 22 日付款。",
+          "eventDate": "20261222",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_payment",
+          "publicKey": "2cd3d32a485e814958788233d14e4c616c58424156b151a829b13d5fea1a78c8",
+          "sourceName": "基金管理人官方资料",
+          "sourceUrl": "https://advisors.vanguard.com/investments/products/api/funds/0963/pricing/distributions?hasDistributionYield=true",
+          "status": "confirmed",
+          "title": "VGK · 第四季度基金分配 · 支付"
         },
         {
           "currency": null,
@@ -252972,10 +253005,10 @@
         {},
         {}
       ],
-      "stale": true,
+      "stale": false,
       "status": "warning",
-      "updatedAt": "2026-10-19T04:19:57.289310+00:00",
-      "warning": "公司事件来源超过 7 天未核验。"
+      "updatedAt": "2026-12-20T06:06:36Z",
+      "warning": "Vanguard 官方年度分配日程尚未建立获审的无人值守适配器；人工全标的复核仍须访问官方日程。"
     },
     "coverage": [
       {
@@ -252995,9 +253028,9 @@
     ],
     "dataAsOf": {
       "corporateEvents": {
-        "stale": true,
+        "stale": false,
         "status": "warning",
-        "updatedAt": "2026-10-19T04:19:57.289310+00:00"
+        "updatedAt": "2026-12-20T06:06:36Z"
       },
       "market": {
         "ADJUSTED_LAST": {
@@ -253014,11 +253047,11 @@
     "dataQuality": {
       "domains": {
         "corporateEvents": {
-          "count": 45,
-          "stale": true,
+          "count": 47,
+          "stale": false,
           "status": "warning",
-          "updatedAt": "2026-10-19T04:19:57.289310+00:00",
-          "warning": "公司事件来源超过 7 天未核验。"
+          "updatedAt": "2026-12-20T06:06:36Z",
+          "warning": "Vanguard 官方年度分配日程尚未建立获审的无人值守适配器；人工全标的复核仍须访问官方日程。"
         },
         "fundamentals": {
           "asOfDate": "20261209",
@@ -253107,7 +253140,7 @@
       "englishName": "Vanguard FTSE Europe ETF",
       "firstSeenDate": "20251010",
       "instrumentKind": "etf",
-      "lastSeenDate": "20261214",
+      "lastSeenDate": "20261218",
       "primaryExchange": "ARCA",
       "status": "active",
       "symbols": [
@@ -253116,7 +253149,7 @@
           "exchange": null,
           "firstSeenDate": "20251010",
           "isPrimary": true,
-          "lastSeenDate": "20261214",
+          "lastSeenDate": "20261218",
           "symbol": "VGK"
         }
       ]
@@ -253134,7 +253167,7 @@
         "TRADES": 5472
       },
       "corporateEvents": {
-        "count": 45,
+        "count": 47,
         "sourceCount": 3
       }
     },
@@ -253173,7 +253206,7 @@
       }
     }
   },
-  "generatedAt": "2026-12-15T15:10:02.644167Z",
+  "generatedAt": "2026-12-20T13:22:24.588118Z",
   "packageType": "market",
   "schemaVersion": 1,
   "symbol": "VGK"

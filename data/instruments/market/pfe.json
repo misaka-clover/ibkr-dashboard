@@ -636024,7 +636024,7 @@
     ],
     "chartEvents": {
       "dividendCoverage": {
-        "coverageEnd": "20261214",
+        "coverageEnd": "20261218",
         "coverageStart": "20241112",
         "issuerCoverageStart": null,
         "lifetimeHistoryComplete": true,
@@ -638856,6 +638856,12 @@
           "distributionType": "cash_dividend",
           "eventDate": "20261106",
           "eventType": "cash_dividend"
+        },
+        {
+          "amountPerShare": 0.43,
+          "currency": "USD",
+          "eventDate": "20270122",
+          "eventType": "cash_dividend"
         }
       ]
     },
@@ -641668,16 +641674,83 @@
           "sourceUrl": "https://investors.pfizer.com/Investors/stock-dividend/dividend-split-history/default.aspx",
           "status": "occurred",
           "title": "PFE · 季度股息 · 支付"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.43。每股 0.43 美元，2027 年 1 月 22 日除息并登记，3 月 5 日支付。",
+          "eventDate": "20261210",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_declaration",
+          "publicKey": "723cc2f2c7b1fb8e04d191b8c1ced0251e08d27a9653b6c267ab3f646bda975c",
+          "sourceName": "发行人官方资料",
+          "sourceUrl": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-declares-first-quarter-2027-dividend",
+          "status": "occurred",
+          "title": "PFE · 季度股息 · 宣告"
+        },
+        {
+          "currency": null,
+          "description": "日期为 SEC EDGAR 正式申报日。12 月 15 日提交，公布 2027 年全年指引并重申 2026 年全年指引。",
+          "eventDate": "20261215",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "regulatory_filing",
+          "publicKey": "90296550b08a681abaea29c84f434772fc85aa0a4be1c1e830f38bc663ee936c",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-20261215.htm",
+          "status": "occurred",
+          "title": "PFE · 8-K 临时报告 · 年度指引"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.43。每股 0.43 美元，2027 年 1 月 22 日除息并登记，3 月 5 日支付。",
+          "eventDate": "20270122",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_record",
+          "publicKey": "b0f49615a5f0b8748bcfe8cec872e9cbd090449eb3533fb55c528b9e28f44d0f",
+          "sourceName": "发行人官方资料",
+          "sourceUrl": "https://investors.pfizer.com/Investors/stock-dividend/dividend-split-history/default.aspx",
+          "status": "confirmed",
+          "title": "PFE · 季度股息 · 股权登记"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.43。每股 0.43 美元，2027 年 1 月 22 日除息并登记，3 月 5 日支付。",
+          "eventDate": "20270122",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "ex_dividend",
+          "publicKey": "bd2dbe363e0eeacc9bae21ba95d38e14c065505de4ca2c72808235ec82d859db",
+          "sourceName": "发行人官方资料",
+          "sourceUrl": "https://investors.pfizer.com/Investors/stock-dividend/dividend-split-history/default.aspx",
+          "status": "confirmed",
+          "title": "PFE · 季度股息 · 除息"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.43。每股 0.43 美元，2027 年 1 月 22 日除息并登记，3 月 5 日支付。",
+          "eventDate": "20270305",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_payment",
+          "publicKey": "2ae8f7d7464e62c52100cd1efecafb0638002c98d4ff76f35ad5d95d381d6055",
+          "sourceName": "发行人官方资料",
+          "sourceUrl": "https://investors.pfizer.com/Investors/stock-dividend/dividend-split-history/default.aspx",
+          "status": "confirmed",
+          "title": "PFE · 季度股息 · 支付"
         }
       ],
       "sources": [
+        {},
+        {},
         {},
         {},
         {}
       ],
       "stale": false,
       "status": "warning",
-      "updatedAt": "2026-12-10T09:36:12Z",
+      "updatedAt": "2026-12-20T06:06:36Z",
       "warning": "Pfizer 动态投资者事件页持续受限；官方 Newsroom 已建立机器发现回退，但候选仍须回到一手公告人工复核，在无人值守适配器（语义确认层）获审前保持 pending。"
     },
     "coverage": [
@@ -641700,7 +641773,7 @@
       "corporateEvents": {
         "stale": false,
         "status": "warning",
-        "updatedAt": "2026-12-10T09:36:12Z"
+        "updatedAt": "2026-12-20T06:06:36Z"
       },
       "market": {
         "ADJUSTED_LAST": {
@@ -641717,10 +641790,10 @@
     "dataQuality": {
       "domains": {
         "corporateEvents": {
-          "count": 216,
+          "count": 221,
           "stale": false,
           "status": "warning",
-          "updatedAt": "2026-12-10T09:36:12Z",
+          "updatedAt": "2026-12-20T06:06:36Z",
           "warning": "Pfizer 动态投资者事件页持续受限；官方 Newsroom 已建立机器发现回退，但候选仍须回到一手公告人工复核，在无人值守适配器（语义确认层）获审前保持 pending。"
         },
         "fundamentals": {
@@ -641817,7 +641890,7 @@
       "englishName": "Pfizer Inc.",
       "firstSeenDate": "20241202",
       "instrumentKind": "common_stock",
-      "lastSeenDate": "20261214",
+      "lastSeenDate": "20261215",
       "primaryExchange": "NYSE",
       "status": "active",
       "symbols": [
@@ -641826,7 +641899,7 @@
           "exchange": null,
           "firstSeenDate": "20241202",
           "isPrimary": true,
-          "lastSeenDate": "20261214",
+          "lastSeenDate": "20261215",
           "symbol": "PFE"
         }
       ]
@@ -641844,8 +641917,8 @@
         "TRADES": 11777
       },
       "corporateEvents": {
-        "count": 216,
-        "sourceCount": 3
+        "count": 221,
+        "sourceCount": 5
       }
     },
     "valuationAnalysis": {
@@ -709547,7 +709620,7 @@
       }
     }
   },
-  "generatedAt": "2026-12-15T15:10:02.644167Z",
+  "generatedAt": "2026-12-20T13:22:24.588118Z",
   "packageType": "market",
   "schemaVersion": 1,
   "symbol": "PFE"

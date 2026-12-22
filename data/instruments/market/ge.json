@@ -636051,7 +636051,7 @@
     ],
     "chartEvents": {
       "dividendCoverage": {
-        "coverageEnd": "20261214",
+        "coverageEnd": "20261218",
         "coverageStart": "20241112",
         "issuerCoverageStart": "19951227",
         "lifetimeHistoryComplete": false,
@@ -638025,6 +638025,12 @@
           },
           "distributionType": "cash_dividend",
           "eventDate": "20261005",
+          "eventType": "cash_dividend"
+        },
+        {
+          "amountPerShare": 0.47,
+          "currency": "USD",
+          "eventDate": "20261228",
           "eventType": "cash_dividend"
         }
       ]
@@ -640383,16 +640389,68 @@
           "sourceUrl": "https://www.geaerospace.com/news/press-releases/ge-aerospace-board-directors-authorizes-quarterly-dividend-1",
           "status": "confirmed",
           "title": "GE · 季度股息 · 支付"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.47。每股 0.47 美元，12 月 28 日除息并登记，2027 年 1 月 25 日支付。",
+          "eventDate": "20261211",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_declaration",
+          "publicKey": "0d871bbc1585a959bb080e89bdeff1cd941997c51a2b36e040d694eeee6e3c6d",
+          "sourceName": "发行人官方资料",
+          "sourceUrl": "https://www.geaerospace.com/news/press-releases/ge-aerospace-board-directors-authorizes-quarterly-dividend-2",
+          "status": "occurred",
+          "title": "GE · 季度股息 · 宣告"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.47。每股 0.47 美元，12 月 28 日除息并登记，2027 年 1 月 25 日支付。",
+          "eventDate": "20261228",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_record",
+          "publicKey": "feb939c8ffd4670db040f6206887af3c6a8a1a39aa6431827a09a9b8224c53a3",
+          "sourceName": "发行人官方资料",
+          "sourceUrl": "https://www.geaerospace.com/news/press-releases/ge-aerospace-board-directors-authorizes-quarterly-dividend-2",
+          "status": "confirmed",
+          "title": "GE · 季度股息 · 股权登记"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.47。每股 0.47 美元，12 月 28 日除息并登记，2027 年 1 月 25 日支付。",
+          "eventDate": "20261228",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "ex_dividend",
+          "publicKey": "d9d5ef46c59d5f605c60c6cbc9867a10e129aad1f77cfb3897cb1e8baabfbbdc",
+          "sourceName": "发行人官方资料",
+          "sourceUrl": "https://www.geaerospace.com/news/press-releases/ge-aerospace-board-directors-authorizes-quarterly-dividend-2",
+          "status": "confirmed",
+          "title": "GE · 季度股息 · 除息"
+        },
+        {
+          "currency": "USD",
+          "description": "每股 US$ 0.47。每股 0.47 美元，12 月 28 日除息并登记，2027 年 1 月 25 日支付。",
+          "eventDate": "20270125",
+          "eventTime": null,
+          "eventTimezone": "America/New_York",
+          "eventType": "dividend_payment",
+          "publicKey": "d532f3cc10a278c66d83b439cbda60d456814b7cd37a1b0ad1605f6cd5eede50",
+          "sourceName": "发行人官方资料",
+          "sourceUrl": "https://www.geaerospace.com/news/press-releases/ge-aerospace-board-directors-authorizes-quarterly-dividend-2",
+          "status": "confirmed",
+          "title": "GE · 季度股息 · 支付"
         }
       ],
       "sources": [
         {},
         {}
       ],
-      "stale": true,
+      "stale": false,
       "status": "warning",
-      "updatedAt": "2026-10-25T04:49:51Z",
-      "warning": "公司事件来源超过 7 天未核验。"
+      "updatedAt": "2026-12-20T06:06:36Z",
+      "warning": "首次行情接入登记，未来日程须另行官方逐项复核；本案不写发行人事件。"
     },
     "coverage": [
       {
@@ -640412,9 +640470,9 @@
     ],
     "dataAsOf": {
       "corporateEvents": {
-        "stale": true,
+        "stale": false,
         "status": "warning",
-        "updatedAt": "2026-10-25T04:49:51Z"
+        "updatedAt": "2026-12-20T06:06:36Z"
       },
       "market": {
         "ADJUSTED_LAST": {
@@ -640431,11 +640489,11 @@
     "dataQuality": {
       "domains": {
         "corporateEvents": {
-          "count": 181,
-          "stale": true,
+          "count": 185,
+          "stale": false,
           "status": "warning",
-          "updatedAt": "2026-10-25T04:49:51Z",
-          "warning": "公司事件来源超过 7 天未核验。"
+          "updatedAt": "2026-12-20T06:06:36Z",
+          "warning": "首次行情接入登记，未来日程须另行官方逐项复核；本案不写发行人事件。"
         },
         "fundamentals": {
           "asOfDate": "20261209",
@@ -640531,7 +640589,7 @@
       "englishName": "GE Aerospace",
       "firstSeenDate": "20261020",
       "instrumentKind": "common_stock",
-      "lastSeenDate": "20261214",
+      "lastSeenDate": "20261218",
       "primaryExchange": "NYSE",
       "status": "active",
       "symbols": [
@@ -640540,7 +640598,7 @@
           "exchange": null,
           "firstSeenDate": "20261020",
           "isPrimary": true,
-          "lastSeenDate": "20261214",
+          "lastSeenDate": "20261218",
           "symbol": "GE"
         }
       ]
@@ -640558,7 +640616,7 @@
         "TRADES": 11778
       },
       "corporateEvents": {
-        "count": 181,
+        "count": 185,
         "sourceCount": 2
       }
     },
@@ -641284,7 +641342,7 @@
       }
     }
   },
-  "generatedAt": "2026-12-15T15:10:02.644167Z",
+  "generatedAt": "2026-12-20T13:22:24.588118Z",
   "packageType": "market",
   "schemaVersion": 1,
   "symbol": "GE"
