@@ -603,6 +603,9 @@
       body { background-size: 50% 100%; }
       .shell { width: 100%; padding: 0 12px 44px; }
       .instrument-hero { padding-top: 10px; }
+      .instrument-hero .company-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+      .company-name-zh { margin-left: 0; }
+      .company-name-zh::before { content: none; }
       .metric-grid, .asof-grid, .quality-grid, .case-grid, .provider-section-grid, .appendix-metrics, .research-overview-grid { grid-template-columns: 1fr; }
       .research-overview-item:last-child:nth-child(odd) { grid-column: auto; }
       .fixed-income-research-metrics { grid-template-columns: repeat(2, minmax(0,1fr)); }
@@ -1085,7 +1088,7 @@
       <div class="footer-meta-item"><span class="footer-meta-label" id="footerAccountLabel">账户事实</span><span class="footer-meta-value" id="footerAccountMethod">最近获审核完成收盘持仓<br>生命周期资料</span></div>
         <div class="footer-meta-item"><span class="footer-meta-label" id="footerMarketLabel">市场历史</span><span class="footer-meta-value" id="footerMarketMethod">IBKR 日线<br>申报日起生效的基本面事实<br>两者分别保留日期</span></div>
         <div class="footer-meta-item"><span class="footer-meta-label" id="footerResearchLabel">研究资料</span><span class="footer-meta-value" id="footerResearchMethod">外部研报<br>项目独立分析<br>分栏、分版本、分日期</span></div>
-        <!-- PRODUCT:FOOTER:START --><div class="footer-meta-item"><span class="footer-meta-label">产品版本与更新</span><span class="footer-meta-value">Dashboard v11.0.0</span><time class="footer-meta-value" datetime="2026-12-20T11:13:18Z">2026-12-20 11:13 UTC</time></div><!-- PRODUCT:FOOTER:END -->
+        <!-- PRODUCT:FOOTER:START --><div class="footer-meta-item"><span class="footer-meta-label">产品版本与更新</span><span class="footer-meta-value">Dashboard v11.2.0</span><time class="footer-meta-value" datetime="2026-12-26T16:57:31Z">2026-12-26 16:57 UTC</time></div><!-- PRODUCT:FOOTER:END -->
       </div>
       <p class="footer-disclaimer" id="footerDisclaimer">不同资料域不共用一个虚假的更新时间；缺失字段不会估填。公开家庭版不会发送交易指令，不构成交易建议。</p>
     </footer>
@@ -1609,13 +1612,20 @@
         // selected window always receives the full longest-SMA warm-up history.
         return null;
       }
+      function pendingInstrumentKind(instrument) {
+        // STK is shared by common stocks and ETFs. Names are display data only.
+        return Boolean(instrument && instrument.assetClass === "STK"
+          && instrument.instrumentKind !== "common_stock" && instrument.instrumentKind !== "etf");
+      }
       function syncChartControls() {
         var isEtf = state.detail && state.detail.instrument.instrumentKind === "etf";
-        if (isEtf && state.chartView === "valuation") state.chartView = "price";
+        var pendingKind = pendingInstrumentKind(state.detail && state.detail.instrument);
+        if ((isEtf || pendingKind) && state.chartView === "valuation") state.chartView = "price";
         document.querySelectorAll(".chart-view-btn").forEach(function (button) {
-          var unavailable = isEtf && button.dataset.chartView === "valuation";
+          var unavailable = (isEtf || pendingKind) && button.dataset.chartView === "valuation";
           button.disabled = Boolean(unavailable);
-          button.title = unavailable ? "ETF 不套用单一公司的 TTM PE 估值口径" : "";
+          button.title = !unavailable ? "" : pendingKind
+            ? "标的类别尚未登记，暂不显示公司估值" : "ETF 不套用单一公司的 TTM PE 估值口径";
           button.setAttribute("aria-pressed", String(button.dataset.chartView === state.chartView));
         });
         document.querySelectorAll(".range-btn").forEach(function (button) {
@@ -3422,6 +3432,8 @@
         chineseName.hidden = !(isBond ? bond.contractNameZh : instrument.chineseName);
         el("instrumentAsset").textContent = isBond
           ? (isBill ? "美国国库券" : (bond.instrumentType === "treasury_strips" ? "美国国债 STRIPS" : "美国附息国债"))
+          : instrument.instrumentKind === "etf" ? "ETF"
+          : pendingInstrumentKind(instrument) ? "股票／ETF"
           : (instrument.assetClass === "STK" ? "股票" : instrument.assetClass);
         el("instrumentExchange").textContent = isBond ? (bond.issuerLabelZh || "美国财政部") : (instrument.primaryExchange || "交易所未登记");
         el("instrumentCurrency").textContent = instrument.currency || "—";
@@ -3552,6 +3564,17 @@
           bondBadge.className = "badge " + (bond.status === "pass" ? "good" : "warn");
           bondBadge.textContent = bond.status === "pass" ? "合同与购入现金流已勾稽" : "固定收益证据待补";
           renderTreasuryBillMethodDetails(bond, currency);
+          return;
+        }
+        if (pendingInstrumentKind(state.detail.instrument)) {
+          el("fundamentalsKicker").textContent = "Security Overview";
+          el("fundamentalsTitle").textContent = "证券概览";
+          el("fundamentalsBadge").className = "badge warn";
+          el("fundamentalsBadge").textContent = "资料待接入";
+          overviewNote.textContent = "标的类别尚未登记，暂不显示公司估值指标。";
+          el("fundamentalGrid").replaceChildren();
+          el("fundamentalGrid").setAttribute("aria-label", "证券基础数据");
+          el("fundamentalsMethod").replaceChildren();
           return;
         }
         var factDate = function (metric, fallback) {
@@ -5696,6 +5719,7 @@
         var display = result.reviewedDisplay || {};
         if (display.formatId !== "ordinary-asset-native-reader-v1" || !display.overview || !display.layers) throw new Error("资产研究概述缺失。");
         var modelName = localEtf && {
+          ultrashort_us_treasury_index: "超短期美国国债指数 ETF 复核",
           equity_index: "指数 ETF 复核",
           physical_commodity_trust: "实物贵金属信托复核",
           short_rate_derivatives: "箱式价差基金复核"
